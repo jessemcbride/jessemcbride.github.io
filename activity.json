@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T20:05:02.799Z",
+  "generatedAt": "2026-11-29T20:32:06.158Z",
   "spotify": {
     "current": {
       "id": "1TzXbjWOobQU7UEkdduBg1",
@@ -12059,7 +12059,7 @@
       "through": "2026-11-27T21:17:40.649Z"
     },
     "status": "stale",
-    "checkedAt": "2026-11-28T20:05:02.799Z",
+    "checkedAt": "2026-11-29T20:32:06.158Z",
     "updatedAt": "2026-11-27T21:18:25.684Z",
     "error": "503",
     "retryAt": null
@@ -12067,8 +12067,8 @@
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-11-28T20:05:02.799Z",
-    "updatedAt": "2026-11-28T20:05:02.799Z"
+    "checkedAt": "2026-11-29T20:32:06.158Z",
+    "updatedAt": "2026-11-29T20:32:06.158Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -12405,9 +12405,11 @@
         "rank": null
       }
     ],
-    "status": "ok",
-    "checkedAt": "2026-11-28T20:05:02.799Z",
-    "updatedAt": "2026-11-28T20:05:02.799Z"
+    "status": "stale",
+    "checkedAt": "2026-11-29T20:32:06.158Z",
+    "updatedAt": "2026-11-28T20:05:02.799Z",
+    "error": "network",
+    "retryAt": null
   },
   "collectionLog": {
     "username": "Nonduality",
@@ -13364,7 +13366,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-11-28T20:05:02.799Z",
-    "updatedAt": "2026-11-28T20:05:02.799Z"
+    "checkedAt": "2026-11-29T20:32:06.158Z",
+    "updatedAt": "2026-11-29T20:32:06.158Z"
   }
 }
