@@ -1,97 +1,89 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T20:32:46.796Z",
+  "generatedAt": "2026-12-08T02:01:31.981Z",
   "spotify": {
-    "current": {
-      "id": "1TzXbjWOobQU7UEkdduBg1",
-      "title": "…And the Sunlight Spoke",
-      "artist": "concealer.",
-      "album": "This Room Could Be Heaven.",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b4dd2e0a535fc1c9564db432",
-      "url": "https://open.spotify.com/track/1TzXbjWOobQU7UEkdduBg1",
-      "durationMs": 242681
-    },
-    "isPlaying": true,
+    "current": null,
+    "isPlaying": false,
     "recent": [
       {
-        "id": "2cX4m4z3nuAUKFNuLAbvGd",
-        "title": "The Promise of Garnet Eyes",
-        "artist": "Foreign Hands",
-        "album": "The Promise of Garnet Eyes",
-        "image": "https://i.scdn.co/image/ab67616d0000b273acfd1c236bd1144b97b99c36",
-        "url": "https://open.spotify.com/track/2cX4m4z3nuAUKFNuLAbvGd",
-        "durationMs": 133363,
-        "playedAt": "2026-11-27T21:17:40.649Z"
+        "id": "39lSeqnyjZJejRuaREfyLL",
+        "title": "Hungry Like the Wolf - 2009 Remaster",
+        "artist": "Duran Duran",
+        "album": "Rio (Collector's Edition)",
+        "image": "https://i.scdn.co/image/ab67616d0000b27316c75e2dd2654d7d03f2c556",
+        "url": "https://open.spotify.com/track/39lSeqnyjZJejRuaREfyLL",
+        "durationMs": 220626,
+        "playedAt": "2026-12-08T01:06:40.323Z"
       },
       {
-        "id": "3eJYD6cL4MktOjIEqLjjkq",
-        "title": "Pleading",
-        "artist": "concealer.",
-        "album": "Disguised in Pins / Pleading",
-        "image": "https://i.scdn.co/image/ab67616d0000b273ed404e5693bbfbf701f24515",
-        "url": "https://open.spotify.com/track/3eJYD6cL4MktOjIEqLjjkq",
-        "durationMs": 213666,
-        "playedAt": "2026-11-27T21:15:26.779Z"
+        "id": "1lEhKudlkpBsh6S7JyvvHs",
+        "title": "Dancing with Myself",
+        "artist": "Generation X",
+        "album": "Kiss Me Deadly",
+        "image": "https://i.scdn.co/image/ab67616d0000b2734d64245eb18975869fb139a3",
+        "url": "https://open.spotify.com/track/1lEhKudlkpBsh6S7JyvvHs",
+        "durationMs": 228080,
+        "playedAt": "2026-12-08T01:02:59.218Z"
       },
       {
-        "id": "0B2iyFSWtM3hWTNpKwgLPs",
-        "title": "Disguised in Pins",
-        "artist": "concealer.",
-        "album": "Disguised in Pins / Pleading",
-        "image": "https://i.scdn.co/image/ab67616d0000b273ed404e5693bbfbf701f24515",
-        "url": "https://open.spotify.com/track/0B2iyFSWtM3hWTNpKwgLPs",
-        "durationMs": 189735,
-        "playedAt": "2026-11-27T21:11:53.080Z"
+        "id": "5kz9GDBTX846OXwqWoyKzF",
+        "title": "We Got The Beat",
+        "artist": "The Go-Go's",
+        "album": "Beauty And The Beat",
+        "image": "https://i.scdn.co/image/ab67616d0000b2738a25755534e84d8a604e6b38",
+        "url": "https://open.spotify.com/track/5kz9GDBTX846OXwqWoyKzF",
+        "durationMs": 153133,
+        "playedAt": "2026-12-08T00:59:10.621Z"
       },
       {
-        "id": "3rynMv2y5AjApi3FLmmAA8",
-        "title": "Steeze Factory Cypher 4",
-        "artist": "Scorcher, Toddla T, STEEZE FACTORY, Tia Talks, Local, Silva Rose, K Dot, NUBIA",
-        "album": "Steeze Factory Cypher 4",
-        "image": "https://i.scdn.co/image/ab67616d0000b273d9f823f45972e7376967cd28",
-        "url": "https://open.spotify.com/track/3rynMv2y5AjApi3FLmmAA8",
-        "durationMs": 210857,
-        "playedAt": "2026-11-27T21:08:43.842Z"
+        "id": "76GlO5H5RT6g7y0gev86Nk",
+        "title": "Just like Heaven",
+        "artist": "The Cure",
+        "album": "Kiss Me, Kiss Me, Kiss Me",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737f22337546d61faca55e0f4f",
+        "url": "https://open.spotify.com/track/76GlO5H5RT6g7y0gev86Nk",
+        "durationMs": 212000,
+        "playedAt": "2026-12-08T00:56:37.002Z"
       },
       {
-        "id": "6nCBsxatrPqWHV2GnZ0rRH",
-        "title": "SF Cypher 32",
-        "artist": "Rieks, Chimpo, STEEZE FACTORY, K.I.M.E, KHI-P, Rahika, p1caps",
-        "album": "SF Cypher 32",
-        "image": "https://i.scdn.co/image/ab67616d0000b2735f6a62adde7ac185618ee97f",
-        "url": "https://open.spotify.com/track/6nCBsxatrPqWHV2GnZ0rRH",
-        "durationMs": 171428,
-        "playedAt": "2026-11-27T18:19:41.856Z"
+        "id": "5RsUlxLto4NZbhJpqJbHfN",
+        "title": "Jessie's Girl",
+        "artist": "Rick Springfield",
+        "album": "Working Class Dog",
+        "image": "https://i.scdn.co/image/ab67616d0000b2734a57b8b911a372d77dfc1ba7",
+        "url": "https://open.spotify.com/track/5RsUlxLto4NZbhJpqJbHfN",
+        "durationMs": 194120,
+        "playedAt": "2026-12-08T00:53:04.500Z"
       },
       {
-        "id": "7kehjINvKGlH6mjNfwHGiD",
-        "title": "OMW 2 PARTY",
-        "artist": "Chad Harrison, Charlie Broe, Phantom Records",
-        "album": "OMW 2 PARTY",
-        "image": "https://i.scdn.co/image/ab67616d0000b273fe1b519ce3e7ee36f64da1cc",
-        "url": "https://open.spotify.com/track/7kehjINvKGlH6mjNfwHGiD",
-        "durationMs": 183543,
-        "playedAt": "2026-11-27T18:16:49.938Z"
+        "id": "4E7wtL5Jg55SNXc0sGD1Hs",
+        "title": "I Ran (So Far Away) - Single Edit",
+        "artist": "A Flock Of Seagulls",
+        "album": "A Flock of Seagulls (Deluxe)",
+        "image": "https://i.scdn.co/image/ab67616d0000b273e2f236d0ad512e0bb63108e1",
+        "url": "https://open.spotify.com/track/4E7wtL5Jg55SNXc0sGD1Hs",
+        "durationMs": 221798,
+        "playedAt": "2026-12-08T00:49:49.894Z"
       },
       {
-        "id": "2cXwe9XdTuMONl5pIePk1S",
-        "title": "SF Cypher 53",
-        "artist": "Toddla T, Maxsta, Streako, STEEZE FACTORY, Jay Leone, STRETCH, Melvillous, Blessed, MONRO£",
-        "album": "SF Cypher 53",
-        "image": "https://i.scdn.co/image/ab67616d0000b2739ff4b5e2c351b84f471581c3",
-        "url": "https://open.spotify.com/track/2cXwe9XdTuMONl5pIePk1S",
-        "durationMs": 260571,
-        "playedAt": "2026-11-27T18:13:13.641Z"
+        "id": "4alHo6RGd0D3OUbTPExTHN",
+        "title": "Just What I Needed",
+        "artist": "The Cars",
+        "album": "The Cars",
+        "image": "https://i.scdn.co/image/ab67616d0000b273f725bc7907dcf15aa2c6e7b7",
+        "url": "https://open.spotify.com/track/4alHo6RGd0D3OUbTPExTHN",
+        "durationMs": 225626,
+        "playedAt": "2026-12-08T00:46:07.595Z"
       },
       {
-        "id": "6GLfJ357YvKZU2IUTRdZpE",
-        "title": "SF Cypher 51",
-        "artist": "Toddla T, YungStar, Monifa Goss, STEEZE FACTORY, Shadez The Misfit, Maxxbranning, MC Hootson, Lil Ayz, Kiz",
-        "album": "SF Cypher 51",
-        "image": "https://i.scdn.co/image/ab67616d0000b27344b4cad5852632113fe26ca8",
-        "url": "https://open.spotify.com/track/6GLfJ357YvKZU2IUTRdZpE",
-        "durationMs": 397122,
-        "playedAt": "2026-11-27T18:08:52.542Z"
+        "id": "6AX3wqpT0m4aWFPWgQKBEg",
+        "title": "Vacation",
+        "artist": "The Go-Go's",
+        "album": "Para jugar a las Sirenas",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737f70dae3a08620a248c5fc29",
+        "url": "https://open.spotify.com/track/6AX3wqpT0m4aWFPWgQKBEg",
+        "durationMs": 179826,
+        "playedAt": "2026-12-08T00:42:21.481Z"
       }
     ],
     "observed": {
@@ -12049,26 +12041,658 @@
               "plays": 1
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "plays": 50,
+          "artists": [
+            {
+              "id": "0lZoBs4Pzo7R89JM9lxwoT",
+              "name": "Duran Duran",
+              "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT",
+              "plays": 1
+            },
+            {
+              "id": "1inWec2E2UgfzMAhwjgTXe",
+              "name": "Generation X",
+              "url": "https://open.spotify.com/artist/1inWec2E2UgfzMAhwjgTXe",
+              "plays": 1
+            },
+            {
+              "id": "2mG8HHQ9S9kcbjcrb5N1FE",
+              "name": "The Go-Go's",
+              "url": "https://open.spotify.com/artist/2mG8HHQ9S9kcbjcrb5N1FE",
+              "plays": 2
+            },
+            {
+              "id": "7bu3H8JO7d0UbMoVzbo70s",
+              "name": "The Cure",
+              "url": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s",
+              "plays": 1
+            },
+            {
+              "id": "6IFXsrXBpwbIqtOUOiAa3p",
+              "name": "Rick Springfield",
+              "url": "https://open.spotify.com/artist/6IFXsrXBpwbIqtOUOiAa3p",
+              "plays": 1
+            },
+            {
+              "id": "0uAjBatvB4ubpd4kCfjmNt",
+              "name": "A Flock Of Seagulls",
+              "url": "https://open.spotify.com/artist/0uAjBatvB4ubpd4kCfjmNt",
+              "plays": 1
+            },
+            {
+              "id": "6DCIj8jNaNpBz8e5oKFPtp",
+              "name": "The Cars",
+              "url": "https://open.spotify.com/artist/6DCIj8jNaNpBz8e5oKFPtp",
+              "plays": 1
+            },
+            {
+              "id": "2xiIXseIJcq3nG7C8fHeBj",
+              "name": "Three Days Grace",
+              "url": "https://open.spotify.com/artist/2xiIXseIJcq3nG7C8fHeBj",
+              "plays": 2
+            },
+            {
+              "id": "2Bv1Fns7qP5fQrrGQRA3Of",
+              "name": "Pebbles&TamTam",
+              "url": "https://open.spotify.com/artist/2Bv1Fns7qP5fQrrGQRA3Of",
+              "plays": 2
+            },
+            {
+              "id": "3YcBF2ttyueytpXtEzn1Za",
+              "name": "Incubus",
+              "url": "https://open.spotify.com/artist/3YcBF2ttyueytpXtEzn1Za",
+              "plays": 2
+            },
+            {
+              "id": "5PokPZn11xzZXyXSfnvIM3",
+              "name": "Lifehouse",
+              "url": "https://open.spotify.com/artist/5PokPZn11xzZXyXSfnvIM3",
+              "plays": 1
+            },
+            {
+              "id": "1UdQqCUR7RwB9YYJONwbdM",
+              "name": "Trapt",
+              "url": "https://open.spotify.com/artist/1UdQqCUR7RwB9YYJONwbdM",
+              "plays": 1
+            },
+            {
+              "id": "5KDIH2gF0VpelTqyQS7udb",
+              "name": "Staind",
+              "url": "https://open.spotify.com/artist/5KDIH2gF0VpelTqyQS7udb",
+              "plays": 1
+            },
+            {
+              "id": "4sjH0V2FKA83nhnbAp5nVM",
+              "name": "Last Call",
+              "url": "https://open.spotify.com/artist/4sjH0V2FKA83nhnbAp5nVM",
+              "plays": 1
+            },
+            {
+              "id": "1w5Kfo2jwwIPruYS2UWh56",
+              "name": "Pearl Jam",
+              "url": "https://open.spotify.com/artist/1w5Kfo2jwwIPruYS2UWh56",
+              "plays": 1
+            },
+            {
+              "id": "2RTUTCvo6onsAnheUk3aL9",
+              "name": "3 Doors Down",
+              "url": "https://open.spotify.com/artist/2RTUTCvo6onsAnheUk3aL9",
+              "plays": 1
+            },
+            {
+              "id": "6XyY86QOPPrYVGvF9ch6wz",
+              "name": "Linkin Park",
+              "url": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz",
+              "plays": 1
+            },
+            {
+              "id": "2AVVj8ezW2mJ0v8u7XydiF",
+              "name": "Saving Abel",
+              "url": "https://open.spotify.com/artist/2AVVj8ezW2mJ0v8u7XydiF",
+              "plays": 1
+            },
+            {
+              "id": "6deZN1bslXzeGvOLaLMOIF",
+              "name": "Nickelback",
+              "url": "https://open.spotify.com/artist/6deZN1bslXzeGvOLaLMOIF",
+              "plays": 1
+            },
+            {
+              "id": "165ZgPlLkK7bf5bDoFc6Sb",
+              "name": "Limp Bizkit",
+              "url": "https://open.spotify.com/artist/165ZgPlLkK7bf5bDoFc6Sb",
+              "plays": 1
+            },
+            {
+              "id": "3UtzOHYm3lQALkKzVD4wyO",
+              "name": "Fcukers",
+              "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO",
+              "plays": 1
+            },
+            {
+              "id": "3MdXrJWsbVzdn6fe5JYkSQ",
+              "name": "Latto",
+              "url": "https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ",
+              "plays": 1
+            },
+            {
+              "id": "08PvCOlef4xdOr20jFSTPd",
+              "name": "Flo Milli",
+              "url": "https://open.spotify.com/artist/08PvCOlef4xdOr20jFSTPd",
+              "plays": 1
+            },
+            {
+              "id": "3BxjasMelf9pKaE4f7Y0So",
+              "name": "CHRIS STASSY",
+              "url": "https://open.spotify.com/artist/3BxjasMelf9pKaE4f7Y0So",
+              "plays": 1
+            },
+            {
+              "id": "3an9rnsXKPCAMlZgH4A0n4",
+              "name": "KETTAMA",
+              "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4",
+              "plays": 1
+            },
+            {
+              "id": "6Zh3xrWlA0SA9Fsfj9AVwm",
+              "name": "Wang Chung",
+              "url": "https://open.spotify.com/artist/6Zh3xrWlA0SA9Fsfj9AVwm",
+              "plays": 1
+            },
+            {
+              "id": "39af15p0feaAOdL9DTRj3m",
+              "name": "JT",
+              "url": "https://open.spotify.com/artist/39af15p0feaAOdL9DTRj3m",
+              "plays": 1
+            },
+            {
+              "id": "5F1aAS1duwlzExnPs3l2Xe",
+              "name": "Pooh Shiesty",
+              "url": "https://open.spotify.com/artist/5F1aAS1duwlzExnPs3l2Xe",
+              "plays": 1
+            },
+            {
+              "id": "2KEqzdPS7M5YwGmiuPTdr5",
+              "name": "Rina Sawayama",
+              "url": "https://open.spotify.com/artist/2KEqzdPS7M5YwGmiuPTdr5",
+              "plays": 1
+            },
+            {
+              "id": "329e4yvIujISKGKz1BZZbO",
+              "name": "Farruko",
+              "url": "https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO",
+              "plays": 1
+            },
+            {
+              "id": "5y2ymtnwjo4qwclZR9512J",
+              "name": "concealer.",
+              "url": "https://open.spotify.com/artist/5y2ymtnwjo4qwclZR9512J",
+              "plays": 3
+            },
+            {
+              "id": "4gvjmrtzydbMpyJaXUtwvP",
+              "name": "Addison Rae",
+              "url": "https://open.spotify.com/artist/4gvjmrtzydbMpyJaXUtwvP",
+              "plays": 1
+            },
+            {
+              "id": "3vfL7qtWVnyObFrObnBkmM",
+              "name": "Love Rarely",
+              "url": "https://open.spotify.com/artist/3vfL7qtWVnyObFrObnBkmM",
+              "plays": 7
+            },
+            {
+              "id": "0fNyhBvhR5Xw6s0EYQewUa",
+              "name": "Sweet Pill",
+              "url": "https://open.spotify.com/artist/0fNyhBvhR5Xw6s0EYQewUa",
+              "plays": 2
+            },
+            {
+              "id": "6yoW6SfviQ5D4Wa5jGxh7f",
+              "name": "Pool Kids",
+              "url": "https://open.spotify.com/artist/6yoW6SfviQ5D4Wa5jGxh7f",
+              "plays": 2
+            },
+            {
+              "id": "69ctHvaLA49rTg5Udcy4cW",
+              "name": "Sherane",
+              "url": "https://open.spotify.com/artist/69ctHvaLA49rTg5Udcy4cW",
+              "plays": 1
+            },
+            {
+              "id": "4qrHkx5cgWIslciLXUMrYw",
+              "name": "Knocked Loose",
+              "url": "https://open.spotify.com/artist/4qrHkx5cgWIslciLXUMrYw",
+              "plays": 1
+            },
+            {
+              "id": "6fxyWrfmjcbj5d12gXeiNV",
+              "name": "Denzel Curry",
+              "url": "https://open.spotify.com/artist/6fxyWrfmjcbj5d12gXeiNV",
+              "plays": 1
+            },
+            {
+              "id": "1kkyfIopIiVvaPHHlbsfac",
+              "name": "Movements",
+              "url": "https://open.spotify.com/artist/1kkyfIopIiVvaPHHlbsfac",
+              "plays": 1
+            }
+          ],
+          "tracks": [
+            {
+              "id": "39lSeqnyjZJejRuaREfyLL",
+              "title": "Hungry Like the Wolf - 2009 Remaster",
+              "artist": "Duran Duran",
+              "url": "https://open.spotify.com/track/39lSeqnyjZJejRuaREfyLL",
+              "image": "https://i.scdn.co/image/ab67616d0000b27316c75e2dd2654d7d03f2c556",
+              "plays": 1
+            },
+            {
+              "id": "1lEhKudlkpBsh6S7JyvvHs",
+              "title": "Dancing with Myself",
+              "artist": "Generation X",
+              "url": "https://open.spotify.com/track/1lEhKudlkpBsh6S7JyvvHs",
+              "image": "https://i.scdn.co/image/ab67616d0000b2734d64245eb18975869fb139a3",
+              "plays": 1
+            },
+            {
+              "id": "5kz9GDBTX846OXwqWoyKzF",
+              "title": "We Got The Beat",
+              "artist": "The Go-Go's",
+              "url": "https://open.spotify.com/track/5kz9GDBTX846OXwqWoyKzF",
+              "image": "https://i.scdn.co/image/ab67616d0000b2738a25755534e84d8a604e6b38",
+              "plays": 1
+            },
+            {
+              "id": "76GlO5H5RT6g7y0gev86Nk",
+              "title": "Just like Heaven",
+              "artist": "The Cure",
+              "url": "https://open.spotify.com/track/76GlO5H5RT6g7y0gev86Nk",
+              "image": "https://i.scdn.co/image/ab67616d0000b2737f22337546d61faca55e0f4f",
+              "plays": 1
+            },
+            {
+              "id": "5RsUlxLto4NZbhJpqJbHfN",
+              "title": "Jessie's Girl",
+              "artist": "Rick Springfield",
+              "url": "https://open.spotify.com/track/5RsUlxLto4NZbhJpqJbHfN",
+              "image": "https://i.scdn.co/image/ab67616d0000b2734a57b8b911a372d77dfc1ba7",
+              "plays": 1
+            },
+            {
+              "id": "4E7wtL5Jg55SNXc0sGD1Hs",
+              "title": "I Ran (So Far Away) - Single Edit",
+              "artist": "A Flock Of Seagulls",
+              "url": "https://open.spotify.com/track/4E7wtL5Jg55SNXc0sGD1Hs",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e2f236d0ad512e0bb63108e1",
+              "plays": 1
+            },
+            {
+              "id": "4alHo6RGd0D3OUbTPExTHN",
+              "title": "Just What I Needed",
+              "artist": "The Cars",
+              "url": "https://open.spotify.com/track/4alHo6RGd0D3OUbTPExTHN",
+              "image": "https://i.scdn.co/image/ab67616d0000b273f725bc7907dcf15aa2c6e7b7",
+              "plays": 1
+            },
+            {
+              "id": "6AX3wqpT0m4aWFPWgQKBEg",
+              "title": "Vacation",
+              "artist": "The Go-Go's",
+              "url": "https://open.spotify.com/track/6AX3wqpT0m4aWFPWgQKBEg",
+              "image": "https://i.scdn.co/image/ab67616d0000b2737f70dae3a08620a248c5fc29",
+              "plays": 1
+            },
+            {
+              "id": "0p1E3mQ8j5L1AMGuvGoYRR",
+              "title": "Never Too Late",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/0p1E3mQ8j5L1AMGuvGoYRR",
+              "image": "https://i.scdn.co/image/ab67616d0000b27348d58ee28b0b548fbb43f0d8",
+              "plays": 1
+            },
+            {
+              "id": "0ORDhnEoJAQ13cq44XOeDm",
+              "title": "PINK LIKE SUKI on a money high - Live",
+              "artist": "Pebbles&TamTam",
+              "url": "https://open.spotify.com/track/0ORDhnEoJAQ13cq44XOeDm",
+              "image": "https://i.scdn.co/image/ab6742d3000053b7925f6e734687ad3b3e5d3650",
+              "plays": 1
+            },
+            {
+              "id": "1n6JrHozUPdAUvuQ8XchZH",
+              "title": "Drive - from The Morning View Sessions",
+              "artist": "Incubus",
+              "url": "https://open.spotify.com/track/1n6JrHozUPdAUvuQ8XchZH",
+              "image": "https://i.scdn.co/image/ab6742d3000053b734c94461250012f251f11bf5",
+              "plays": 1
+            },
+            {
+              "id": "0CWhh0GnKwyq1m8ZgsHTdl",
+              "title": "Animal I Have Become",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/0CWhh0GnKwyq1m8ZgsHTdl",
+              "image": "https://i.scdn.co/image/ab67616d0000b27348d58ee28b0b548fbb43f0d8",
+              "plays": 1
+            },
+            {
+              "id": "0wqOReZDnrefefEsrIGeR4",
+              "title": "Hanging By A Moment",
+              "artist": "Lifehouse",
+              "url": "https://open.spotify.com/track/0wqOReZDnrefefEsrIGeR4",
+              "image": "https://i.scdn.co/image/ab67616d0000b273d0494f682c986764e0bc629c",
+              "plays": 1
+            },
+            {
+              "id": "7nnWIPM5hwE3DaUBkvOIpy",
+              "title": "Drive",
+              "artist": "Incubus",
+              "url": "https://open.spotify.com/track/7nnWIPM5hwE3DaUBkvOIpy",
+              "image": "https://i.scdn.co/image/ab67616d0000b27374fad40214d982351347e46e",
+              "plays": 1
+            },
+            {
+              "id": "1AEYT6VxrxXPMoQUxsY0E4",
+              "title": "Headstrong",
+              "artist": "Trapt",
+              "url": "https://open.spotify.com/track/1AEYT6VxrxXPMoQUxsY0E4",
+              "image": "https://i.scdn.co/image/ab67616d0000b273fef4fd3b440eede03ee1330e",
+              "plays": 1
+            },
+            {
+              "id": "50Re2bLgXqG9qN7v2QHNTm",
+              "title": "Outside",
+              "artist": "Staind",
+              "url": "https://open.spotify.com/track/50Re2bLgXqG9qN7v2QHNTm",
+              "image": "https://i.scdn.co/image/ab67616d0000b273a8f63f1310bf2b094df1bda5",
+              "plays": 1
+            },
+            {
+              "id": "4JVgIFgTrlQ2XMWasExsLj",
+              "title": "Creep",
+              "artist": "Last Call",
+              "url": "https://open.spotify.com/track/4JVgIFgTrlQ2XMWasExsLj",
+              "image": "https://i.scdn.co/image/ab67616d0000b2733a86a97fa53eedf252bb23ca",
+              "plays": 1
+            },
+            {
+              "id": "6QewNVIDKdSl8Y3ycuHIei",
+              "title": "Even Flow",
+              "artist": "Pearl Jam",
+              "url": "https://open.spotify.com/track/6QewNVIDKdSl8Y3ycuHIei",
+              "image": "https://i.scdn.co/image/ab67616d0000b2732d0e5ab5bd2e234fbcffa3e0",
+              "plays": 1
+            },
+            {
+              "id": "3NLrRZoMF0Lx6zTlYqeIo4",
+              "title": "Here Without You",
+              "artist": "3 Doors Down",
+              "url": "https://open.spotify.com/track/3NLrRZoMF0Lx6zTlYqeIo4",
+              "image": "https://i.scdn.co/image/ab67616d0000b27383c39b0d32eb4a2064e1e228",
+              "plays": 1
+            },
+            {
+              "id": "3K4HG9evC7dg3N0R9cYqk4",
+              "title": "One Step Closer",
+              "artist": "Linkin Park",
+              "url": "https://open.spotify.com/track/3K4HG9evC7dg3N0R9cYqk4",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e2f039481babe23658fc719a",
+              "plays": 1
+            },
+            {
+              "id": "3pxCXv0NACYfYnLjFcQW5D",
+              "title": "Addicted",
+              "artist": "Saving Abel",
+              "url": "https://open.spotify.com/track/3pxCXv0NACYfYnLjFcQW5D",
+              "image": "https://i.scdn.co/image/ab67616d0000b2734c0a189e24f900c7e3da4412",
+              "plays": 1
+            },
+            {
+              "id": "3hb2ScEVkGchcAQqrPLP0R",
+              "title": "Photograph",
+              "artist": "Nickelback",
+              "url": "https://open.spotify.com/track/3hb2ScEVkGchcAQqrPLP0R",
+              "image": "https://i.scdn.co/image/ab67616d0000b27307fb7d8037f3962394c493ca",
+              "plays": 1
+            },
+            {
+              "id": "5cZqsjVs6MevCnAkasbEOX",
+              "title": "Break Stuff",
+              "artist": "Limp Bizkit",
+              "url": "https://open.spotify.com/track/5cZqsjVs6MevCnAkasbEOX",
+              "image": "https://i.scdn.co/image/ab67616d0000b2733783782de74f61e36795bf9c",
+              "plays": 1
+            },
+            {
+              "id": "3pgIu0Lky0ZP43JwFbAY0f",
+              "title": "Case Closed",
+              "artist": "Pebbles&TamTam",
+              "url": "https://open.spotify.com/track/3pgIu0Lky0ZP43JwFbAY0f",
+              "image": "https://i.scdn.co/image/ab67616d0000b27382a08a7b642d1cb38aebc55a",
+              "plays": 1
+            },
+            {
+              "id": "0snzpWpjUj6dxRFrsNQOZs",
+              "title": "if you wanna party, come over to my house",
+              "artist": "Fcukers",
+              "url": "https://open.spotify.com/track/0snzpWpjUj6dxRFrsNQOZs",
+              "image": "https://i.scdn.co/image/ab67616d0000b27386b7c80f34422c3c287f698e",
+              "plays": 1
+            },
+            {
+              "id": "5nPhdydAsaYyTRvOUrUdDD",
+              "title": "50 Bands (feat. Flo Milli)",
+              "artist": "Latto, Flo Milli",
+              "url": "https://open.spotify.com/track/5nPhdydAsaYyTRvOUrUdDD",
+              "image": "https://i.scdn.co/image/ab67616d0000b2732f829d812e6ae4908490c150",
+              "plays": 1
+            },
+            {
+              "id": "1bbd9LM41gNxros8rrOJQz",
+              "title": "Don't Play Around",
+              "artist": "CHRIS STASSY, KETTAMA",
+              "url": "https://open.spotify.com/track/1bbd9LM41gNxros8rrOJQz",
+              "image": "https://i.scdn.co/image/ab67616d0000b2732f829d812e6ae4908490c150",
+              "plays": 1
+            },
+            {
+              "id": "6qBSGvyUzqNQv8XtnzCr9n",
+              "title": "Everybody Have Fun Tonight",
+              "artist": "Wang Chung",
+              "url": "https://open.spotify.com/track/6qBSGvyUzqNQv8XtnzCr9n",
+              "image": "https://i.scdn.co/image/ab67616d0000b2738201d16e6ce2b8e4d2a8d1ae",
+              "plays": 1
+            },
+            {
+              "id": "0wcHjDyKbllhDc7PpvdtU9",
+              "title": "GMA",
+              "artist": "JT",
+              "url": "https://open.spotify.com/track/0wcHjDyKbllhDc7PpvdtU9",
+              "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+              "plays": 1
+            },
+            {
+              "id": "0pmlmHFiZ7UkjYNka3St79",
+              "title": "Got Dat",
+              "artist": "Pooh Shiesty",
+              "url": "https://open.spotify.com/track/0pmlmHFiZ7UkjYNka3St79",
+              "image": "https://i.scdn.co/image/ab67616d0000b2732f829d812e6ae4908490c150",
+              "plays": 1
+            },
+            {
+              "id": "4XikHdgDDgZT0jDxJXjz9F",
+              "title": "TRDWFE",
+              "artist": "Rina Sawayama",
+              "url": "https://open.spotify.com/track/4XikHdgDDgZT0jDxJXjz9F",
+              "image": "https://i.scdn.co/image/ab67616d0000b2736c5ca989e992f812b88c964d",
+              "plays": 1
+            },
+            {
+              "id": "5fwSHlTEWpluwOM0Sxnh5k",
+              "title": "Pepas",
+              "artist": "Farruko",
+              "url": "https://open.spotify.com/track/5fwSHlTEWpluwOM0Sxnh5k",
+              "image": "https://i.scdn.co/image/ab67616d0000b2733e3957dcca26c5f4ecf015ad",
+              "plays": 1
+            },
+            {
+              "id": "0B2iyFSWtM3hWTNpKwgLPs",
+              "title": "Disguised in Pins",
+              "artist": "concealer.",
+              "url": "https://open.spotify.com/track/0B2iyFSWtM3hWTNpKwgLPs",
+              "image": "https://i.scdn.co/image/ab67616d0000b273ed404e5693bbfbf701f24515",
+              "plays": 1
+            },
+            {
+              "id": "7B3BwNecBhKvNwSMOOl7Gk",
+              "title": "Fame is a Gun",
+              "artist": "Addison Rae",
+              "url": "https://open.spotify.com/track/7B3BwNecBhKvNwSMOOl7Gk",
+              "image": "https://i.scdn.co/image/ab67616d0000b273089511953028cbfeb095c593",
+              "plays": 1
+            },
+            {
+              "id": "0lAqyF1lSahsPn8H2nj5bj",
+              "title": "My Body",
+              "artist": "Love Rarely",
+              "url": "https://open.spotify.com/track/0lAqyF1lSahsPn8H2nj5bj",
+              "image": "https://i.scdn.co/image/ab67616d0000b273d18625e6b982ab3f03b1cb03",
+              "plays": 1
+            },
+            {
+              "id": "4tOJDJFuD8irQJAMkljOIG",
+              "title": "Slow Burn",
+              "artist": "Sweet Pill",
+              "url": "https://open.spotify.com/track/4tOJDJFuD8irQJAMkljOIG",
+              "image": "https://i.scdn.co/image/ab67616d0000b2736611cc5e8d2f537c708d7469",
+              "plays": 1
+            },
+            {
+              "id": "4O45xLeZFOMJRlNLCnmV2Z",
+              "title": "Say Yes",
+              "artist": "Love Rarely",
+              "url": "https://open.spotify.com/track/4O45xLeZFOMJRlNLCnmV2Z",
+              "image": "https://i.scdn.co/image/ab67616d0000b2735e6e2cfe639fc0f46debffba",
+              "plays": 1
+            },
+            {
+              "id": "1M66qQYdYhiz6DAGItET1z",
+              "title": "Diamond Eyes",
+              "artist": "Sweet Pill",
+              "url": "https://open.spotify.com/track/1M66qQYdYhiz6DAGItET1z",
+              "image": "https://i.scdn.co/image/ab67616d0000b273b9368400e3af542f39b0c3c3",
+              "plays": 1
+            },
+            {
+              "id": "7y1xeFPAyZs1BjFO2scwM3",
+              "title": "Dormant",
+              "artist": "Love Rarely",
+              "url": "https://open.spotify.com/track/7y1xeFPAyZs1BjFO2scwM3",
+              "image": "https://i.scdn.co/image/ab67616d0000b273831d82e8f6caa7382eef0084",
+              "plays": 1
+            },
+            {
+              "id": "4mIau5RjhSbqahhKXtt66W",
+              "title": "Entropy",
+              "artist": "Love Rarely",
+              "url": "https://open.spotify.com/track/4mIau5RjhSbqahhKXtt66W",
+              "image": "https://i.scdn.co/image/ab67616d0000b2736c24851c897571a54b8bbb61",
+              "plays": 1
+            },
+            {
+              "id": "3MW6Nrv1iaFPgwlxWTyoDH",
+              "title": "I Hope You're Right",
+              "artist": "Pool Kids",
+              "url": "https://open.spotify.com/track/3MW6Nrv1iaFPgwlxWTyoDH",
+              "image": "https://i.scdn.co/image/ab67616d0000b27347ed88593a1aef0e6f877a2b",
+              "plays": 2
+            },
+            {
+              "id": "37JccidqBH2C61fwCwk0ki",
+              "title": "one year later",
+              "artist": "Sherane",
+              "url": "https://open.spotify.com/track/37JccidqBH2C61fwCwk0ki",
+              "image": "https://i.scdn.co/image/ab67616d0000b2731ad19fe2f930cb6ec19d5235",
+              "plays": 1
+            },
+            {
+              "id": "1SyOEezaekXlpguSX7a82W",
+              "title": "Vanity, a Fractured Promise",
+              "artist": "concealer.",
+              "url": "https://open.spotify.com/track/1SyOEezaekXlpguSX7a82W",
+              "image": "https://i.scdn.co/image/ab67616d0000b273b4dd2e0a535fc1c9564db432",
+              "plays": 1
+            },
+            {
+              "id": "4jfzIzQiUabe8PDNo0O66j",
+              "title": "Hive Mind (feat. Denzel Curry)",
+              "artist": "Knocked Loose, Denzel Curry",
+              "url": "https://open.spotify.com/track/4jfzIzQiUabe8PDNo0O66j",
+              "image": "https://i.scdn.co/image/ab67616d0000b273b0f2d071d2ee5965c435f83b",
+              "plays": 1
+            },
+            {
+              "id": "6Sk1yWcYE6mQ6fLYA2UaHH",
+              "title": "I'll Try",
+              "artist": "Love Rarely",
+              "url": "https://open.spotify.com/track/6Sk1yWcYE6mQ6fLYA2UaHH",
+              "image": "https://i.scdn.co/image/ab67616d0000b273831d82e8f6caa7382eef0084",
+              "plays": 1
+            },
+            {
+              "id": "1BAgF5hLVlpbb9AyXZ8R5W",
+              "title": "What You Did",
+              "artist": "Love Rarely",
+              "url": "https://open.spotify.com/track/1BAgF5hLVlpbb9AyXZ8R5W",
+              "image": "https://i.scdn.co/image/ab67616d0000b273831d82e8f6caa7382eef0084",
+              "plays": 1
+            },
+            {
+              "id": "0Vy8jdKgm0r70X6dzQVodD",
+              "title": "Will",
+              "artist": "Love Rarely",
+              "url": "https://open.spotify.com/track/0Vy8jdKgm0r70X6dzQVodD",
+              "image": "https://i.scdn.co/image/ab67616d0000b273831d82e8f6caa7382eef0084",
+              "plays": 1
+            },
+            {
+              "id": "0CtPILcMn9wMvPjVoq2Rh6",
+              "title": "Dissolve Me",
+              "artist": "Movements",
+              "url": "https://open.spotify.com/track/0CtPILcMn9wMvPjVoq2Rh6",
+              "image": "https://i.scdn.co/image/ab67616d0000b2732ee308e1ad75d08bd6dc23ea",
+              "plays": 1
+            },
+            {
+              "id": "3eJYD6cL4MktOjIEqLjjkq",
+              "title": "Pleading",
+              "artist": "concealer.",
+              "url": "https://open.spotify.com/track/3eJYD6cL4MktOjIEqLjjkq",
+              "image": "https://i.scdn.co/image/ab67616d0000b273ed404e5693bbfbf701f24515",
+              "plays": 1
+            }
+          ]
         }
       ],
-      "lastPlayedAt": "2026-11-27T21:17:40.649Z",
+      "lastPlayedAt": "2026-12-08T01:06:40.323Z",
       "lastKeys": [
-        "[1795814260649,\"2cX4m4z3nuAUKFNuLAbvGd\"]"
+        "[1796692000323,\"39lSeqnyjZJejRuaREfyLL\"]"
       ],
       "from": "2026-09-08T21:25:30.393Z",
-      "through": "2026-11-27T21:17:40.649Z"
+      "through": "2026-12-08T01:06:40.323Z"
     },
-    "status": "stale",
-    "checkedAt": "2026-12-06T20:32:46.796Z",
-    "updatedAt": "2026-11-27T21:18:25.684Z",
-    "error": "503",
-    "retryAt": null
+    "status": "ok",
+    "checkedAt": "2026-12-08T02:01:31.981Z",
+    "updatedAt": "2026-12-08T02:01:31.981Z"
   },
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-12-06T20:32:46.796Z",
-    "updatedAt": "2026-12-06T20:32:46.796Z"
+    "checkedAt": "2026-12-08T02:01:31.981Z",
+    "updatedAt": "2026-12-08T02:01:31.981Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -12405,9 +13029,11 @@
         "rank": null
       }
     ],
-    "status": "ok",
-    "checkedAt": "2026-12-06T20:32:46.796Z",
-    "updatedAt": "2026-12-06T20:32:46.796Z"
+    "status": "stale",
+    "checkedAt": "2026-12-08T02:01:31.981Z",
+    "updatedAt": "2026-12-06T20:32:46.796Z",
+    "error": "network",
+    "retryAt": null
   },
   "collectionLog": {
     "username": "Nonduality",
@@ -13364,7 +13990,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-12-06T20:32:46.796Z",
-    "updatedAt": "2026-12-06T20:32:46.796Z"
+    "checkedAt": "2026-12-08T02:01:31.981Z",
+    "updatedAt": "2026-12-08T02:01:31.981Z"
   }
 }
