@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T23:34:26.348Z",
+  "generatedAt": "2026-12-10T03:03:49.690Z",
   "spotify": {
     "current": null,
     "isPlaying": false,
@@ -12685,7 +12685,7 @@
       "through": "2026-12-08T01:06:40.323Z"
     },
     "status": "stale",
-    "checkedAt": "2026-12-08T23:34:26.348Z",
+    "checkedAt": "2026-12-10T03:03:49.690Z",
     "updatedAt": "2026-12-08T02:01:31.981Z",
     "error": "503",
     "retryAt": null
@@ -12693,8 +12693,8 @@
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-12-08T23:34:26.348Z",
-    "updatedAt": "2026-12-08T23:34:26.348Z"
+    "checkedAt": "2026-12-10T03:03:49.690Z",
+    "updatedAt": "2026-12-10T03:03:49.690Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -12704,156 +12704,156 @@
     "playerId": 3375407,
     "type": "ironman",
     "combat": 100,
-    "snapshotAt": "2026-12-08T23:34:27.653Z",
+    "snapshotAt": "2026-12-10T03:03:51.454Z",
     "skills": [
       {
         "key": "overall",
         "value": 1798,
-        "rank": 182044,
+        "rank": 182128,
         "xp": 37467945
       },
       {
         "key": "attack",
         "value": 75,
-        "rank": 220378,
+        "rank": 220467,
         "xp": 1245653
       },
       {
         "key": "defence",
         "value": 76,
-        "rank": 194597,
+        "rank": 194686,
         "xp": 1455748
       },
       {
         "key": "strength",
         "value": 82,
-        "rank": 234549,
+        "rank": 234634,
         "xp": 2469934
       },
       {
         "key": "hitpoints",
         "value": 85,
-        "rank": 207314,
+        "rank": 207409,
         "xp": 3387944
       },
       {
         "key": "ranged",
         "value": 80,
-        "rank": 211993,
+        "rank": 212075,
         "xp": 2061028
       },
       {
         "key": "prayer",
         "value": 70,
-        "rank": 178386,
+        "rank": 178472,
         "xp": 797055
       },
       {
         "key": "magic",
         "value": 85,
-        "rank": 171393,
+        "rank": 171491,
         "xp": 3532779
       },
       {
         "key": "cooking",
         "value": 73,
-        "rank": 242759,
+        "rank": 242849,
         "xp": 1008843
       },
       {
         "key": "woodcutting",
         "value": 71,
-        "rank": 276247,
+        "rank": 276336,
         "xp": 891901
       },
       {
         "key": "fletching",
         "value": 69,
-        "rank": 263145,
+        "rank": 263228,
         "xp": 673770
       },
       {
         "key": "fishing",
         "value": 71,
-        "rank": 293495,
+        "rank": 293600,
         "xp": 868062
       },
       {
         "key": "firemaking",
         "value": 92,
-        "rank": 200253,
+        "rank": 200295,
         "xp": 6714107
       },
       {
         "key": "crafting",
         "value": 74,
-        "rank": 210500,
+        "rank": 210580,
         "xp": 1118601
       },
       {
         "key": "smithing",
         "value": 73,
-        "rank": 181276,
+        "rank": 181367,
         "xp": 1055320
       },
       {
         "key": "mining",
         "value": 73,
-        "rank": 266307,
+        "rank": 266396,
         "xp": 1010243
       },
       {
         "key": "herblore",
         "value": 72,
-        "rank": 178844,
+        "rank": 178899,
         "xp": 925853
       },
       {
         "key": "agility",
         "value": 77,
-        "rank": 160056,
+        "rank": 160153,
         "xp": 1489175
       },
       {
         "key": "thieving",
         "value": 73,
-        "rank": 238491,
+        "rank": 238605,
         "xp": 993013
       },
       {
         "key": "slayer",
         "value": 69,
-        "rank": 213295,
+        "rank": 213368,
         "xp": 722292
       },
       {
         "key": "farming",
         "value": 80,
-        "rank": 180694,
+        "rank": 180769,
         "xp": 2026735
       },
       {
         "key": "runecrafting",
         "value": 70,
-        "rank": 153901,
+        "rank": 153980,
         "xp": 784158
       },
       {
         "key": "hunter",
         "value": 72,
-        "rank": 239313,
+        "rank": 239411,
         "xp": 947961
       },
       {
         "key": "construction",
         "value": 71,
-        "rank": 164557,
+        "rank": 164622,
         "xp": 830134
       },
       {
         "key": "sailing",
         "value": 65,
-        "rank": 97833,
+        "rank": 98001,
         "xp": 457636
       }
     ],
@@ -12866,27 +12866,27 @@
       {
         "key": "barrows_chests",
         "value": 151,
-        "rank": 145862
+        "rank": 145913
       },
       {
         "key": "brutus",
         "value": 122,
-        "rank": 57380
+        "rank": 57424
       },
       {
         "key": "calvarion",
         "value": 17,
-        "rank": 84091
+        "rank": 84155
       },
       {
         "key": "crazy_archaeologist",
         "value": 31,
-        "rank": 91605
+        "rank": 91628
       },
       {
         "key": "dagannoth_rex",
         "value": 237,
-        "rank": 60886
+        "rank": 60918
       },
       {
         "key": "giant_mole",
@@ -12896,17 +12896,17 @@
       {
         "key": "hespori",
         "value": 24,
-        "rank": 141186
+        "rank": 141225
       },
       {
         "key": "lunar_chests",
         "value": 118,
-        "rank": 93753
+        "rank": 93829
       },
       {
         "key": "mad_angel",
         "value": 19,
-        "rank": 39171
+        "rank": 39313
       },
       {
         "key": "obor",
@@ -12916,12 +12916,12 @@
       {
         "key": "scurrius",
         "value": 19,
-        "rank": 82119
+        "rank": 82163
       },
       {
         "key": "tempoross",
         "value": 96,
-        "rank": 110365
+        "rank": 110411
       },
       {
         "key": "the_gauntlet",
@@ -12931,12 +12931,12 @@
       {
         "key": "the_corrupted_gauntlet",
         "value": 239,
-        "rank": 74911
+        "rank": 74935
       },
       {
         "key": "the_royal_titans",
         "value": 40,
-        "rank": 108894
+        "rank": 108976
       },
       {
         "key": "tztok_jad",
@@ -12946,12 +12946,12 @@
       {
         "key": "wintertodt",
         "value": 354,
-        "rank": 166301
+        "rank": 166334
       },
       {
         "key": "zalcano",
         "value": 46,
-        "rank": 50873
+        "rank": 50892
       }
     ],
     "activities": [
@@ -12968,32 +12968,32 @@
       {
         "key": "clue_scrolls_all",
         "value": 101,
-        "rank": 161269
+        "rank": 161308
       },
       {
         "key": "clue_scrolls_beginner",
         "value": 26,
-        "rank": 94307
+        "rank": 94344
       },
       {
         "key": "clue_scrolls_easy",
         "value": 26,
-        "rank": 118719
+        "rank": 118745
       },
       {
         "key": "clue_scrolls_medium",
         "value": 25,
-        "rank": 152773
+        "rank": 152824
       },
       {
         "key": "clue_scrolls_hard",
         "value": 23,
-        "rank": 165130
+        "rank": 165160
       },
       {
         "key": "clue_scrolls_elite",
         "value": 1,
-        "rank": 164515
+        "rank": 164530
       },
       {
         "key": "clue_scrolls_master",
@@ -13003,7 +13003,7 @@
       {
         "key": "last_man_standing",
         "value": 583,
-        "rank": 82570
+        "rank": 82574
       },
       {
         "key": "pvp_arena",
@@ -13018,7 +13018,7 @@
       {
         "key": "guardians_of_the_rift",
         "value": 119,
-        "rank": 120855
+        "rank": 120933
       },
       {
         "key": "colosseum_glory",
@@ -13032,8 +13032,8 @@
       }
     ],
     "status": "ok",
-    "checkedAt": "2026-12-08T23:34:26.348Z",
-    "updatedAt": "2026-12-08T23:34:26.348Z"
+    "checkedAt": "2026-12-10T03:03:49.690Z",
+    "updatedAt": "2026-12-10T03:03:49.690Z"
   },
   "collectionLog": {
     "username": "Nonduality",
@@ -13990,7 +13990,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-12-08T23:34:26.348Z",
-    "updatedAt": "2026-12-08T23:34:26.348Z"
+    "checkedAt": "2026-12-10T03:03:49.690Z",
+    "updatedAt": "2026-12-10T03:03:49.690Z"
   }
 }
