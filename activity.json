@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T05:53:17.987Z",
+  "generatedAt": "2026-12-12T05:53:02.036Z",
   "spotify": {
     "current": null,
     "isPlaying": false,
     "recent": [
       {
-        "id": "4UJX7so2d2L2XttE5Pfwm7",
-        "title": "My Apocalypse",
-        "artist": "Escape the Fate",
-        "album": "Dying Is Your Latest Fashion",
-        "image": "https://i.scdn.co/image/ab67616d0000b2732541614ba5551322c8a1a478",
-        "url": "https://open.spotify.com/track/4UJX7so2d2L2XttE5Pfwm7",
-        "durationMs": 283360,
-        "playedAt": "2026-12-10T17:01:34.122Z"
+        "id": "5KX5fs2yfRPZ2E2SYYA4lD",
+        "title": "The Disconnect",
+        "artist": "Counterparts",
+        "album": "The Current Will Carry Us",
+        "image": "https://i.scdn.co/image/ab67616d0000b273c9376ee1bb33cd9cb5066d5b",
+        "url": "https://open.spotify.com/track/5KX5fs2yfRPZ2E2SYYA4lD",
+        "durationMs": 236746,
+        "playedAt": "2026-12-11T19:57:26.250Z"
       },
       {
-        "id": "11WuptzKtcVfPMYaf5aook",
-        "title": "She Got It",
-        "artist": "2 Pistols, T-Pain, Tay Dizm",
-        "album": "Death Before Dishonor",
-        "image": "https://i.scdn.co/image/ab67616d0000b27331cdea8c88e8b611a8583418",
-        "url": "https://open.spotify.com/track/11WuptzKtcVfPMYaf5aook",
-        "durationMs": 274053,
-        "playedAt": "2026-12-09T21:58:02.298Z"
+        "id": "05NRKMTDuXA5ehLLe0wtL0",
+        "title": "Dez Moines",
+        "artist": "The Devil Wears Prada",
+        "album": "With Roots Above And Branches Below (Standard Edition)",
+        "image": "https://i.scdn.co/image/ab67616d0000b273584436351167d3a7fa27376f",
+        "url": "https://open.spotify.com/track/05NRKMTDuXA5ehLLe0wtL0",
+        "durationMs": 243600,
+        "playedAt": "2026-12-11T19:53:29Z"
       },
       {
-        "id": "1KIQ0RscHwxXPJUvhuO5Bl",
-        "title": "Red Nose",
-        "artist": "Sage The Gemini",
-        "album": "Remember Me",
-        "image": "https://i.scdn.co/image/ab67616d0000b273e86422731c4379b0a28ab2c5",
-        "url": "https://open.spotify.com/track/1KIQ0RscHwxXPJUvhuO5Bl",
-        "durationMs": 193200,
-        "playedAt": "2026-12-09T21:53:27.729Z"
+        "id": "0htbb9uiJWwqgsO2Su7gJr",
+        "title": "No Love Without Despair",
+        "artist": "Hollow Front",
+        "album": "No Love Without Despair",
+        "image": "https://i.scdn.co/image/ab67616d0000b273208665df3e1b6c35fec53587",
+        "url": "https://open.spotify.com/track/0htbb9uiJWwqgsO2Su7gJr",
+        "durationMs": 219735,
+        "playedAt": "2026-12-11T19:49:24.891Z"
       },
       {
-        "id": "6zMUIb4uce1CzpbjR3vMdN",
-        "title": "Foolish",
-        "artist": "Ashanti",
-        "album": "Ashanti",
-        "image": "https://i.scdn.co/image/ab67616d0000b2730ce7276f98d22a40865d9f0a",
-        "url": "https://open.spotify.com/track/6zMUIb4uce1CzpbjR3vMdN",
-        "durationMs": 227386,
-        "playedAt": "2026-12-09T21:50:14.049Z"
+        "id": "6n0UKKVdHb4kkPG5MWIJ4w",
+        "title": "Black & Blue - 2026 Repented",
+        "artist": "Bring Me The Horizon",
+        "album": "Count Your Blessings | Repented",
+        "image": "https://i.scdn.co/image/ab67616d0000b273f71b9303698be44cdede2ac8",
+        "url": "https://open.spotify.com/track/6n0UKKVdHb4kkPG5MWIJ4w",
+        "durationMs": 272967,
+        "playedAt": "2026-12-11T17:34:00.612Z"
       },
       {
-        "id": "0Uyh92tLyb9JawG8lmWCzJ",
-        "title": "Differences",
-        "artist": "Ginuwine",
-        "album": "The Life",
-        "image": "https://i.scdn.co/image/ab67616d0000b273a7a72fa27131a7aa9048e738",
-        "url": "https://open.spotify.com/track/0Uyh92tLyb9JawG8lmWCzJ",
-        "durationMs": 265533,
-        "playedAt": "2026-12-09T21:46:26.173Z"
+        "id": "21J8rtpDEUMylZvPTG8Sre",
+        "title": "For The Heart",
+        "artist": "Ends In Tragedy",
+        "album": "Angel Wings In A Violent Sky",
+        "image": "https://i.scdn.co/image/ab67616d0000b273407654de1ea22bcf3894b824",
+        "url": "https://open.spotify.com/track/21J8rtpDEUMylZvPTG8Sre",
+        "durationMs": 212000,
+        "playedAt": "2026-12-11T17:28:01.392Z"
       },
       {
-        "id": "6Y3WvyUG9iE5bQYg38SPtQ",
-        "title": "Be Without You - Kendu Mix",
-        "artist": "Mary J. Blige",
-        "album": "The Breakthrough",
-        "image": "https://i.scdn.co/image/ab67616d0000b2731f6c43d16c3d2c3685f81735",
-        "url": "https://open.spotify.com/track/6Y3WvyUG9iE5bQYg38SPtQ",
-        "durationMs": 246333,
-        "playedAt": "2026-12-09T21:41:07.979Z"
+        "id": "2cX4m4z3nuAUKFNuLAbvGd",
+        "title": "The Promise of Garnet Eyes",
+        "artist": "Foreign Hands",
+        "album": "The Promise of Garnet Eyes",
+        "image": "https://i.scdn.co/image/ab67616d0000b273acfd1c236bd1144b97b99c36",
+        "url": "https://open.spotify.com/track/2cX4m4z3nuAUKFNuLAbvGd",
+        "durationMs": 133363,
+        "playedAt": "2026-12-11T17:24:28.788Z"
       },
       {
-        "id": "7lurcq2Yw96B1K0KOJAHxg",
-        "title": "Southside",
-        "artist": "Lloyd, Ashanti",
-        "album": "Southside",
-        "image": "https://i.scdn.co/image/ab67616d0000b273e213564c0bf56010599fe0a6",
-        "url": "https://open.spotify.com/track/7lurcq2Yw96B1K0KOJAHxg",
-        "durationMs": 277840,
-        "playedAt": "2026-12-09T21:37:01.085Z"
+        "id": "5mzakdgHfVoysai82oLK2I",
+        "title": "Impossible Things",
+        "artist": "Reality.",
+        "album": "A Fractured Horizon",
+        "image": "https://i.scdn.co/image/ab67616d0000b273fe9cae2803387f9bd3505c37",
+        "url": "https://open.spotify.com/track/5mzakdgHfVoysai82oLK2I",
+        "durationMs": 319174,
+        "playedAt": "2026-12-11T17:22:14.993Z"
       },
       {
-        "id": "5hF2LnbkpnXCkksMSeWcxZ",
-        "title": "Pullin' Me Back",
-        "artist": "Chingy, Tyrese",
-        "album": "Hoodstar (Deluxe Edition)",
-        "image": "https://i.scdn.co/image/ab67616d0000b27359598dc11a3c71ad02b58078",
-        "url": "https://open.spotify.com/track/5hF2LnbkpnXCkksMSeWcxZ",
-        "durationMs": 234133,
-        "playedAt": "2026-12-09T21:32:22.785Z"
+        "id": "5qhlC4Rzals34zxovrPzKp",
+        "title": "Ice Box",
+        "artist": "Omarion",
+        "album": "21",
+        "image": "https://i.scdn.co/image/ab67616d0000b273e46949ba98bda55f555941b3",
+        "url": "https://open.spotify.com/track/5qhlC4Rzals34zxovrPzKp",
+        "durationMs": 256426,
+        "playedAt": "2026-12-11T17:19:18.162Z"
       }
     ],
     "observed": {
@@ -12044,7 +12044,7 @@
         },
         {
           "month": "2026-12",
-          "plays": 100,
+          "plays": 109,
           "artists": [
             {
               "id": "0lZoBs4Pzo7R89JM9lxwoT",
@@ -12440,7 +12440,7 @@
               "id": "0f5nVCcR06GX8Qikz0COtT",
               "name": "Omarion",
               "url": "https://open.spotify.com/artist/0f5nVCcR06GX8Qikz0COtT",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "296LotOmbj7eOX7r9l46fK",
@@ -12537,6 +12537,48 @@
               "name": "Bush",
               "url": "https://open.spotify.com/artist/78SHxLdtysAXgywQ4vE0Oa",
               "plays": 1
+            },
+            {
+              "id": "5LyRnL0rysObxDRxzSfV1z",
+              "name": "Counterparts",
+              "url": "https://open.spotify.com/artist/5LyRnL0rysObxDRxzSfV1z",
+              "plays": 1
+            },
+            {
+              "id": "0NbQe5CNgh4YApOCDuHSjb",
+              "name": "The Devil Wears Prada",
+              "url": "https://open.spotify.com/artist/0NbQe5CNgh4YApOCDuHSjb",
+              "plays": 1
+            },
+            {
+              "id": "50YmW8f4U5IxTIwYI9mGAe",
+              "name": "Hollow Front",
+              "url": "https://open.spotify.com/artist/50YmW8f4U5IxTIwYI9mGAe",
+              "plays": 1
+            },
+            {
+              "id": "1Ffb6ejR6Fe5IamqA5oRUF",
+              "name": "Bring Me The Horizon",
+              "url": "https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF",
+              "plays": 1
+            },
+            {
+              "id": "6pOD0fG5OzdRVdAt52k1RR",
+              "name": "Ends In Tragedy",
+              "url": "https://open.spotify.com/artist/6pOD0fG5OzdRVdAt52k1RR",
+              "plays": 1
+            },
+            {
+              "id": "09RKiiT2NAJ7qYoAGOYu9w",
+              "name": "Foreign Hands",
+              "url": "https://open.spotify.com/artist/09RKiiT2NAJ7qYoAGOYu9w",
+              "plays": 1
+            },
+            {
+              "id": "373p8lAEMjfqVoIyOnEvzv",
+              "name": "Reality.",
+              "url": "https://open.spotify.com/artist/373p8lAEMjfqVoIyOnEvzv",
+              "plays": 2
             }
           ],
           "tracks": [
@@ -13323,26 +13365,90 @@
               "url": "https://open.spotify.com/track/5buITai6eMzU8rJonMEI6e",
               "image": "https://i.scdn.co/image/ab67616d0000b2731581237e4d580feafaed6bc0",
               "plays": 1
+            },
+            {
+              "id": "5KX5fs2yfRPZ2E2SYYA4lD",
+              "title": "The Disconnect",
+              "artist": "Counterparts",
+              "url": "https://open.spotify.com/track/5KX5fs2yfRPZ2E2SYYA4lD",
+              "image": "https://i.scdn.co/image/ab67616d0000b273c9376ee1bb33cd9cb5066d5b",
+              "plays": 1
+            },
+            {
+              "id": "05NRKMTDuXA5ehLLe0wtL0",
+              "title": "Dez Moines",
+              "artist": "The Devil Wears Prada",
+              "url": "https://open.spotify.com/track/05NRKMTDuXA5ehLLe0wtL0",
+              "image": "https://i.scdn.co/image/ab67616d0000b273584436351167d3a7fa27376f",
+              "plays": 1
+            },
+            {
+              "id": "0htbb9uiJWwqgsO2Su7gJr",
+              "title": "No Love Without Despair",
+              "artist": "Hollow Front",
+              "url": "https://open.spotify.com/track/0htbb9uiJWwqgsO2Su7gJr",
+              "image": "https://i.scdn.co/image/ab67616d0000b273208665df3e1b6c35fec53587",
+              "plays": 1
+            },
+            {
+              "id": "6n0UKKVdHb4kkPG5MWIJ4w",
+              "title": "Black & Blue - 2026 Repented",
+              "artist": "Bring Me The Horizon",
+              "url": "https://open.spotify.com/track/6n0UKKVdHb4kkPG5MWIJ4w",
+              "image": "https://i.scdn.co/image/ab67616d0000b273f71b9303698be44cdede2ac8",
+              "plays": 1
+            },
+            {
+              "id": "21J8rtpDEUMylZvPTG8Sre",
+              "title": "For The Heart",
+              "artist": "Ends In Tragedy",
+              "url": "https://open.spotify.com/track/21J8rtpDEUMylZvPTG8Sre",
+              "image": "https://i.scdn.co/image/ab67616d0000b273407654de1ea22bcf3894b824",
+              "plays": 1
+            },
+            {
+              "id": "2cX4m4z3nuAUKFNuLAbvGd",
+              "title": "The Promise of Garnet Eyes",
+              "artist": "Foreign Hands",
+              "url": "https://open.spotify.com/track/2cX4m4z3nuAUKFNuLAbvGd",
+              "image": "https://i.scdn.co/image/ab67616d0000b273acfd1c236bd1144b97b99c36",
+              "plays": 1
+            },
+            {
+              "id": "5mzakdgHfVoysai82oLK2I",
+              "title": "Impossible Things",
+              "artist": "Reality.",
+              "url": "https://open.spotify.com/track/5mzakdgHfVoysai82oLK2I",
+              "image": "https://i.scdn.co/image/ab67616d0000b273fe9cae2803387f9bd3505c37",
+              "plays": 2
+            },
+            {
+              "id": "5qhlC4Rzals34zxovrPzKp",
+              "title": "Ice Box",
+              "artist": "Omarion",
+              "url": "https://open.spotify.com/track/5qhlC4Rzals34zxovrPzKp",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e46949ba98bda55f555941b3",
+              "plays": 1
             }
           ]
         }
       ],
-      "lastPlayedAt": "2026-12-10T17:01:34.122Z",
+      "lastPlayedAt": "2026-12-11T19:57:26.250Z",
       "lastKeys": [
-        "[1796922094122,\"4UJX7so2d2L2XttE5Pfwm7\"]"
+        "[1797019046250,\"5KX5fs2yfRPZ2E2SYYA4lD\"]"
       ],
       "from": "2026-09-08T21:25:30.393Z",
-      "through": "2026-12-10T17:01:34.122Z"
+      "through": "2026-12-11T19:57:26.250Z"
     },
     "status": "ok",
-    "checkedAt": "2026-12-11T05:53:17.987Z",
-    "updatedAt": "2026-12-11T05:53:17.987Z"
+    "checkedAt": "2026-12-12T05:53:02.036Z",
+    "updatedAt": "2026-12-12T05:53:02.036Z"
   },
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-12-11T05:53:17.987Z",
-    "updatedAt": "2026-12-11T05:53:17.987Z"
+    "checkedAt": "2026-12-12T05:53:02.036Z",
+    "updatedAt": "2026-12-12T05:53:02.036Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -13352,156 +13458,156 @@
     "playerId": 3375407,
     "type": "ironman",
     "combat": 100,
-    "snapshotAt": "2026-12-11T05:53:19.185Z",
+    "snapshotAt": "2026-12-12T05:53:03.275Z",
     "skills": [
       {
         "key": "overall",
         "value": 1798,
-        "rank": 182200,
+        "rank": 182278,
         "xp": 37491123
       },
       {
         "key": "attack",
         "value": 75,
-        "rank": 220467,
+        "rank": 220540,
         "xp": 1246229
       },
       {
         "key": "defence",
         "value": 76,
-        "rank": 194701,
+        "rank": 194794,
         "xp": 1458538
       },
       {
         "key": "strength",
         "value": 82,
-        "rank": 234722,
+        "rank": 234802,
         "xp": 2469934
       },
       {
         "key": "hitpoints",
         "value": 85,
-        "rank": 207375,
+        "rank": 207454,
         "xp": 3394027
       },
       {
         "key": "ranged",
         "value": 80,
-        "rank": 211906,
+        "rank": 211965,
         "xp": 2067559
       },
       {
         "key": "prayer",
         "value": 70,
-        "rank": 178538,
+        "rank": 178609,
         "xp": 797055
       },
       {
         "key": "magic",
         "value": 85,
-        "rank": 171499,
+        "rank": 171573,
         "xp": 3536497
       },
       {
         "key": "cooking",
         "value": 73,
-        "rank": 242823,
+        "rank": 242894,
         "xp": 1009788
       },
       {
         "key": "woodcutting",
         "value": 71,
-        "rank": 276391,
+        "rank": 276491,
         "xp": 892111
       },
       {
         "key": "fletching",
         "value": 69,
-        "rank": 263314,
+        "rank": 263399,
         "xp": 673770
       },
       {
         "key": "fishing",
         "value": 71,
-        "rank": 293577,
+        "rank": 293657,
         "xp": 868682
       },
       {
         "key": "firemaking",
         "value": 92,
-        "rank": 200348,
+        "rank": 200406,
         "xp": 6714107
       },
       {
         "key": "crafting",
         "value": 74,
-        "rank": 210633,
+        "rank": 210713,
         "xp": 1119306
       },
       {
         "key": "smithing",
         "value": 73,
-        "rank": 181377,
+        "rank": 181454,
         "xp": 1056025
       },
       {
         "key": "mining",
         "value": 73,
-        "rank": 266478,
+        "rank": 266592,
         "xp": 1010453
       },
       {
         "key": "herblore",
         "value": 72,
-        "rank": 178969,
+        "rank": 179038,
         "xp": 925913
       },
       {
         "key": "agility",
         "value": 77,
-        "rank": 160219,
+        "rank": 160277,
         "xp": 1489175
       },
       {
         "key": "thieving",
         "value": 73,
-        "rank": 238690,
+        "rank": 238773,
         "xp": 993013
       },
       {
         "key": "slayer",
         "value": 69,
-        "rank": 213435,
+        "rank": 213513,
         "xp": 722292
       },
       {
         "key": "farming",
         "value": 80,
-        "rank": 180834,
+        "rank": 180907,
         "xp": 2026760
       },
       {
         "key": "runecrafting",
         "value": 70,
-        "rank": 154048,
+        "rank": 154121,
         "xp": 784158
       },
       {
         "key": "hunter",
         "value": 72,
-        "rank": 239514,
+        "rank": 239603,
         "xp": 947961
       },
       {
         "key": "construction",
         "value": 71,
-        "rank": 164690,
+        "rank": 164752,
         "xp": 830134
       },
       {
         "key": "sailing",
         "value": 65,
-        "rank": 98161,
+        "rank": 98289,
         "xp": 457636
       }
     ],
@@ -13514,27 +13620,27 @@
       {
         "key": "barrows_chests",
         "value": 151,
-        "rank": 145974
+        "rank": 146023
       },
       {
         "key": "brutus",
         "value": 122,
-        "rank": 57493
+        "rank": 57558
       },
       {
         "key": "calvarion",
         "value": 17,
-        "rank": 84194
+        "rank": 84229
       },
       {
         "key": "crazy_archaeologist",
         "value": 31,
-        "rank": 91657
+        "rank": 91688
       },
       {
         "key": "dagannoth_rex",
         "value": 237,
-        "rank": 60944
+        "rank": 60968
       },
       {
         "key": "giant_mole",
@@ -13544,17 +13650,17 @@
       {
         "key": "hespori",
         "value": 24,
-        "rank": 141254
+        "rank": 141288
       },
       {
         "key": "lunar_chests",
         "value": 118,
-        "rank": 93909
+        "rank": 93988
       },
       {
         "key": "mad_angel",
         "value": 19,
-        "rank": 39456
+        "rank": 39573
       },
       {
         "key": "obor",
@@ -13564,12 +13670,12 @@
       {
         "key": "scurrius",
         "value": 19,
-        "rank": 82213
+        "rank": 82262
       },
       {
         "key": "tempoross",
         "value": 96,
-        "rank": 110457
+        "rank": 110505
       },
       {
         "key": "the_gauntlet",
@@ -13579,12 +13685,12 @@
       {
         "key": "the_corrupted_gauntlet",
         "value": 240,
-        "rank": 74817
+        "rank": 74858
       },
       {
         "key": "the_royal_titans",
         "value": 40,
-        "rank": 109046
+        "rank": 109133
       },
       {
         "key": "tztok_jad",
@@ -13594,12 +13700,12 @@
       {
         "key": "wintertodt",
         "value": 354,
-        "rank": 166373
+        "rank": 166415
       },
       {
         "key": "zalcano",
         "value": 46,
-        "rank": 50911
+        "rank": 50930
       }
     ],
     "activities": [
@@ -13616,32 +13722,32 @@
       {
         "key": "clue_scrolls_all",
         "value": 101,
-        "rank": 161342
+        "rank": 161379
       },
       {
         "key": "clue_scrolls_beginner",
         "value": 26,
-        "rank": 94387
+        "rank": 94416
       },
       {
         "key": "clue_scrolls_easy",
         "value": 26,
-        "rank": 118785
+        "rank": 118817
       },
       {
         "key": "clue_scrolls_medium",
         "value": 25,
-        "rank": 152864
+        "rank": 152906
       },
       {
         "key": "clue_scrolls_hard",
         "value": 23,
-        "rank": 165196
+        "rank": 165227
       },
       {
         "key": "clue_scrolls_elite",
         "value": 1,
-        "rank": 164537
+        "rank": 164553
       },
       {
         "key": "clue_scrolls_master",
@@ -13651,7 +13757,7 @@
       {
         "key": "last_man_standing",
         "value": 583,
-        "rank": 82580
+        "rank": 82585
       },
       {
         "key": "pvp_arena",
@@ -13666,7 +13772,7 @@
       {
         "key": "guardians_of_the_rift",
         "value": 119,
-        "rank": 120987
+        "rank": 121051
       },
       {
         "key": "colosseum_glory",
@@ -13680,8 +13786,8 @@
       }
     ],
     "status": "ok",
-    "checkedAt": "2026-12-11T05:53:17.987Z",
-    "updatedAt": "2026-12-11T05:53:17.987Z"
+    "checkedAt": "2026-12-12T05:53:02.036Z",
+    "updatedAt": "2026-12-12T05:53:02.036Z"
   },
   "collectionLog": {
     "username": "Nonduality",
@@ -14638,7 +14744,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-12-11T05:53:17.987Z",
-    "updatedAt": "2026-12-11T05:53:17.987Z"
+    "checkedAt": "2026-12-12T05:53:02.036Z",
+    "updatedAt": "2026-12-12T05:53:02.036Z"
   }
 }
