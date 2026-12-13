@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T05:53:02.036Z",
+  "generatedAt": "2026-12-13T04:28:04.346Z",
   "spotify": {
     "current": null,
     "isPlaying": false,
     "recent": [
       {
-        "id": "5KX5fs2yfRPZ2E2SYYA4lD",
-        "title": "The Disconnect",
-        "artist": "Counterparts",
-        "album": "The Current Will Carry Us",
-        "image": "https://i.scdn.co/image/ab67616d0000b273c9376ee1bb33cd9cb5066d5b",
-        "url": "https://open.spotify.com/track/5KX5fs2yfRPZ2E2SYYA4lD",
-        "durationMs": 236746,
-        "playedAt": "2026-12-11T19:57:26.250Z"
+        "id": "3vxvz0JoRDvnx2jG9oPljA",
+        "title": "Love You Anyway",
+        "artist": "The Marías",
+        "album": "Submarine",
+        "image": "https://i.scdn.co/image/ab67616d0000b2738aa339341a0b0c813909c831",
+        "url": "https://open.spotify.com/track/3vxvz0JoRDvnx2jG9oPljA",
+        "durationMs": 237133,
+        "playedAt": "2026-12-12T21:11:15.777Z"
       },
       {
-        "id": "05NRKMTDuXA5ehLLe0wtL0",
-        "title": "Dez Moines",
-        "artist": "The Devil Wears Prada",
-        "album": "With Roots Above And Branches Below (Standard Edition)",
-        "image": "https://i.scdn.co/image/ab67616d0000b273584436351167d3a7fa27376f",
-        "url": "https://open.spotify.com/track/05NRKMTDuXA5ehLLe0wtL0",
-        "durationMs": 243600,
-        "playedAt": "2026-12-11T19:53:29Z"
+        "id": "4mJtdc1xi7VN8Tn7c2aKvI",
+        "title": "AMERICAN GIRL",
+        "artist": "Tiffany Day",
+        "album": "HALO",
+        "image": "https://i.scdn.co/image/ab67616d0000b273b5b273ebd1632a05019cd75c",
+        "url": "https://open.spotify.com/track/4mJtdc1xi7VN8Tn7c2aKvI",
+        "durationMs": 176363,
+        "playedAt": "2026-12-12T21:07:18.214Z"
       },
       {
-        "id": "0htbb9uiJWwqgsO2Su7gJr",
-        "title": "No Love Without Despair",
-        "artist": "Hollow Front",
-        "album": "No Love Without Despair",
-        "image": "https://i.scdn.co/image/ab67616d0000b273208665df3e1b6c35fec53587",
-        "url": "https://open.spotify.com/track/0htbb9uiJWwqgsO2Su7gJr",
-        "durationMs": 219735,
-        "playedAt": "2026-12-11T19:49:24.891Z"
+        "id": "2Zk7GbM6pfouSACjW1gtcE",
+        "title": "Pull Up",
+        "artist": "Collect 200",
+        "album": "Pull Up",
+        "image": "https://i.scdn.co/image/ab67616d0000b273c53231c29468df250665a62b",
+        "url": "https://open.spotify.com/track/2Zk7GbM6pfouSACjW1gtcE",
+        "durationMs": 155538,
+        "playedAt": "2026-12-12T21:04:21.277Z"
       },
       {
-        "id": "6n0UKKVdHb4kkPG5MWIJ4w",
-        "title": "Black & Blue - 2026 Repented",
-        "artist": "Bring Me The Horizon",
-        "album": "Count Your Blessings | Repented",
-        "image": "https://i.scdn.co/image/ab67616d0000b273f71b9303698be44cdede2ac8",
-        "url": "https://open.spotify.com/track/6n0UKKVdHb4kkPG5MWIJ4w",
-        "durationMs": 272967,
-        "playedAt": "2026-12-11T17:34:00.612Z"
+        "id": "3tgHGoK5ItQv2q2yqggxlb",
+        "title": "Secrets (Your Fire)",
+        "artist": "Magdalena Bay",
+        "album": "Mercurial World",
+        "image": "https://i.scdn.co/image/ab67616d0000b2730ecbdac77e72dc16719a3e89",
+        "url": "https://open.spotify.com/track/3tgHGoK5ItQv2q2yqggxlb",
+        "durationMs": 245897,
+        "playedAt": "2026-12-12T21:01:45.230Z"
       },
       {
-        "id": "21J8rtpDEUMylZvPTG8Sre",
-        "title": "For The Heart",
-        "artist": "Ends In Tragedy",
-        "album": "Angel Wings In A Violent Sky",
-        "image": "https://i.scdn.co/image/ab67616d0000b273407654de1ea22bcf3894b824",
-        "url": "https://open.spotify.com/track/21J8rtpDEUMylZvPTG8Sre",
-        "durationMs": 212000,
-        "playedAt": "2026-12-11T17:28:01.392Z"
+        "id": "1NXbNEAcPvY5G1xvfN57aA",
+        "title": "Dracula",
+        "artist": "Tame Impala",
+        "album": "Deadbeat",
+        "image": "https://i.scdn.co/image/ab67616d0000b273208500450dcd0fd294d7bd3b",
+        "url": "https://open.spotify.com/track/1NXbNEAcPvY5G1xvfN57aA",
+        "durationMs": 205308,
+        "playedAt": "2026-12-12T20:57:38.927Z"
       },
       {
-        "id": "2cX4m4z3nuAUKFNuLAbvGd",
-        "title": "The Promise of Garnet Eyes",
-        "artist": "Foreign Hands",
-        "album": "The Promise of Garnet Eyes",
-        "image": "https://i.scdn.co/image/ab67616d0000b273acfd1c236bd1144b97b99c36",
-        "url": "https://open.spotify.com/track/2cX4m4z3nuAUKFNuLAbvGd",
-        "durationMs": 133363,
-        "playedAt": "2026-12-11T17:24:28.788Z"
+        "id": "0rLtUuQgwIlw6vv2eqHKdt",
+        "title": "BEAT UP CHANEL$",
+        "artist": "Slayyyter",
+        "album": "WOR$T GIRL IN AMERICA",
+        "image": "https://i.scdn.co/image/ab67616d0000b2734c6a0c9499470002aa8ba96f",
+        "url": "https://open.spotify.com/track/0rLtUuQgwIlw6vv2eqHKdt",
+        "durationMs": 198937,
+        "playedAt": "2026-12-12T20:54:13.064Z"
       },
       {
-        "id": "5mzakdgHfVoysai82oLK2I",
-        "title": "Impossible Things",
-        "artist": "Reality.",
-        "album": "A Fractured Horizon",
-        "image": "https://i.scdn.co/image/ab67616d0000b273fe9cae2803387f9bd3505c37",
-        "url": "https://open.spotify.com/track/5mzakdgHfVoysai82oLK2I",
-        "durationMs": 319174,
-        "playedAt": "2026-12-11T17:22:14.993Z"
+        "id": "26m4l5G7Uw92v6vmmtlwhi",
+        "title": "expectations (feat. Chappell Roan)",
+        "artist": "Olivia Rodrigo, Chappell Roan",
+        "album": "expectations (feat. Chappell Roan) [wheel of misfortune]",
+        "image": "https://i.scdn.co/image/ab67616d0000b273609b15ffbc826411e19226da",
+        "url": "https://open.spotify.com/track/26m4l5G7Uw92v6vmmtlwhi",
+        "durationMs": 223935,
+        "playedAt": "2026-12-12T20:50:53.359Z"
       },
       {
-        "id": "5qhlC4Rzals34zxovrPzKp",
-        "title": "Ice Box",
-        "artist": "Omarion",
-        "album": "21",
-        "image": "https://i.scdn.co/image/ab67616d0000b273e46949ba98bda55f555941b3",
-        "url": "https://open.spotify.com/track/5qhlC4Rzals34zxovrPzKp",
-        "durationMs": 256426,
-        "playedAt": "2026-12-11T17:19:18.162Z"
+        "id": "00NBV5yy54hCdskHAHoS7e",
+        "title": "THEY KNOW",
+        "artist": "BexBlu, Paul Stephan, Unknown T",
+        "album": "ALWAYS MOVING",
+        "image": "https://i.scdn.co/image/ab67616d0000b273ea5875be116fb12b84638637",
+        "url": "https://open.spotify.com/track/00NBV5yy54hCdskHAHoS7e",
+        "durationMs": 262285,
+        "playedAt": "2026-12-12T17:11:40.531Z"
       }
     ],
     "observed": {
@@ -12044,7 +12044,7 @@
         },
         {
           "month": "2026-12",
-          "plays": 109,
+          "plays": 125,
           "artists": [
             {
               "id": "0lZoBs4Pzo7R89JM9lxwoT",
@@ -12170,7 +12170,7 @@
               "id": "3UtzOHYm3lQALkKzVD4wyO",
               "name": "Fcukers",
               "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "3MdXrJWsbVzdn6fe5JYkSQ",
@@ -12230,7 +12230,7 @@
               "id": "5y2ymtnwjo4qwclZR9512J",
               "name": "concealer.",
               "url": "https://open.spotify.com/artist/5y2ymtnwjo4qwclZR9512J",
-              "plays": 3
+              "plays": 4
             },
             {
               "id": "4gvjmrtzydbMpyJaXUtwvP",
@@ -12579,6 +12579,168 @@
               "name": "Reality.",
               "url": "https://open.spotify.com/artist/373p8lAEMjfqVoIyOnEvzv",
               "plays": 2
+            },
+            {
+              "id": "2sSGPbdZJkaSE2AbcGOACx",
+              "name": "The Marías",
+              "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx",
+              "plays": 1
+            },
+            {
+              "id": "5D5Qbe1lf3aMnLsPSzXItu",
+              "name": "Tiffany Day",
+              "url": "https://open.spotify.com/artist/5D5Qbe1lf3aMnLsPSzXItu",
+              "plays": 1
+            },
+            {
+              "id": "3MFpHeyqVwW0n7mZbJPNyE",
+              "name": "Collect 200",
+              "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE",
+              "plays": 1
+            },
+            {
+              "id": "1oPRcJUkloHaRLYx0olBLJ",
+              "name": "Magdalena Bay",
+              "url": "https://open.spotify.com/artist/1oPRcJUkloHaRLYx0olBLJ",
+              "plays": 1
+            },
+            {
+              "id": "5INjqkS1o8h1imAzPqGZBb",
+              "name": "Tame Impala",
+              "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
+              "plays": 1
+            },
+            {
+              "id": "4QM5QCHicznALtX885CnZC",
+              "name": "Slayyyter",
+              "url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC",
+              "plays": 2
+            },
+            {
+              "id": "1McMsnEElThX1knmY4oliG",
+              "name": "Olivia Rodrigo",
+              "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG",
+              "plays": 1
+            },
+            {
+              "id": "7GlBOeep6PqTfFi59PTUUN",
+              "name": "Chappell Roan",
+              "url": "https://open.spotify.com/artist/7GlBOeep6PqTfFi59PTUUN",
+              "plays": 1
+            },
+            {
+              "id": "5pXt1B1htTEbkBbQrgNbhy",
+              "name": "BexBlu",
+              "url": "https://open.spotify.com/artist/5pXt1B1htTEbkBbQrgNbhy",
+              "plays": 1
+            },
+            {
+              "id": "4mJjROPMjSeN3bcyUR2sXF",
+              "name": "Paul Stephan",
+              "url": "https://open.spotify.com/artist/4mJjROPMjSeN3bcyUR2sXF",
+              "plays": 1
+            },
+            {
+              "id": "3iAhNz3e31lBuXYOsqGsf3",
+              "name": "Unknown T",
+              "url": "https://open.spotify.com/artist/3iAhNz3e31lBuXYOsqGsf3",
+              "plays": 1
+            },
+            {
+              "id": "3l1C23aRp4lfkBK3lLAp2m",
+              "name": "Toddla T",
+              "url": "https://open.spotify.com/artist/3l1C23aRp4lfkBK3lLAp2m",
+              "plays": 1
+            },
+            {
+              "id": "1ctkPiRW4pNvaQf7zjQr8b",
+              "name": "Maxsta",
+              "url": "https://open.spotify.com/artist/1ctkPiRW4pNvaQf7zjQr8b",
+              "plays": 1
+            },
+            {
+              "id": "54iPbYaY3KhR3Z0uLEohDu",
+              "name": "Streako",
+              "url": "https://open.spotify.com/artist/54iPbYaY3KhR3Z0uLEohDu",
+              "plays": 1
+            },
+            {
+              "id": "59xO9fcBe57gUp4VH2wDk8",
+              "name": "STEEZE FACTORY",
+              "url": "https://open.spotify.com/artist/59xO9fcBe57gUp4VH2wDk8",
+              "plays": 1
+            },
+            {
+              "id": "1IZYTXCX9UY0egAsFGM5IT",
+              "name": "Jay Leone",
+              "url": "https://open.spotify.com/artist/1IZYTXCX9UY0egAsFGM5IT",
+              "plays": 1
+            },
+            {
+              "id": "7CRXctdIo7JWaQ7hnsBoqr",
+              "name": "STRETCH",
+              "url": "https://open.spotify.com/artist/7CRXctdIo7JWaQ7hnsBoqr",
+              "plays": 1
+            },
+            {
+              "id": "0rP1JrlHuwm3oS32Hpli8J",
+              "name": "Melvillous",
+              "url": "https://open.spotify.com/artist/0rP1JrlHuwm3oS32Hpli8J",
+              "plays": 1
+            },
+            {
+              "id": "2JqtYZ03XpT0nwBsotOpKu",
+              "name": "Blessed",
+              "url": "https://open.spotify.com/artist/2JqtYZ03XpT0nwBsotOpKu",
+              "plays": 1
+            },
+            {
+              "id": "5hvLHBb9EkdCbE5oiKd2dw",
+              "name": "MONRO£",
+              "url": "https://open.spotify.com/artist/5hvLHBb9EkdCbE5oiKd2dw",
+              "plays": 1
+            },
+            {
+              "id": "4Ge8xMJNwt6EEXOzVXju9a",
+              "name": "Caroline Polachek",
+              "url": "https://open.spotify.com/artist/4Ge8xMJNwt6EEXOzVXju9a",
+              "plays": 1
+            },
+            {
+              "id": "7sfn5Z6ItzDkOF9cYzxWPZ",
+              "name": "jigitz",
+              "url": "https://open.spotify.com/artist/7sfn5Z6ItzDkOF9cYzxWPZ",
+              "plays": 1
+            },
+            {
+              "id": "5YYrWH3w4JYijU4JZrOXWA",
+              "name": "Rose Gray",
+              "url": "https://open.spotify.com/artist/5YYrWH3w4JYijU4JZrOXWA",
+              "plays": 1
+            },
+            {
+              "id": "7pyhre5oEEFMqcgMEvJY7q",
+              "name": "Sky Ferreira",
+              "url": "https://open.spotify.com/artist/7pyhre5oEEFMqcgMEvJY7q",
+              "plays": 1
+            },
+            {
+              "id": "3M3wTTCDwicRubwMyHyEDy",
+              "name": "Shygirl",
+              "url": "https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy",
+              "plays": 1
+            },
+            {
+              "id": "5QuBVnBPEzwYvFrgBbwpmU",
+              "name": "Empress Of",
+              "url": "https://open.spotify.com/artist/5QuBVnBPEzwYvFrgBbwpmU",
+              "plays": 1
+            },
+            {
+              "id": "1ofhNTFMyFVSs62cJWG0oj",
+              "name": "Kingdom",
+              "url": "https://open.spotify.com/artist/1ofhNTFMyFVSs62cJWG0oj",
+              "plays": 1
             }
           ],
           "tracks": [
@@ -13429,26 +13591,154 @@
               "url": "https://open.spotify.com/track/5qhlC4Rzals34zxovrPzKp",
               "image": "https://i.scdn.co/image/ab67616d0000b273e46949ba98bda55f555941b3",
               "plays": 1
+            },
+            {
+              "id": "3vxvz0JoRDvnx2jG9oPljA",
+              "title": "Love You Anyway",
+              "artist": "The Marías",
+              "url": "https://open.spotify.com/track/3vxvz0JoRDvnx2jG9oPljA",
+              "image": "https://i.scdn.co/image/ab67616d0000b2738aa339341a0b0c813909c831",
+              "plays": 1
+            },
+            {
+              "id": "4mJtdc1xi7VN8Tn7c2aKvI",
+              "title": "AMERICAN GIRL",
+              "artist": "Tiffany Day",
+              "url": "https://open.spotify.com/track/4mJtdc1xi7VN8Tn7c2aKvI",
+              "image": "https://i.scdn.co/image/ab67616d0000b273b5b273ebd1632a05019cd75c",
+              "plays": 1
+            },
+            {
+              "id": "2Zk7GbM6pfouSACjW1gtcE",
+              "title": "Pull Up",
+              "artist": "Collect 200",
+              "url": "https://open.spotify.com/track/2Zk7GbM6pfouSACjW1gtcE",
+              "image": "https://i.scdn.co/image/ab67616d0000b273c53231c29468df250665a62b",
+              "plays": 1
+            },
+            {
+              "id": "3tgHGoK5ItQv2q2yqggxlb",
+              "title": "Secrets (Your Fire)",
+              "artist": "Magdalena Bay",
+              "url": "https://open.spotify.com/track/3tgHGoK5ItQv2q2yqggxlb",
+              "image": "https://i.scdn.co/image/ab67616d0000b2730ecbdac77e72dc16719a3e89",
+              "plays": 1
+            },
+            {
+              "id": "1NXbNEAcPvY5G1xvfN57aA",
+              "title": "Dracula",
+              "artist": "Tame Impala",
+              "url": "https://open.spotify.com/track/1NXbNEAcPvY5G1xvfN57aA",
+              "image": "https://i.scdn.co/image/ab67616d0000b273208500450dcd0fd294d7bd3b",
+              "plays": 1
+            },
+            {
+              "id": "0rLtUuQgwIlw6vv2eqHKdt",
+              "title": "BEAT UP CHANEL$",
+              "artist": "Slayyyter",
+              "url": "https://open.spotify.com/track/0rLtUuQgwIlw6vv2eqHKdt",
+              "image": "https://i.scdn.co/image/ab67616d0000b2734c6a0c9499470002aa8ba96f",
+              "plays": 1
+            },
+            {
+              "id": "26m4l5G7Uw92v6vmmtlwhi",
+              "title": "expectations (feat. Chappell Roan)",
+              "artist": "Olivia Rodrigo, Chappell Roan",
+              "url": "https://open.spotify.com/track/26m4l5G7Uw92v6vmmtlwhi",
+              "image": "https://i.scdn.co/image/ab67616d0000b273609b15ffbc826411e19226da",
+              "plays": 1
+            },
+            {
+              "id": "00NBV5yy54hCdskHAHoS7e",
+              "title": "THEY KNOW",
+              "artist": "BexBlu, Paul Stephan, Unknown T",
+              "url": "https://open.spotify.com/track/00NBV5yy54hCdskHAHoS7e",
+              "image": "https://i.scdn.co/image/ab67616d0000b273ea5875be116fb12b84638637",
+              "plays": 1
+            },
+            {
+              "id": "2cXwe9XdTuMONl5pIePk1S",
+              "title": "SF Cypher 53",
+              "artist": "Toddla T, Maxsta, Streako, STEEZE FACTORY, Jay Leone, STRETCH, Melvillous, Blessed, MONRO£",
+              "url": "https://open.spotify.com/track/2cXwe9XdTuMONl5pIePk1S",
+              "image": "https://i.scdn.co/image/ab67616d0000b2739ff4b5e2c351b84f471581c3",
+              "plays": 1
+            },
+            {
+              "id": "2wcrQZ7ZJolYEfIaPP9yL4",
+              "title": "Hit Me Where It Hurts",
+              "artist": "Caroline Polachek",
+              "url": "https://open.spotify.com/track/2wcrQZ7ZJolYEfIaPP9yL4",
+              "image": "https://i.scdn.co/image/ab67616d0000b273bd87b166ce7b295e477a64c0",
+              "plays": 1
+            },
+            {
+              "id": "4IDPfeWZiHB6YtkkW3VgQI",
+              "title": "someone else",
+              "artist": "jigitz, Rose Gray",
+              "url": "https://open.spotify.com/track/4IDPfeWZiHB6YtkkW3VgQI",
+              "image": "https://i.scdn.co/image/ab67616d0000b273988528c4d4e890a12301fe2f",
+              "plays": 1
+            },
+            {
+              "id": "70v5mCvyPRquTyU7qTIU81",
+              "title": "Everything Is Embarrassing",
+              "artist": "Sky Ferreira",
+              "url": "https://open.spotify.com/track/70v5mCvyPRquTyU7qTIU81",
+              "image": "https://i.scdn.co/image/ab67616d0000b273af1115d3ae5dad6cf7210dbe",
+              "plays": 1
+            },
+            {
+              "id": "1wZG6fNNoPf1eyxP5oeDkr",
+              "title": "perfect woman",
+              "artist": "Slayyyter",
+              "url": "https://open.spotify.com/track/1wZG6fNNoPf1eyxP5oeDkr",
+              "image": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b",
+              "plays": 1
+            },
+            {
+              "id": "36cJT1XQw11vx8QIAHsj2Z",
+              "title": "4eva",
+              "artist": "Shygirl, Empress Of, Kingdom",
+              "url": "https://open.spotify.com/track/36cJT1XQw11vx8QIAHsj2Z",
+              "image": "https://i.scdn.co/image/ab67616d0000b273154fcc59848c7040ab99f36a",
+              "plays": 1
+            },
+            {
+              "id": "139izBI0AhdIJRMvCz1VZz",
+              "title": "I Like It Like That",
+              "artist": "Fcukers",
+              "url": "https://open.spotify.com/track/139izBI0AhdIJRMvCz1VZz",
+              "image": "https://i.scdn.co/image/ab67616d0000b27386b7c80f34422c3c287f698e",
+              "plays": 1
+            },
+            {
+              "id": "1TzXbjWOobQU7UEkdduBg1",
+              "title": "…And the Sunlight Spoke",
+              "artist": "concealer.",
+              "url": "https://open.spotify.com/track/1TzXbjWOobQU7UEkdduBg1",
+              "image": "https://i.scdn.co/image/ab67616d0000b273b4dd2e0a535fc1c9564db432",
+              "plays": 1
             }
           ]
         }
       ],
-      "lastPlayedAt": "2026-12-11T19:57:26.250Z",
+      "lastPlayedAt": "2026-12-12T21:11:15.777Z",
       "lastKeys": [
-        "[1797019046250,\"5KX5fs2yfRPZ2E2SYYA4lD\"]"
+        "[1797109875777,\"3vxvz0JoRDvnx2jG9oPljA\"]"
       ],
       "from": "2026-09-08T21:25:30.393Z",
-      "through": "2026-12-11T19:57:26.250Z"
+      "through": "2026-12-12T21:11:15.777Z"
     },
     "status": "ok",
-    "checkedAt": "2026-12-12T05:53:02.036Z",
-    "updatedAt": "2026-12-12T05:53:02.036Z"
+    "checkedAt": "2026-12-13T04:28:04.346Z",
+    "updatedAt": "2026-12-13T04:28:04.346Z"
   },
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-12-12T05:53:02.036Z",
-    "updatedAt": "2026-12-12T05:53:02.036Z"
+    "checkedAt": "2026-12-13T04:28:04.346Z",
+    "updatedAt": "2026-12-13T04:28:04.346Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -13458,156 +13748,156 @@
     "playerId": 3375407,
     "type": "ironman",
     "combat": 100,
-    "snapshotAt": "2026-12-12T05:53:03.275Z",
+    "snapshotAt": "2026-12-13T04:28:05.632Z",
     "skills": [
       {
         "key": "overall",
         "value": 1798,
-        "rank": 182278,
+        "rank": 182350,
         "xp": 37491123
       },
       {
         "key": "attack",
         "value": 75,
-        "rank": 220540,
+        "rank": 220629,
         "xp": 1246229
       },
       {
         "key": "defence",
         "value": 76,
-        "rank": 194794,
+        "rank": 194881,
         "xp": 1458538
       },
       {
         "key": "strength",
         "value": 82,
-        "rank": 234802,
+        "rank": 234878,
         "xp": 2469934
       },
       {
         "key": "hitpoints",
         "value": 85,
-        "rank": 207454,
+        "rank": 207535,
         "xp": 3394027
       },
       {
         "key": "ranged",
         "value": 80,
-        "rank": 211965,
+        "rank": 212041,
         "xp": 2067559
       },
       {
         "key": "prayer",
         "value": 70,
-        "rank": 178609,
+        "rank": 178687,
         "xp": 797055
       },
       {
         "key": "magic",
         "value": 85,
-        "rank": 171573,
+        "rank": 171652,
         "xp": 3536497
       },
       {
         "key": "cooking",
         "value": 73,
-        "rank": 242894,
+        "rank": 242968,
         "xp": 1009788
       },
       {
         "key": "woodcutting",
         "value": 71,
-        "rank": 276491,
+        "rank": 276584,
         "xp": 892111
       },
       {
         "key": "fletching",
         "value": 69,
-        "rank": 263399,
+        "rank": 263507,
         "xp": 673770
       },
       {
         "key": "fishing",
         "value": 71,
-        "rank": 293657,
+        "rank": 293731,
         "xp": 868682
       },
       {
         "key": "firemaking",
         "value": 92,
-        "rank": 200406,
+        "rank": 200467,
         "xp": 6714107
       },
       {
         "key": "crafting",
         "value": 74,
-        "rank": 210713,
+        "rank": 210785,
         "xp": 1119306
       },
       {
         "key": "smithing",
         "value": 73,
-        "rank": 181454,
+        "rank": 181528,
         "xp": 1056025
       },
       {
         "key": "mining",
         "value": 73,
-        "rank": 266592,
+        "rank": 266692,
         "xp": 1010453
       },
       {
         "key": "herblore",
         "value": 72,
-        "rank": 179038,
+        "rank": 179116,
         "xp": 925913
       },
       {
         "key": "agility",
         "value": 77,
-        "rank": 160277,
+        "rank": 160361,
         "xp": 1489175
       },
       {
         "key": "thieving",
         "value": 73,
-        "rank": 238773,
+        "rank": 238852,
         "xp": 993013
       },
       {
         "key": "slayer",
         "value": 69,
-        "rank": 213513,
+        "rank": 213587,
         "xp": 722292
       },
       {
         "key": "farming",
         "value": 80,
-        "rank": 180907,
+        "rank": 180959,
         "xp": 2026760
       },
       {
         "key": "runecrafting",
         "value": 70,
-        "rank": 154121,
+        "rank": 154200,
         "xp": 784158
       },
       {
         "key": "hunter",
         "value": 72,
-        "rank": 239603,
+        "rank": 239694,
         "xp": 947961
       },
       {
         "key": "construction",
         "value": 71,
-        "rank": 164752,
+        "rank": 164814,
         "xp": 830134
       },
       {
         "key": "sailing",
         "value": 65,
-        "rank": 98289,
+        "rank": 98409,
         "xp": 457636
       }
     ],
@@ -13620,27 +13910,27 @@
       {
         "key": "barrows_chests",
         "value": 151,
-        "rank": 146023
+        "rank": 146073
       },
       {
         "key": "brutus",
         "value": 122,
-        "rank": 57558
+        "rank": 57625
       },
       {
         "key": "calvarion",
         "value": 17,
-        "rank": 84229
+        "rank": 84288
       },
       {
         "key": "crazy_archaeologist",
         "value": 31,
-        "rank": 91688
+        "rank": 91710
       },
       {
         "key": "dagannoth_rex",
         "value": 237,
-        "rank": 60968
+        "rank": 61001
       },
       {
         "key": "giant_mole",
@@ -13650,17 +13940,17 @@
       {
         "key": "hespori",
         "value": 24,
-        "rank": 141288
+        "rank": 141320
       },
       {
         "key": "lunar_chests",
         "value": 118,
-        "rank": 93988
+        "rank": 94046
       },
       {
         "key": "mad_angel",
         "value": 19,
-        "rank": 39573
+        "rank": 39700
       },
       {
         "key": "obor",
@@ -13670,12 +13960,12 @@
       {
         "key": "scurrius",
         "value": 19,
-        "rank": 82262
+        "rank": 82318
       },
       {
         "key": "tempoross",
         "value": 96,
-        "rank": 110505
+        "rank": 110557
       },
       {
         "key": "the_gauntlet",
@@ -13685,12 +13975,12 @@
       {
         "key": "the_corrupted_gauntlet",
         "value": 240,
-        "rank": 74858
+        "rank": 74904
       },
       {
         "key": "the_royal_titans",
         "value": 40,
-        "rank": 109133
+        "rank": 109221
       },
       {
         "key": "tztok_jad",
@@ -13700,12 +13990,12 @@
       {
         "key": "wintertodt",
         "value": 354,
-        "rank": 166415
+        "rank": 166468
       },
       {
         "key": "zalcano",
         "value": 46,
-        "rank": 50930
+        "rank": 50954
       }
     ],
     "activities": [
@@ -13722,32 +14012,32 @@
       {
         "key": "clue_scrolls_all",
         "value": 101,
-        "rank": 161379
+        "rank": 161428
       },
       {
         "key": "clue_scrolls_beginner",
         "value": 26,
-        "rank": 94416
+        "rank": 94444
       },
       {
         "key": "clue_scrolls_easy",
         "value": 26,
-        "rank": 118817
+        "rank": 118848
       },
       {
         "key": "clue_scrolls_medium",
         "value": 25,
-        "rank": 152906
+        "rank": 152949
       },
       {
         "key": "clue_scrolls_hard",
         "value": 23,
-        "rank": 165227
+        "rank": 165268
       },
       {
         "key": "clue_scrolls_elite",
         "value": 1,
-        "rank": 164553
+        "rank": 164581
       },
       {
         "key": "clue_scrolls_master",
@@ -13757,7 +14047,7 @@
       {
         "key": "last_man_standing",
         "value": 583,
-        "rank": 82585
+        "rank": 82592
       },
       {
         "key": "pvp_arena",
@@ -13772,7 +14062,7 @@
       {
         "key": "guardians_of_the_rift",
         "value": 119,
-        "rank": 121051
+        "rank": 121128
       },
       {
         "key": "colosseum_glory",
@@ -13786,8 +14076,8 @@
       }
     ],
     "status": "ok",
-    "checkedAt": "2026-12-12T05:53:02.036Z",
-    "updatedAt": "2026-12-12T05:53:02.036Z"
+    "checkedAt": "2026-12-13T04:28:04.346Z",
+    "updatedAt": "2026-12-13T04:28:04.346Z"
   },
   "collectionLog": {
     "username": "Nonduality",
@@ -14744,7 +15034,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-12-12T05:53:02.036Z",
-    "updatedAt": "2026-12-12T05:53:02.036Z"
+    "checkedAt": "2026-12-13T04:28:04.346Z",
+    "updatedAt": "2026-12-13T04:28:04.346Z"
   }
 }
