@@ -1,10 +1,80 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T04:28:04.346Z",
+  "generatedAt": "2026-12-14T03:46:49.634Z",
   "spotify": {
     "current": null,
     "isPlaying": false,
     "recent": [
+      {
+        "id": "3QgzIeqK7EKmu7OSXkywCN",
+        "title": "The Lotus Lovers: III. All Night",
+        "artist": "Stephen Paulus, Chanticleer",
+        "album": "The Lotus Lovers: III. All Night",
+        "image": "https://i.scdn.co/image/ab6742d3000053b71a9a4d9cf6872eb12a8a0548",
+        "url": "https://open.spotify.com/track/3QgzIeqK7EKmu7OSXkywCN",
+        "durationMs": 252833,
+        "playedAt": "2026-12-14T02:51:33.336Z"
+      },
+      {
+        "id": "4z8sz6E4YyFuEkv5o7IJni",
+        "title": "Mary, Did You Know?",
+        "artist": "Pentatonix",
+        "album": "That's Christmas To Me (Deluxe Edition)",
+        "image": "https://i.scdn.co/image/ab67616d0000b273b84dfa6097816fde86e38092",
+        "url": "https://open.spotify.com/track/4z8sz6E4YyFuEkv5o7IJni",
+        "durationMs": 202869,
+        "playedAt": "2026-12-14T02:48:49.480Z"
+      },
+      {
+        "id": "5f7tR4cA7Zs9XdiO04B8NY",
+        "title": "Angels we have heard on high",
+        "artist": "Chanticleer",
+        "album": "A Chanticleer Christmas",
+        "image": "https://i.scdn.co/image/ab67616d0000b273c6cb1b04c3782c3655dd5b92",
+        "url": "https://open.spotify.com/track/5f7tR4cA7Zs9XdiO04B8NY",
+        "durationMs": 146840,
+        "playedAt": "2026-12-14T02:44:12.454Z"
+      },
+      {
+        "id": "0wnHfa0C8q0n9wEvG7bcxx",
+        "title": "Joy to the World (Arr. for Vocal Ensemble by Adam Brett Ward)",
+        "artist": "Lowell Mason, Chanticleer",
+        "album": "Joy to the World",
+        "image": "https://i.scdn.co/image/ab67616d0000b2731495f2120cdfcdfaaf50a30e",
+        "url": "https://open.spotify.com/track/0wnHfa0C8q0n9wEvG7bcxx",
+        "durationMs": 176706,
+        "playedAt": "2026-12-14T02:41:45.130Z"
+      },
+      {
+        "id": "5aYGNl8tDxpl5tURCF3UW0",
+        "title": "Punched In The Head",
+        "artist": "Cowboy Hunters",
+        "album": "Punched In The Head",
+        "image": "https://i.scdn.co/image/ab67616d0000b27342587a981743e4753f43fabf",
+        "url": "https://open.spotify.com/track/5aYGNl8tDxpl5tURCF3UW0",
+        "durationMs": 118754,
+        "playedAt": "2026-12-14T01:55:42.303Z"
+      },
+      {
+        "id": "2bxgP9YYdXOAnI0qOJj4LH",
+        "title": "Brahmam Okate",
+        "artist": "Tanuku Sisters, Ashwin Trivedi",
+        "album": "Brahmam Okate",
+        "image": "https://i.scdn.co/image/ab67616d0000b2730239f2107e56897120c06886",
+        "url": "https://open.spotify.com/track/2bxgP9YYdXOAnI0qOJj4LH",
+        "durationMs": 296727,
+        "playedAt": "2026-12-14T01:47:36.050Z"
+      },
+      {
+        "id": "7DscWF0Zc73WJM6oByq17m",
+        "title": "Death & Romance",
+        "artist": "Magdalena Bay",
+        "album": "Imaginal Disk",
+        "image": "https://i.scdn.co/image/ab67616d0000b273a3390485ba30a0a99feaa0dd",
+        "url": "https://open.spotify.com/track/7DscWF0Zc73WJM6oByq17m",
+        "durationMs": 314733,
+        "playedAt": "2026-12-14T00:48:50.210Z"
+      },
       {
         "id": "3vxvz0JoRDvnx2jG9oPljA",
         "title": "Love You Anyway",
@@ -14,76 +84,6 @@
         "url": "https://open.spotify.com/track/3vxvz0JoRDvnx2jG9oPljA",
         "durationMs": 237133,
         "playedAt": "2026-12-12T21:11:15.777Z"
-      },
-      {
-        "id": "4mJtdc1xi7VN8Tn7c2aKvI",
-        "title": "AMERICAN GIRL",
-        "artist": "Tiffany Day",
-        "album": "HALO",
-        "image": "https://i.scdn.co/image/ab67616d0000b273b5b273ebd1632a05019cd75c",
-        "url": "https://open.spotify.com/track/4mJtdc1xi7VN8Tn7c2aKvI",
-        "durationMs": 176363,
-        "playedAt": "2026-12-12T21:07:18.214Z"
-      },
-      {
-        "id": "2Zk7GbM6pfouSACjW1gtcE",
-        "title": "Pull Up",
-        "artist": "Collect 200",
-        "album": "Pull Up",
-        "image": "https://i.scdn.co/image/ab67616d0000b273c53231c29468df250665a62b",
-        "url": "https://open.spotify.com/track/2Zk7GbM6pfouSACjW1gtcE",
-        "durationMs": 155538,
-        "playedAt": "2026-12-12T21:04:21.277Z"
-      },
-      {
-        "id": "3tgHGoK5ItQv2q2yqggxlb",
-        "title": "Secrets (Your Fire)",
-        "artist": "Magdalena Bay",
-        "album": "Mercurial World",
-        "image": "https://i.scdn.co/image/ab67616d0000b2730ecbdac77e72dc16719a3e89",
-        "url": "https://open.spotify.com/track/3tgHGoK5ItQv2q2yqggxlb",
-        "durationMs": 245897,
-        "playedAt": "2026-12-12T21:01:45.230Z"
-      },
-      {
-        "id": "1NXbNEAcPvY5G1xvfN57aA",
-        "title": "Dracula",
-        "artist": "Tame Impala",
-        "album": "Deadbeat",
-        "image": "https://i.scdn.co/image/ab67616d0000b273208500450dcd0fd294d7bd3b",
-        "url": "https://open.spotify.com/track/1NXbNEAcPvY5G1xvfN57aA",
-        "durationMs": 205308,
-        "playedAt": "2026-12-12T20:57:38.927Z"
-      },
-      {
-        "id": "0rLtUuQgwIlw6vv2eqHKdt",
-        "title": "BEAT UP CHANEL$",
-        "artist": "Slayyyter",
-        "album": "WOR$T GIRL IN AMERICA",
-        "image": "https://i.scdn.co/image/ab67616d0000b2734c6a0c9499470002aa8ba96f",
-        "url": "https://open.spotify.com/track/0rLtUuQgwIlw6vv2eqHKdt",
-        "durationMs": 198937,
-        "playedAt": "2026-12-12T20:54:13.064Z"
-      },
-      {
-        "id": "26m4l5G7Uw92v6vmmtlwhi",
-        "title": "expectations (feat. Chappell Roan)",
-        "artist": "Olivia Rodrigo, Chappell Roan",
-        "album": "expectations (feat. Chappell Roan) [wheel of misfortune]",
-        "image": "https://i.scdn.co/image/ab67616d0000b273609b15ffbc826411e19226da",
-        "url": "https://open.spotify.com/track/26m4l5G7Uw92v6vmmtlwhi",
-        "durationMs": 223935,
-        "playedAt": "2026-12-12T20:50:53.359Z"
-      },
-      {
-        "id": "00NBV5yy54hCdskHAHoS7e",
-        "title": "THEY KNOW",
-        "artist": "BexBlu, Paul Stephan, Unknown T",
-        "album": "ALWAYS MOVING",
-        "image": "https://i.scdn.co/image/ab67616d0000b273ea5875be116fb12b84638637",
-        "url": "https://open.spotify.com/track/00NBV5yy54hCdskHAHoS7e",
-        "durationMs": 262285,
-        "playedAt": "2026-12-12T17:11:40.531Z"
       }
     ],
     "observed": {
@@ -12044,7 +12044,7 @@
         },
         {
           "month": "2026-12",
-          "plays": 125,
+          "plays": 132,
           "artists": [
             {
               "id": "0lZoBs4Pzo7R89JM9lxwoT",
@@ -12602,7 +12602,7 @@
               "id": "1oPRcJUkloHaRLYx0olBLJ",
               "name": "Magdalena Bay",
               "url": "https://open.spotify.com/artist/1oPRcJUkloHaRLYx0olBLJ",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "5INjqkS1o8h1imAzPqGZBb",
@@ -12740,6 +12740,48 @@
               "id": "1ofhNTFMyFVSs62cJWG0oj",
               "name": "Kingdom",
               "url": "https://open.spotify.com/artist/1ofhNTFMyFVSs62cJWG0oj",
+              "plays": 1
+            },
+            {
+              "id": "4WoqkIaM67iDWsXNQM6hri",
+              "name": "Stephen Paulus",
+              "url": "https://open.spotify.com/artist/4WoqkIaM67iDWsXNQM6hri",
+              "plays": 1
+            },
+            {
+              "id": "4p6DfIA6NnKmWeRgDJPLT0",
+              "name": "Chanticleer",
+              "url": "https://open.spotify.com/artist/4p6DfIA6NnKmWeRgDJPLT0",
+              "plays": 3
+            },
+            {
+              "id": "26AHtbjWKiwYzsoGoUZq53",
+              "name": "Pentatonix",
+              "url": "https://open.spotify.com/artist/26AHtbjWKiwYzsoGoUZq53",
+              "plays": 1
+            },
+            {
+              "id": "1OTzty5JmoNS56iOYgsTwf",
+              "name": "Lowell Mason",
+              "url": "https://open.spotify.com/artist/1OTzty5JmoNS56iOYgsTwf",
+              "plays": 1
+            },
+            {
+              "id": "5GSSYBJxAbpSyj2w2vr5Cp",
+              "name": "Cowboy Hunters",
+              "url": "https://open.spotify.com/artist/5GSSYBJxAbpSyj2w2vr5Cp",
+              "plays": 1
+            },
+            {
+              "id": "6iTprdxXdavtDQqyjRjmN6",
+              "name": "Tanuku Sisters",
+              "url": "https://open.spotify.com/artist/6iTprdxXdavtDQqyjRjmN6",
+              "plays": 1
+            },
+            {
+              "id": "2boTi5XsWMhGL09AldbaAu",
+              "name": "Ashwin Trivedi",
+              "url": "https://open.spotify.com/artist/2boTi5XsWMhGL09AldbaAu",
               "plays": 1
             }
           ],
@@ -13719,26 +13761,82 @@
               "url": "https://open.spotify.com/track/1TzXbjWOobQU7UEkdduBg1",
               "image": "https://i.scdn.co/image/ab67616d0000b273b4dd2e0a535fc1c9564db432",
               "plays": 1
+            },
+            {
+              "id": "3QgzIeqK7EKmu7OSXkywCN",
+              "title": "The Lotus Lovers: III. All Night",
+              "artist": "Stephen Paulus, Chanticleer",
+              "url": "https://open.spotify.com/track/3QgzIeqK7EKmu7OSXkywCN",
+              "image": "https://i.scdn.co/image/ab6742d3000053b71a9a4d9cf6872eb12a8a0548",
+              "plays": 1
+            },
+            {
+              "id": "4z8sz6E4YyFuEkv5o7IJni",
+              "title": "Mary, Did You Know?",
+              "artist": "Pentatonix",
+              "url": "https://open.spotify.com/track/4z8sz6E4YyFuEkv5o7IJni",
+              "image": "https://i.scdn.co/image/ab67616d0000b273b84dfa6097816fde86e38092",
+              "plays": 1
+            },
+            {
+              "id": "5f7tR4cA7Zs9XdiO04B8NY",
+              "title": "Angels we have heard on high",
+              "artist": "Chanticleer",
+              "url": "https://open.spotify.com/track/5f7tR4cA7Zs9XdiO04B8NY",
+              "image": "https://i.scdn.co/image/ab67616d0000b273c6cb1b04c3782c3655dd5b92",
+              "plays": 1
+            },
+            {
+              "id": "0wnHfa0C8q0n9wEvG7bcxx",
+              "title": "Joy to the World (Arr. for Vocal Ensemble by Adam Brett Ward)",
+              "artist": "Lowell Mason, Chanticleer",
+              "url": "https://open.spotify.com/track/0wnHfa0C8q0n9wEvG7bcxx",
+              "image": "https://i.scdn.co/image/ab67616d0000b2731495f2120cdfcdfaaf50a30e",
+              "plays": 1
+            },
+            {
+              "id": "5aYGNl8tDxpl5tURCF3UW0",
+              "title": "Punched In The Head",
+              "artist": "Cowboy Hunters",
+              "url": "https://open.spotify.com/track/5aYGNl8tDxpl5tURCF3UW0",
+              "image": "https://i.scdn.co/image/ab67616d0000b27342587a981743e4753f43fabf",
+              "plays": 1
+            },
+            {
+              "id": "2bxgP9YYdXOAnI0qOJj4LH",
+              "title": "Brahmam Okate",
+              "artist": "Tanuku Sisters, Ashwin Trivedi",
+              "url": "https://open.spotify.com/track/2bxgP9YYdXOAnI0qOJj4LH",
+              "image": "https://i.scdn.co/image/ab67616d0000b2730239f2107e56897120c06886",
+              "plays": 1
+            },
+            {
+              "id": "7DscWF0Zc73WJM6oByq17m",
+              "title": "Death & Romance",
+              "artist": "Magdalena Bay",
+              "url": "https://open.spotify.com/track/7DscWF0Zc73WJM6oByq17m",
+              "image": "https://i.scdn.co/image/ab67616d0000b273a3390485ba30a0a99feaa0dd",
+              "plays": 1
             }
           ]
         }
       ],
-      "lastPlayedAt": "2026-12-12T21:11:15.777Z",
+      "lastPlayedAt": "2026-12-14T02:51:33.336Z",
       "lastKeys": [
-        "[1797109875777,\"3vxvz0JoRDvnx2jG9oPljA\"]"
+        "[1797216693336,\"3QgzIeqK7EKmu7OSXkywCN\"]"
       ],
       "from": "2026-09-08T21:25:30.393Z",
-      "through": "2026-12-12T21:11:15.777Z"
+      "through": "2026-12-14T02:51:33.336Z"
     },
     "status": "ok",
-    "checkedAt": "2026-12-13T04:28:04.346Z",
-    "updatedAt": "2026-12-13T04:28:04.346Z"
+    "checkedAt": "2026-12-14T03:46:49.634Z",
+    "updatedAt": "2026-12-14T03:46:49.634Z"
   },
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-12-13T04:28:04.346Z",
-    "updatedAt": "2026-12-13T04:28:04.346Z"
+    "checkedAt": "2026-12-14T03:46:49.634Z",
+    "updatedAt": "2026-12-14T03:46:49.634Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -13748,156 +13846,156 @@
     "playerId": 3375407,
     "type": "ironman",
     "combat": 100,
-    "snapshotAt": "2026-12-13T04:28:05.632Z",
+    "snapshotAt": "2026-12-14T03:46:50.586Z",
     "skills": [
       {
         "key": "overall",
         "value": 1798,
-        "rank": 182350,
+        "rank": 182436,
         "xp": 37491123
       },
       {
         "key": "attack",
         "value": 75,
-        "rank": 220629,
+        "rank": 220717,
         "xp": 1246229
       },
       {
         "key": "defence",
         "value": 76,
-        "rank": 194881,
+        "rank": 194959,
         "xp": 1458538
       },
       {
         "key": "strength",
         "value": 82,
-        "rank": 234878,
+        "rank": 234981,
         "xp": 2469934
       },
       {
         "key": "hitpoints",
         "value": 85,
-        "rank": 207535,
+        "rank": 207621,
         "xp": 3394027
       },
       {
         "key": "ranged",
         "value": 80,
-        "rank": 212041,
+        "rank": 212121,
         "xp": 2067559
       },
       {
         "key": "prayer",
         "value": 70,
-        "rank": 178687,
+        "rank": 178773,
         "xp": 797055
       },
       {
         "key": "magic",
         "value": 85,
-        "rank": 171652,
+        "rank": 171737,
         "xp": 3536497
       },
       {
         "key": "cooking",
         "value": 73,
-        "rank": 242968,
+        "rank": 243063,
         "xp": 1009788
       },
       {
         "key": "woodcutting",
         "value": 71,
-        "rank": 276584,
+        "rank": 276707,
         "xp": 892111
       },
       {
         "key": "fletching",
         "value": 69,
-        "rank": 263507,
+        "rank": 263612,
         "xp": 673770
       },
       {
         "key": "fishing",
         "value": 71,
-        "rank": 293731,
+        "rank": 293817,
         "xp": 868682
       },
       {
         "key": "firemaking",
         "value": 92,
-        "rank": 200467,
+        "rank": 200511,
         "xp": 6714107
       },
       {
         "key": "crafting",
         "value": 74,
-        "rank": 210785,
+        "rank": 210890,
         "xp": 1119306
       },
       {
         "key": "smithing",
         "value": 73,
-        "rank": 181528,
+        "rank": 181604,
         "xp": 1056025
       },
       {
         "key": "mining",
         "value": 73,
-        "rank": 266692,
+        "rank": 266803,
         "xp": 1010453
       },
       {
         "key": "herblore",
         "value": 72,
-        "rank": 179116,
+        "rank": 179187,
         "xp": 925913
       },
       {
         "key": "agility",
         "value": 77,
-        "rank": 160361,
+        "rank": 160441,
         "xp": 1489175
       },
       {
         "key": "thieving",
         "value": 73,
-        "rank": 238852,
+        "rank": 238942,
         "xp": 993013
       },
       {
         "key": "slayer",
         "value": 69,
-        "rank": 213587,
+        "rank": 213679,
         "xp": 722292
       },
       {
         "key": "farming",
         "value": 80,
-        "rank": 180959,
+        "rank": 181025,
         "xp": 2026760
       },
       {
         "key": "runecrafting",
         "value": 70,
-        "rank": 154200,
+        "rank": 154279,
         "xp": 784158
       },
       {
         "key": "hunter",
         "value": 72,
-        "rank": 239694,
+        "rank": 239775,
         "xp": 947961
       },
       {
         "key": "construction",
         "value": 71,
-        "rank": 164814,
+        "rank": 164896,
         "xp": 830134
       },
       {
         "key": "sailing",
         "value": 65,
-        "rank": 98409,
+        "rank": 98578,
         "xp": 457636
       }
     ],
@@ -13910,27 +14008,27 @@
       {
         "key": "barrows_chests",
         "value": 151,
-        "rank": 146073
+        "rank": 146132
       },
       {
         "key": "brutus",
         "value": 122,
-        "rank": 57625
+        "rank": 57683
       },
       {
         "key": "calvarion",
         "value": 17,
-        "rank": 84288
+        "rank": 84337
       },
       {
         "key": "crazy_archaeologist",
         "value": 31,
-        "rank": 91710
+        "rank": 91752
       },
       {
         "key": "dagannoth_rex",
         "value": 237,
-        "rank": 61001
+        "rank": 61038
       },
       {
         "key": "giant_mole",
@@ -13940,17 +14038,17 @@
       {
         "key": "hespori",
         "value": 24,
-        "rank": 141320
+        "rank": 141364
       },
       {
         "key": "lunar_chests",
         "value": 118,
-        "rank": 94046
+        "rank": 94126
       },
       {
         "key": "mad_angel",
         "value": 19,
-        "rank": 39700
+        "rank": 39843
       },
       {
         "key": "obor",
@@ -13960,12 +14058,12 @@
       {
         "key": "scurrius",
         "value": 19,
-        "rank": 82318
+        "rank": 82363
       },
       {
         "key": "tempoross",
         "value": 96,
-        "rank": 110557
+        "rank": 110583
       },
       {
         "key": "the_gauntlet",
@@ -13975,12 +14073,12 @@
       {
         "key": "the_corrupted_gauntlet",
         "value": 240,
-        "rank": 74904
+        "rank": 74941
       },
       {
         "key": "the_royal_titans",
         "value": 40,
-        "rank": 109221
+        "rank": 109314
       },
       {
         "key": "tztok_jad",
@@ -13990,12 +14088,12 @@
       {
         "key": "wintertodt",
         "value": 354,
-        "rank": 166468
+        "rank": 166503
       },
       {
         "key": "zalcano",
         "value": 46,
-        "rank": 50954
+        "rank": 50978
       }
     ],
     "activities": [
@@ -14012,32 +14110,32 @@
       {
         "key": "clue_scrolls_all",
         "value": 101,
-        "rank": 161428
+        "rank": 161486
       },
       {
         "key": "clue_scrolls_beginner",
         "value": 26,
-        "rank": 94444
+        "rank": 94479
       },
       {
         "key": "clue_scrolls_easy",
         "value": 26,
-        "rank": 118848
+        "rank": 118880
       },
       {
         "key": "clue_scrolls_medium",
         "value": 25,
-        "rank": 152949
+        "rank": 152986
       },
       {
         "key": "clue_scrolls_hard",
         "value": 23,
-        "rank": 165268
+        "rank": 165315
       },
       {
         "key": "clue_scrolls_elite",
         "value": 1,
-        "rank": 164581
+        "rank": 164601
       },
       {
         "key": "clue_scrolls_master",
@@ -14047,7 +14145,7 @@
       {
         "key": "last_man_standing",
         "value": 583,
-        "rank": 82592
+        "rank": 82600
       },
       {
         "key": "pvp_arena",
@@ -14062,7 +14160,7 @@
       {
         "key": "guardians_of_the_rift",
         "value": 119,
-        "rank": 121128
+        "rank": 121202
       },
       {
         "key": "colosseum_glory",
@@ -14076,8 +14174,8 @@
       }
     ],
     "status": "ok",
-    "checkedAt": "2026-12-13T04:28:04.346Z",
-    "updatedAt": "2026-12-13T04:28:04.346Z"
+    "checkedAt": "2026-12-14T03:46:49.634Z",
+    "updatedAt": "2026-12-14T03:46:49.634Z"
   },
   "collectionLog": {
     "username": "Nonduality",
@@ -15034,7 +15132,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-12-13T04:28:04.346Z",
-    "updatedAt": "2026-12-13T04:28:04.346Z"
+    "checkedAt": "2026-12-14T03:46:49.634Z",
+    "updatedAt": "2026-12-14T03:46:49.634Z"
   }
 }
