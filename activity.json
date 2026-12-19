@@ -1,10 +1,40 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T17:43:11.298Z",
+  "generatedAt": "2026-12-19T17:06:52.021Z",
   "spotify": {
     "current": null,
     "isPlaying": false,
     "recent": [
+      {
+        "id": "591vJuuep0gfPhx9p8WPD5",
+        "title": "Reinventing Your Exit",
+        "artist": "Underoath",
+        "album": "They're Only Chasing Safety",
+        "image": "https://i.scdn.co/image/ab67616d0000b273c05f1b9f41f21afa225ce2ae",
+        "url": "https://open.spotify.com/track/591vJuuep0gfPhx9p8WPD5",
+        "durationMs": 262573,
+        "playedAt": "2026-12-19T00:37:21.880Z"
+      },
+      {
+        "id": "1SuOntVW9kcY5NAzTqC2s7",
+        "title": "Typing...",
+        "artist": "Kaonashi",
+        "album": "Typing...",
+        "image": "https://i.scdn.co/image/ab67616d0000b27330435f51574a44115a80db69",
+        "url": "https://open.spotify.com/track/1SuOntVW9kcY5NAzTqC2s7",
+        "durationMs": 174253,
+        "playedAt": "2026-12-19T00:23:05.029Z"
+      },
+      {
+        "id": "1iKjPM2YygFxUqjUakAI4n",
+        "title": "Can't Kick Up The Roots",
+        "artist": "Neck Deep",
+        "album": "Life's Not Out To Get You",
+        "image": "https://i.scdn.co/image/ab67616d0000b273858e191c07bf2ab4b9992dd7",
+        "url": "https://open.spotify.com/track/1iKjPM2YygFxUqjUakAI4n",
+        "durationMs": 169516,
+        "playedAt": "2026-12-17T16:36:44.027Z"
+      },
       {
         "id": "4pHLG8COopZ2LIpsXkMX4m",
         "title": "December (again) [feat. Mark Hoppus]",
@@ -54,36 +84,6 @@
         "url": "https://open.spotify.com/track/2I0XplFdMIGiEJJYfPTwZ9",
         "durationMs": 244935,
         "playedAt": "2026-12-16T21:57:52.238Z"
-      },
-      {
-        "id": "0TQISSEtEkxysEdjpD37Wy",
-        "title": "A Constant Reminder",
-        "artist": "It Dies Today",
-        "album": "Sirens",
-        "image": "https://i.scdn.co/image/ab67616d0000b27329d1a98efcea594cfe58ee35",
-        "url": "https://open.spotify.com/track/0TQISSEtEkxysEdjpD37Wy",
-        "durationMs": 211146,
-        "playedAt": "2026-12-16T21:53:46.836Z"
-      },
-      {
-        "id": "6ODM5C0ejthyDhd31YYeVF",
-        "title": "The Year Summer Ended in June",
-        "artist": "Misery Signals",
-        "album": "Of Malice And The Magnum Heart",
-        "image": "https://i.scdn.co/image/ab67616d0000b273ed5895a408002ae76e57aabf",
-        "url": "https://open.spotify.com/track/6ODM5C0ejthyDhd31YYeVF",
-        "durationMs": 265653,
-        "playedAt": "2026-12-16T21:50:15.236Z"
-      },
-      {
-        "id": "2zBoF0o8bsUlVUS2ok41RV",
-        "title": "Nerdy",
-        "artist": "Poison The Well",
-        "album": "The Opposite of December... A Season of Separation",
-        "image": "https://i.scdn.co/image/ab67616d0000b2736e1446331b44dd4f1be8eb99",
-        "url": "https://open.spotify.com/track/2zBoF0o8bsUlVUS2ok41RV",
-        "durationMs": 163238,
-        "playedAt": "2026-12-16T21:45:49.033Z"
       }
     ],
     "observed": {
@@ -12044,7 +12044,7 @@
         },
         {
           "month": "2026-12",
-          "plays": 182,
+          "plays": 185,
           "artists": [
             {
               "id": "0lZoBs4Pzo7R89JM9lxwoT",
@@ -12788,7 +12788,7 @@
               "id": "2TM0qnbJH4QPhGMCdPt7fH",
               "name": "Neck Deep",
               "url": "https://open.spotify.com/artist/2TM0qnbJH4QPhGMCdPt7fH",
-              "plays": 3
+              "plays": 4
             },
             {
               "id": "6RRpZz1uPqY9E28kmSPAhw",
@@ -12902,7 +12902,7 @@
               "id": "3GzWhE2xadJiW8MqRKIVSK",
               "name": "Underoath",
               "url": "https://open.spotify.com/artist/3GzWhE2xadJiW8MqRKIVSK",
-              "plays": 2
+              "plays": 3
             },
             {
               "id": "4MzJMcHQBl9SIYSjwWn8QW",
@@ -12962,6 +12962,12 @@
               "id": "6vd3gvw0XBaQ40mGkrmYbz",
               "name": "NAKEDBURN",
               "url": "https://open.spotify.com/artist/6vd3gvw0XBaQ40mGkrmYbz",
+              "plays": 1
+            },
+            {
+              "id": "60Zpxsk0QxhPEyyvWfSv0I",
+              "name": "Kaonashi",
+              "url": "https://open.spotify.com/artist/60Zpxsk0QxhPEyyvWfSv0I",
               "plays": 1
             }
           ],
@@ -14365,26 +14371,50 @@
               "url": "https://open.spotify.com/track/3u9L3hmDGB9pWSAA2y24XT",
               "image": "https://i.scdn.co/image/ab67616d0000b2738be8306a2cc7c373b4738f8d",
               "plays": 1
+            },
+            {
+              "id": "591vJuuep0gfPhx9p8WPD5",
+              "title": "Reinventing Your Exit",
+              "artist": "Underoath",
+              "url": "https://open.spotify.com/track/591vJuuep0gfPhx9p8WPD5",
+              "image": "https://i.scdn.co/image/ab67616d0000b273c05f1b9f41f21afa225ce2ae",
+              "plays": 1
+            },
+            {
+              "id": "1SuOntVW9kcY5NAzTqC2s7",
+              "title": "Typing...",
+              "artist": "Kaonashi",
+              "url": "https://open.spotify.com/track/1SuOntVW9kcY5NAzTqC2s7",
+              "image": "https://i.scdn.co/image/ab67616d0000b27330435f51574a44115a80db69",
+              "plays": 1
+            },
+            {
+              "id": "1iKjPM2YygFxUqjUakAI4n",
+              "title": "Can't Kick Up The Roots",
+              "artist": "Neck Deep",
+              "url": "https://open.spotify.com/track/1iKjPM2YygFxUqjUakAI4n",
+              "image": "https://i.scdn.co/image/ab67616d0000b273858e191c07bf2ab4b9992dd7",
+              "plays": 1
             }
           ]
         }
       ],
-      "lastPlayedAt": "2026-12-17T16:34:45.089Z",
+      "lastPlayedAt": "2026-12-19T00:37:21.880Z",
       "lastKeys": [
-        "[1797525285089,\"4pHLG8COopZ2LIpsXkMX4m\"]"
+        "[1797640641880,\"591vJuuep0gfPhx9p8WPD5\"]"
       ],
       "from": "2026-09-08T21:25:30.393Z",
-      "through": "2026-12-17T16:34:45.089Z"
+      "through": "2026-12-19T00:37:21.880Z"
     },
     "status": "ok",
-    "checkedAt": "2026-12-18T17:43:11.298Z",
-    "updatedAt": "2026-12-18T17:43:11.298Z"
+    "checkedAt": "2026-12-19T17:06:52.021Z",
+    "updatedAt": "2026-12-19T17:06:52.021Z"
   },
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-12-18T17:43:11.298Z",
-    "updatedAt": "2026-12-18T17:43:11.298Z"
+    "checkedAt": "2026-12-19T17:06:52.021Z",
+    "updatedAt": "2026-12-19T17:06:52.021Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -14394,156 +14424,156 @@
     "playerId": 3375407,
     "type": "ironman",
     "combat": 100,
-    "snapshotAt": "2026-12-18T17:43:12.883Z",
+    "snapshotAt": "2026-12-19T17:06:53.171Z",
     "skills": [
       {
         "key": "overall",
         "value": 1798,
-        "rank": 182775,
+        "rank": 182871,
         "xp": 37537393
       },
       {
         "key": "attack",
         "value": 75,
-        "rank": 220856,
+        "rank": 220949,
         "xp": 1247477
       },
       {
         "key": "defence",
         "value": 76,
-        "rank": 195172,
+        "rank": 195242,
         "xp": 1464970
       },
       {
         "key": "strength",
         "value": 82,
-        "rank": 235338,
+        "rank": 235409,
         "xp": 2469998
       },
       {
         "key": "hitpoints",
         "value": 85,
-        "rank": 207651,
+        "rank": 207723,
         "xp": 3406480
       },
       {
         "key": "ranged",
         "value": 80,
-        "rank": 211983,
+        "rank": 212048,
         "xp": 2077906
       },
       {
         "key": "prayer",
         "value": 70,
-        "rank": 179139,
+        "rank": 179220,
         "xp": 797055
       },
       {
         "key": "magic",
         "value": 85,
-        "rank": 171814,
+        "rank": 171883,
         "xp": 3545071
       },
       {
         "key": "cooking",
         "value": 73,
-        "rank": 243135,
+        "rank": 243208,
         "xp": 1011648
       },
       {
         "key": "woodcutting",
         "value": 71,
-        "rank": 277021,
+        "rank": 277083,
         "xp": 892531
       },
       {
         "key": "fletching",
         "value": 69,
-        "rank": 263994,
+        "rank": 264092,
         "xp": 673770
       },
       {
         "key": "fishing",
         "value": 71,
-        "rank": 293991,
+        "rank": 294061,
         "xp": 869752
       },
       {
         "key": "firemaking",
         "value": 92,
-        "rank": 200608,
+        "rank": 200646,
         "xp": 6714107
       },
       {
         "key": "crafting",
         "value": 74,
-        "rank": 211140,
+        "rank": 211207,
         "xp": 1120891
       },
       {
         "key": "smithing",
         "value": 73,
-        "rank": 181736,
+        "rank": 181807,
         "xp": 1057610
       },
       {
         "key": "mining",
         "value": 73,
-        "rank": 267088,
+        "rank": 267169,
         "xp": 1010913
       },
       {
         "key": "herblore",
         "value": 72,
-        "rank": 179456,
+        "rank": 179512,
         "xp": 926033
       },
       {
         "key": "agility",
         "value": 77,
-        "rank": 160766,
+        "rank": 160829,
         "xp": 1489175
       },
       {
         "key": "thieving",
         "value": 73,
-        "rank": 239204,
+        "rank": 239286,
         "xp": 993013
       },
       {
         "key": "slayer",
         "value": 69,
-        "rank": 213946,
+        "rank": 214004,
         "xp": 722292
       },
       {
         "key": "farming",
         "value": 80,
-        "rank": 181295,
+        "rank": 181351,
         "xp": 2026812
       },
       {
         "key": "runecrafting",
         "value": 70,
-        "rank": 154518,
+        "rank": 154570,
         "xp": 784158
       },
       {
         "key": "hunter",
         "value": 72,
-        "rank": 240086,
+        "rank": 240166,
         "xp": 947961
       },
       {
         "key": "construction",
         "value": 71,
-        "rank": 165182,
+        "rank": 165236,
         "xp": 830134
       },
       {
         "key": "sailing",
         "value": 65,
-        "rank": 99309,
+        "rank": 99437,
         "xp": 457636
       }
     ],
@@ -14556,27 +14586,27 @@
       {
         "key": "barrows_chests",
         "value": 151,
-        "rank": 146324
+        "rank": 146371
       },
       {
         "key": "brutus",
         "value": 122,
-        "rank": 57902
+        "rank": 57976
       },
       {
         "key": "calvarion",
         "value": 17,
-        "rank": 84518
+        "rank": 84561
       },
       {
         "key": "crazy_archaeologist",
         "value": 31,
-        "rank": 91856
+        "rank": 91882
       },
       {
         "key": "dagannoth_rex",
         "value": 237,
-        "rank": 61150
+        "rank": 61177
       },
       {
         "key": "giant_mole",
@@ -14586,17 +14616,17 @@
       {
         "key": "hespori",
         "value": 24,
-        "rank": 141548
+        "rank": 141597
       },
       {
         "key": "lunar_chests",
         "value": 118,
-        "rank": 94393
+        "rank": 94476
       },
       {
         "key": "mad_angel",
         "value": 19,
-        "rank": 40304
+        "rank": 40408
       },
       {
         "key": "obor",
@@ -14606,12 +14636,12 @@
       {
         "key": "scurrius",
         "value": 19,
-        "rank": 82535
+        "rank": 82583
       },
       {
         "key": "tempoross",
         "value": 96,
-        "rank": 110735
+        "rank": 110772
       },
       {
         "key": "the_gauntlet",
@@ -14621,12 +14651,12 @@
       {
         "key": "the_corrupted_gauntlet",
         "value": 244,
-        "rank": 74334
+        "rank": 74363
       },
       {
         "key": "the_royal_titans",
         "value": 40,
-        "rank": 109601
+        "rank": 109682
       },
       {
         "key": "tztok_jad",
@@ -14636,12 +14666,12 @@
       {
         "key": "wintertodt",
         "value": 354,
-        "rank": 166540
+        "rank": 166560
       },
       {
         "key": "zalcano",
         "value": 46,
-        "rank": 51048
+        "rank": 51061
       }
     ],
     "activities": [
@@ -14658,32 +14688,32 @@
       {
         "key": "clue_scrolls_all",
         "value": 101,
-        "rank": 161651
+        "rank": 161706
       },
       {
         "key": "clue_scrolls_beginner",
         "value": 26,
-        "rank": 94605
+        "rank": 94631
       },
       {
         "key": "clue_scrolls_easy",
         "value": 26,
-        "rank": 119001
+        "rank": 119028
       },
       {
         "key": "clue_scrolls_medium",
         "value": 25,
-        "rank": 153167
+        "rank": 153200
       },
       {
         "key": "clue_scrolls_hard",
         "value": 23,
-        "rank": 165481
+        "rank": 165512
       },
       {
         "key": "clue_scrolls_elite",
         "value": 1,
-        "rank": 164675
+        "rank": 164690
       },
       {
         "key": "clue_scrolls_master",
@@ -14693,7 +14723,7 @@
       {
         "key": "last_man_standing",
         "value": 583,
-        "rank": 82625
+        "rank": 82627
       },
       {
         "key": "pvp_arena",
@@ -14708,7 +14738,7 @@
       {
         "key": "guardians_of_the_rift",
         "value": 119,
-        "rank": 121414
+        "rank": 121471
       },
       {
         "key": "colosseum_glory",
@@ -14722,8 +14752,8 @@
       }
     ],
     "status": "ok",
-    "checkedAt": "2026-12-18T17:43:11.298Z",
-    "updatedAt": "2026-12-18T17:43:11.298Z"
+    "checkedAt": "2026-12-19T17:06:52.021Z",
+    "updatedAt": "2026-12-19T17:06:52.021Z"
   },
   "collectionLog": {
     "username": "Nonduality",
@@ -15680,7 +15710,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-12-18T17:43:11.298Z",
-    "updatedAt": "2026-12-18T17:43:11.298Z"
+    "checkedAt": "2026-12-19T17:06:52.021Z",
+    "updatedAt": "2026-12-19T17:06:52.021Z"
   }
 }
