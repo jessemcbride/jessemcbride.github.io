@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T17:20:30.740Z",
+  "generatedAt": "2026-12-21T21:04:06.820Z",
   "spotify": {
     "current": null,
     "isPlaying": false,
@@ -14407,7 +14407,7 @@
       "through": "2026-12-19T00:37:21.880Z"
     },
     "status": "stale",
-    "checkedAt": "2026-12-20T17:20:30.740Z",
+    "checkedAt": "2026-12-21T21:04:06.820Z",
     "updatedAt": "2026-12-19T17:06:52.021Z",
     "error": "503",
     "retryAt": null
@@ -14415,8 +14415,8 @@
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-12-20T17:20:30.740Z",
-    "updatedAt": "2026-12-20T17:20:30.740Z"
+    "checkedAt": "2026-12-21T21:04:06.820Z",
+    "updatedAt": "2026-12-21T21:04:06.820Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -14426,156 +14426,156 @@
     "playerId": 3375407,
     "type": "ironman",
     "combat": 100,
-    "snapshotAt": "2026-12-20T17:20:36.375Z",
+    "snapshotAt": "2026-12-21T21:04:09.726Z",
     "skills": [
       {
         "key": "overall",
-        "value": 1798,
-        "rank": 182972,
-        "xp": 37537393
+        "value": 1800,
+        "rank": 182424,
+        "xp": 37648854
       },
       {
         "key": "attack",
         "value": 75,
-        "rank": 221047,
-        "xp": 1247477
+        "rank": 220852,
+        "xp": 1249417
       },
       {
         "key": "defence",
-        "value": 76,
-        "rank": 195322,
-        "xp": 1464970
+        "value": 77,
+        "rank": 194740,
+        "xp": 1480049
       },
       {
         "key": "strength",
         "value": 82,
-        "rank": 235512,
-        "xp": 2469998
+        "rank": 235629,
+        "xp": 2470248
       },
       {
         "key": "hitpoints",
         "value": 85,
-        "rank": 207820,
-        "xp": 3406480
+        "rank": 207343,
+        "xp": 3433713
       },
       {
         "key": "ranged",
         "value": 80,
-        "rank": 212140,
-        "xp": 2077906
+        "rank": 211468,
+        "xp": 2097141
       },
       {
         "key": "prayer",
         "value": 70,
-        "rank": 179319,
+        "rank": 179443,
         "xp": 797055
       },
       {
         "key": "magic",
         "value": 85,
-        "rank": 171956,
-        "xp": 3545071
+        "rank": 171611,
+        "xp": 3569593
       },
       {
         "key": "cooking",
         "value": 73,
-        "rank": 243289,
-        "xp": 1011648
+        "rank": 242875,
+        "xp": 1015923
       },
       {
         "key": "woodcutting",
-        "value": 71,
-        "rank": 277170,
-        "xp": 892531
+        "value": 72,
+        "rank": 276033,
+        "xp": 899906
       },
       {
         "key": "fletching",
         "value": 69,
-        "rank": 264176,
+        "rank": 264292,
         "xp": 673770
       },
       {
         "key": "fishing",
         "value": 71,
-        "rank": 294139,
-        "xp": 869752
+        "rank": 293853,
+        "xp": 872612
       },
       {
         "key": "firemaking",
         "value": 92,
-        "rank": 200669,
+        "rank": 200720,
         "xp": 6714107
       },
       {
         "key": "crafting",
         "value": 74,
-        "rank": 211292,
-        "xp": 1120891
+        "rank": 211260,
+        "xp": 1125246
       },
       {
         "key": "smithing",
         "value": 73,
-        "rank": 181915,
-        "xp": 1057610
+        "rank": 181671,
+        "xp": 1060615
       },
       {
         "key": "mining",
         "value": 73,
-        "rank": 267267,
-        "xp": 1010913
+        "rank": 267301,
+        "xp": 1011893
       },
       {
         "key": "herblore",
         "value": 72,
-        "rank": 179595,
-        "xp": 926033
+        "rank": 179671,
+        "xp": 926273
       },
       {
         "key": "agility",
         "value": 77,
-        "rank": 160901,
+        "rank": 160999,
         "xp": 1489175
       },
       {
         "key": "thieving",
         "value": 73,
-        "rank": 239378,
+        "rank": 239500,
         "xp": 993013
       },
       {
         "key": "slayer",
         "value": 69,
-        "rank": 214103,
+        "rank": 214208,
         "xp": 722292
       },
       {
         "key": "farming",
         "value": 80,
-        "rank": 181407,
-        "xp": 2026812
+        "rank": 181483,
+        "xp": 2026924
       },
       {
         "key": "runecrafting",
         "value": 70,
-        "rank": 154654,
+        "rank": 154737,
         "xp": 784158
       },
       {
         "key": "hunter",
         "value": 72,
-        "rank": 240264,
+        "rank": 240375,
         "xp": 947961
       },
       {
         "key": "construction",
         "value": 71,
-        "rank": 165319,
+        "rank": 165422,
         "xp": 830134
       },
       {
         "key": "sailing",
         "value": 65,
-        "rank": 99610,
+        "rank": 99823,
         "xp": 457636
       }
     ],
@@ -14588,27 +14588,27 @@
       {
         "key": "barrows_chests",
         "value": 151,
-        "rank": 146425
+        "rank": 146492
       },
       {
         "key": "brutus",
         "value": 122,
-        "rank": 58044
+        "rank": 58143
       },
       {
         "key": "calvarion",
         "value": 17,
-        "rank": 84600
+        "rank": 84659
       },
       {
         "key": "crazy_archaeologist",
         "value": 31,
-        "rank": 91902
+        "rank": 91938
       },
       {
         "key": "dagannoth_rex",
         "value": 237,
-        "rank": 61203
+        "rank": 61228
       },
       {
         "key": "giant_mole",
@@ -14618,17 +14618,17 @@
       {
         "key": "hespori",
         "value": 24,
-        "rank": 141648
+        "rank": 141702
       },
       {
         "key": "lunar_chests",
         "value": 118,
-        "rank": 94572
+        "rank": 94667
       },
       {
         "key": "mad_angel",
         "value": 19,
-        "rank": 40551
+        "rank": 40712
       },
       {
         "key": "obor",
@@ -14638,12 +14638,12 @@
       {
         "key": "scurrius",
         "value": 19,
-        "rank": 82643
+        "rank": 82697
       },
       {
         "key": "tempoross",
         "value": 96,
-        "rank": 110819
+        "rank": 110870
       },
       {
         "key": "the_gauntlet",
@@ -14652,13 +14652,13 @@
       },
       {
         "key": "the_corrupted_gauntlet",
-        "value": 244,
-        "rank": 74403
+        "value": 254,
+        "rank": 72532
       },
       {
         "key": "the_royal_titans",
         "value": 40,
-        "rank": 109786
+        "rank": 109915
       },
       {
         "key": "tztok_jad",
@@ -14668,12 +14668,12 @@
       {
         "key": "wintertodt",
         "value": 354,
-        "rank": 166569
+        "rank": 166620
       },
       {
         "key": "zalcano",
         "value": 46,
-        "rank": 51074
+        "rank": 51097
       }
     ],
     "activities": [
@@ -14690,32 +14690,32 @@
       {
         "key": "clue_scrolls_all",
         "value": 101,
-        "rank": 161775
+        "rank": 161830
       },
       {
         "key": "clue_scrolls_beginner",
         "value": 26,
-        "rank": 94661
+        "rank": 94705
       },
       {
         "key": "clue_scrolls_easy",
         "value": 26,
-        "rank": 119071
+        "rank": 119111
       },
       {
         "key": "clue_scrolls_medium",
         "value": 25,
-        "rank": 153250
+        "rank": 153306
       },
       {
         "key": "clue_scrolls_hard",
         "value": 23,
-        "rank": 165547
+        "rank": 165596
       },
       {
         "key": "clue_scrolls_elite",
         "value": 1,
-        "rank": 164717
+        "rank": 164732
       },
       {
         "key": "clue_scrolls_master",
@@ -14725,7 +14725,7 @@
       {
         "key": "last_man_standing",
         "value": 583,
-        "rank": 82629
+        "rank": 82640
       },
       {
         "key": "pvp_arena",
@@ -14740,7 +14740,7 @@
       {
         "key": "guardians_of_the_rift",
         "value": 119,
-        "rank": 121544
+        "rank": 121624
       },
       {
         "key": "colosseum_glory",
@@ -14754,15 +14754,15 @@
       }
     ],
     "status": "ok",
-    "checkedAt": "2026-12-20T17:20:30.740Z",
-    "updatedAt": "2026-12-20T17:20:30.740Z"
+    "checkedAt": "2026-12-21T21:04:06.820Z",
+    "updatedAt": "2026-12-21T21:04:06.820Z"
   },
   "collectionLog": {
     "username": "Nonduality",
     "availability": "synced",
-    "obtained": 189,
+    "obtained": 190,
     "available": 1738,
-    "syncedAt": "2026-11-24 02:29:20",
+    "syncedAt": "2026-12-21 04:01:25",
     "items": [
       {
         "id": 29895,
@@ -14842,12 +14842,12 @@
       {
         "id": 23956,
         "name": "Crystal armour seed",
-        "count": 4
+        "count": 6
       },
       {
         "id": 4207,
         "name": "Crystal weapon seed",
-        "count": 5
+        "count": 6
       },
       {
         "id": 23859,
@@ -15187,6 +15187,11 @@
       {
         "id": 3834,
         "name": "Zamorak page 4",
+        "count": 1
+      },
+      {
+        "id": 3838,
+        "name": "Guthix page 4",
         "count": 1
       },
       {
@@ -15712,7 +15717,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-12-20T17:20:30.740Z",
-    "updatedAt": "2026-12-20T17:20:30.740Z"
+    "checkedAt": "2026-12-21T21:04:06.820Z",
+    "updatedAt": "2026-12-21T21:04:06.820Z"
   }
 }
