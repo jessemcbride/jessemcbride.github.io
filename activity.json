@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T19:20:46.718Z",
+  "generatedAt": "2026-12-23T19:00:08.152Z",
   "spotify": {
     "current": null,
     "isPlaying": false,
     "recent": [
       {
-        "id": "591vJuuep0gfPhx9p8WPD5",
-        "title": "Reinventing Your Exit",
-        "artist": "Underoath",
-        "album": "They're Only Chasing Safety",
-        "image": "https://i.scdn.co/image/ab67616d0000b273c05f1b9f41f21afa225ce2ae",
-        "url": "https://open.spotify.com/track/591vJuuep0gfPhx9p8WPD5",
-        "durationMs": 262573,
-        "playedAt": "2026-12-19T00:37:21.880Z"
+        "id": "37JccidqBH2C61fwCwk0ki",
+        "title": "one year later",
+        "artist": "Sherane",
+        "album": "sherane",
+        "image": "https://i.scdn.co/image/ab67616d0000b2731ad19fe2f930cb6ec19d5235",
+        "url": "https://open.spotify.com/track/37JccidqBH2C61fwCwk0ki",
+        "durationMs": 228224,
+        "playedAt": "2026-12-23T17:55:18.294Z"
       },
       {
-        "id": "1SuOntVW9kcY5NAzTqC2s7",
-        "title": "Typing...",
-        "artist": "Kaonashi",
-        "album": "Typing...",
-        "image": "https://i.scdn.co/image/ab67616d0000b27330435f51574a44115a80db69",
-        "url": "https://open.spotify.com/track/1SuOntVW9kcY5NAzTqC2s7",
-        "durationMs": 174253,
-        "playedAt": "2026-12-19T00:23:05.029Z"
+        "id": "1SyOEezaekXlpguSX7a82W",
+        "title": "Vanity, a Fractured Promise",
+        "artist": "concealer.",
+        "album": "This Room Could Be Heaven.",
+        "image": "https://i.scdn.co/image/ab67616d0000b273b4dd2e0a535fc1c9564db432",
+        "url": "https://open.spotify.com/track/1SyOEezaekXlpguSX7a82W",
+        "durationMs": 183573,
+        "playedAt": "2026-12-23T17:51:29.359Z"
       },
       {
-        "id": "1iKjPM2YygFxUqjUakAI4n",
-        "title": "Can't Kick Up The Roots",
-        "artist": "Neck Deep",
-        "album": "Life's Not Out To Get You",
-        "image": "https://i.scdn.co/image/ab67616d0000b273858e191c07bf2ab4b9992dd7",
-        "url": "https://open.spotify.com/track/1iKjPM2YygFxUqjUakAI4n",
-        "durationMs": 169516,
-        "playedAt": "2026-12-17T16:36:44.027Z"
+        "id": "6Sk1yWcYE6mQ6fLYA2UaHH",
+        "title": "I'll Try",
+        "artist": "Love Rarely",
+        "album": "Pain Travels",
+        "image": "https://i.scdn.co/image/ab67616d0000b273831d82e8f6caa7382eef0084",
+        "url": "https://open.spotify.com/track/6Sk1yWcYE6mQ6fLYA2UaHH",
+        "durationMs": 180296,
+        "playedAt": "2026-12-23T17:48:21.871Z"
       },
       {
-        "id": "4pHLG8COopZ2LIpsXkMX4m",
-        "title": "December (again) [feat. Mark Hoppus]",
-        "artist": "Neck Deep",
-        "album": "December",
-        "image": "https://i.scdn.co/image/ab67616d0000b2732a92515f797980d5a79fe9eb",
-        "url": "https://open.spotify.com/track/4pHLG8COopZ2LIpsXkMX4m",
-        "durationMs": 213034,
-        "playedAt": "2026-12-17T16:34:45.089Z"
+        "id": "1BAgF5hLVlpbb9AyXZ8R5W",
+        "title": "What You Did",
+        "artist": "Love Rarely",
+        "album": "Pain Travels",
+        "image": "https://i.scdn.co/image/ab67616d0000b273831d82e8f6caa7382eef0084",
+        "url": "https://open.spotify.com/track/1BAgF5hLVlpbb9AyXZ8R5W",
+        "durationMs": 294661,
+        "playedAt": "2026-12-23T17:45:21.074Z"
       },
       {
-        "id": "0lgiIwUU7Y10uXfKkgXdjk",
-        "title": "In Bloom",
-        "artist": "Neck Deep",
-        "album": "The Peace And The Panic",
-        "image": "https://i.scdn.co/image/ab67616d0000b273012600ed0113720188be4dd5",
-        "url": "https://open.spotify.com/track/0lgiIwUU7Y10uXfKkgXdjk",
-        "durationMs": 218054,
-        "playedAt": "2026-12-17T16:31:11.579Z"
+        "id": "0Vy8jdKgm0r70X6dzQVodD",
+        "title": "Will",
+        "artist": "Love Rarely",
+        "album": "Pain Travels",
+        "image": "https://i.scdn.co/image/ab67616d0000b273831d82e8f6caa7382eef0084",
+        "url": "https://open.spotify.com/track/0Vy8jdKgm0r70X6dzQVodD",
+        "durationMs": 198983,
+        "playedAt": "2026-12-23T17:40:25.937Z"
       },
       {
-        "id": "4oVdhvxZrKQTM9ZsUIZa3S",
-        "title": "December",
-        "artist": "Neck Deep",
-        "album": "Life's Not Out To Get You",
-        "image": "https://i.scdn.co/image/ab67616d0000b273858e191c07bf2ab4b9992dd7",
-        "url": "https://open.spotify.com/track/4oVdhvxZrKQTM9ZsUIZa3S",
-        "durationMs": 218954,
-        "playedAt": "2026-12-17T16:23:36.981Z"
+        "id": "0CtPILcMn9wMvPjVoq2Rh6",
+        "title": "Dissolve Me",
+        "artist": "Movements",
+        "album": "Dissolve Me",
+        "image": "https://i.scdn.co/image/ab67616d0000b2732ee308e1ad75d08bd6dc23ea",
+        "url": "https://open.spotify.com/track/0CtPILcMn9wMvPjVoq2Rh6",
+        "durationMs": 207514,
+        "playedAt": "2026-12-23T17:37:06.490Z"
       },
       {
-        "id": "2IjIhMHXum0QkpNS3QCHcr",
-        "title": "You Won't Be Missed",
-        "artist": "Like Moths To Flames",
-        "album": "When We Don't Exist",
-        "image": "https://i.scdn.co/image/ab67616d0000b273ab57596b0a48b1ad3a357cb2",
-        "url": "https://open.spotify.com/track/2IjIhMHXum0QkpNS3QCHcr",
-        "durationMs": 191280,
-        "playedAt": "2026-12-17T16:18:05.622Z"
+        "id": "0KlahhzNb98zyN83Vwae0l",
+        "title": "Untouched",
+        "artist": "The Veronicas",
+        "album": "Hook Me Up",
+        "image": "https://i.scdn.co/image/ab67616d0000b2730f3819fd1601ca0421194d32",
+        "url": "https://open.spotify.com/track/0KlahhzNb98zyN83Vwae0l",
+        "durationMs": 255360,
+        "playedAt": "2026-12-23T16:17:00.738Z"
       },
       {
-        "id": "2I0XplFdMIGiEJJYfPTwZ9",
-        "title": "Lost In The Fall",
-        "artist": "Dying Wish",
-        "album": "Symptoms of Survival",
-        "image": "https://i.scdn.co/image/ab67616d0000b273ece908ee29519009aec02ab9",
-        "url": "https://open.spotify.com/track/2I0XplFdMIGiEJJYfPTwZ9",
-        "durationMs": 244935,
-        "playedAt": "2026-12-16T21:57:52.238Z"
+        "id": "4ZD6SiaJi75smnel0d7jl3",
+        "title": "Spiderwebs",
+        "artist": "No Doubt",
+        "album": "Tragic Kingdom",
+        "image": "https://i.scdn.co/image/ab67616d0000b2736ebd5e789646a833b8f7d4ba",
+        "url": "https://open.spotify.com/track/4ZD6SiaJi75smnel0d7jl3",
+        "durationMs": 266760,
+        "playedAt": "2026-12-23T15:17:09.304Z"
       }
     ],
     "observed": {
@@ -12044,7 +12044,7 @@
         },
         {
           "month": "2026-12",
-          "plays": 185,
+          "plays": 235,
           "artists": [
             {
               "id": "0lZoBs4Pzo7R89JM9lxwoT",
@@ -12158,13 +12158,13 @@
               "id": "6deZN1bslXzeGvOLaLMOIF",
               "name": "Nickelback",
               "url": "https://open.spotify.com/artist/6deZN1bslXzeGvOLaLMOIF",
-              "plays": 3
+              "plays": 5
             },
             {
               "id": "165ZgPlLkK7bf5bDoFc6Sb",
               "name": "Limp Bizkit",
               "url": "https://open.spotify.com/artist/165ZgPlLkK7bf5bDoFc6Sb",
-              "plays": 3
+              "plays": 4
             },
             {
               "id": "3UtzOHYm3lQALkKzVD4wyO",
@@ -12230,7 +12230,7 @@
               "id": "5y2ymtnwjo4qwclZR9512J",
               "name": "concealer.",
               "url": "https://open.spotify.com/artist/5y2ymtnwjo4qwclZR9512J",
-              "plays": 5
+              "plays": 6
             },
             {
               "id": "4gvjmrtzydbMpyJaXUtwvP",
@@ -12242,7 +12242,7 @@
               "id": "3vfL7qtWVnyObFrObnBkmM",
               "name": "Love Rarely",
               "url": "https://open.spotify.com/artist/3vfL7qtWVnyObFrObnBkmM",
-              "plays": 7
+              "plays": 10
             },
             {
               "id": "0fNyhBvhR5Xw6s0EYQewUa",
@@ -12260,7 +12260,7 @@
               "id": "69ctHvaLA49rTg5Udcy4cW",
               "name": "Sherane",
               "url": "https://open.spotify.com/artist/69ctHvaLA49rTg5Udcy4cW",
-              "plays": 2
+              "plays": 3
             },
             {
               "id": "4qrHkx5cgWIslciLXUMrYw",
@@ -12278,7 +12278,7 @@
               "id": "1kkyfIopIiVvaPHHlbsfac",
               "name": "Movements",
               "url": "https://open.spotify.com/artist/1kkyfIopIiVvaPHHlbsfac",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "5ojhEavq6altxW8fWIlLum",
@@ -12866,7 +12866,7 @@
               "id": "6tbjWDEIzxoDsBA1FuhfPW",
               "name": "Madonna",
               "url": "https://open.spotify.com/artist/6tbjWDEIzxoDsBA1FuhfPW",
-              "plays": 2
+              "plays": 4
             },
             {
               "id": "1YaEAdCYXZQEJoo8VkxbMY",
@@ -12968,6 +12968,114 @@
               "id": "60Zpxsk0QxhPEyyvWfSv0I",
               "name": "Kaonashi",
               "url": "https://open.spotify.com/artist/60Zpxsk0QxhPEyyvWfSv0I",
+              "plays": 1
+            },
+            {
+              "id": "1dIdBZaaHRW2bDTkHNfWln",
+              "name": "The Veronicas",
+              "url": "https://open.spotify.com/artist/1dIdBZaaHRW2bDTkHNfWln",
+              "plays": 1
+            },
+            {
+              "id": "0cQbJU1aAzvbEmTuljWLlF",
+              "name": "No Doubt",
+              "url": "https://open.spotify.com/artist/0cQbJU1aAzvbEmTuljWLlF",
+              "plays": 1
+            },
+            {
+              "id": "6ogn9necmbUdCppmNnGOdi",
+              "name": "Alanis Morissette",
+              "url": "https://open.spotify.com/artist/6ogn9necmbUdCppmNnGOdi",
+              "plays": 1
+            },
+            {
+              "id": "2jw70GZXlAI8QzWeY2bgRc",
+              "name": "Nelly Furtado",
+              "url": "https://open.spotify.com/artist/2jw70GZXlAI8QzWeY2bgRc",
+              "plays": 1
+            },
+            {
+              "id": "4zPfeiDr33N22EHBKScoTT",
+              "name": "PAZ47",
+              "url": "https://open.spotify.com/artist/4zPfeiDr33N22EHBKScoTT",
+              "plays": 31
+            },
+            {
+              "id": "7eoLO7NzIZsAo7iY5iAokh",
+              "name": "DubzCo",
+              "url": "https://open.spotify.com/artist/7eoLO7NzIZsAo7iY5iAokh",
+              "plays": 8
+            },
+            {
+              "id": "1IIMC4tga6PiBaEqPq2FTb",
+              "name": "BL@CKBOX",
+              "url": "https://open.spotify.com/artist/1IIMC4tga6PiBaEqPq2FTb",
+              "plays": 2
+            },
+            {
+              "id": "6FNcW65Jp1HeuoyNHdjRh6",
+              "name": "Bluey Bluetooth",
+              "url": "https://open.spotify.com/artist/6FNcW65Jp1HeuoyNHdjRh6",
+              "plays": 2
+            },
+            {
+              "id": "4QeAQIF8AfLBgykFCEPbtQ",
+              "name": "MyNamesError",
+              "url": "https://open.spotify.com/artist/4QeAQIF8AfLBgykFCEPbtQ",
+              "plays": 2
+            },
+            {
+              "id": "1tPcm7nlLFtOsr42qq19Ej",
+              "name": "DixonBeats",
+              "url": "https://open.spotify.com/artist/1tPcm7nlLFtOsr42qq19Ej",
+              "plays": 3
+            },
+            {
+              "id": "3iFFwtOFnPNh46v3Gusm2k",
+              "name": "Lando",
+              "url": "https://open.spotify.com/artist/3iFFwtOFnPNh46v3Gusm2k",
+              "plays": 2
+            },
+            {
+              "id": "0LcVbjI1fZS3uekKZERPLR",
+              "name": "Bruno Da Artist",
+              "url": "https://open.spotify.com/artist/0LcVbjI1fZS3uekKZERPLR",
+              "plays": 1
+            },
+            {
+              "id": "1qTTvqANO9JBKnWQVAe1lS",
+              "name": "Segway",
+              "url": "https://open.spotify.com/artist/1qTTvqANO9JBKnWQVAe1lS",
+              "plays": 1
+            },
+            {
+              "id": "0jWMItGPVIbCLO7sNp95FM",
+              "name": "LJ",
+              "url": "https://open.spotify.com/artist/0jWMItGPVIbCLO7sNp95FM",
+              "plays": 1
+            },
+            {
+              "id": "2ZVYStBASfWeBA5J7aTDzM",
+              "name": "LLTBeats",
+              "url": "https://open.spotify.com/artist/2ZVYStBASfWeBA5J7aTDzM",
+              "plays": 1
+            },
+            {
+              "id": "5P5FTygHyx2G57oszR3Wot",
+              "name": "Daughtry",
+              "url": "https://open.spotify.com/artist/5P5FTygHyx2G57oszR3Wot",
+              "plays": 2
+            },
+            {
+              "id": "3dXaa6jwM7B52GZpaJEIr5",
+              "name": "Puddle Of Mudd",
+              "url": "https://open.spotify.com/artist/3dXaa6jwM7B52GZpaJEIr5",
+              "plays": 1
+            },
+            {
+              "id": "43sZBwHjahUvgbx1WNIkIz",
+              "name": "Creed",
+              "url": "https://open.spotify.com/artist/43sZBwHjahUvgbx1WNIkIz",
               "plays": 1
             }
           ],
@@ -13146,7 +13254,7 @@
               "artist": "Nickelback",
               "url": "https://open.spotify.com/track/3hb2ScEVkGchcAQqrPLP0R",
               "image": "https://i.scdn.co/image/ab67616d0000b27307fb7d8037f3962394c493ca",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "5cZqsjVs6MevCnAkasbEOX",
@@ -13154,7 +13262,7 @@
               "artist": "Limp Bizkit",
               "url": "https://open.spotify.com/track/5cZqsjVs6MevCnAkasbEOX",
               "image": "https://i.scdn.co/image/ab67616d0000b2733783782de74f61e36795bf9c",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "3pgIu0Lky0ZP43JwFbAY0f",
@@ -13306,7 +13414,7 @@
               "artist": "Sherane",
               "url": "https://open.spotify.com/track/37JccidqBH2C61fwCwk0ki",
               "image": "https://i.scdn.co/image/ab67616d0000b2731ad19fe2f930cb6ec19d5235",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "1SyOEezaekXlpguSX7a82W",
@@ -13314,7 +13422,7 @@
               "artist": "concealer.",
               "url": "https://open.spotify.com/track/1SyOEezaekXlpguSX7a82W",
               "image": "https://i.scdn.co/image/ab67616d0000b273b4dd2e0a535fc1c9564db432",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "4jfzIzQiUabe8PDNo0O66j",
@@ -13330,7 +13438,7 @@
               "artist": "Love Rarely",
               "url": "https://open.spotify.com/track/6Sk1yWcYE6mQ6fLYA2UaHH",
               "image": "https://i.scdn.co/image/ab67616d0000b273831d82e8f6caa7382eef0084",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "1BAgF5hLVlpbb9AyXZ8R5W",
@@ -13338,7 +13446,7 @@
               "artist": "Love Rarely",
               "url": "https://open.spotify.com/track/1BAgF5hLVlpbb9AyXZ8R5W",
               "image": "https://i.scdn.co/image/ab67616d0000b273831d82e8f6caa7382eef0084",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "0Vy8jdKgm0r70X6dzQVodD",
@@ -13346,7 +13454,7 @@
               "artist": "Love Rarely",
               "url": "https://open.spotify.com/track/0Vy8jdKgm0r70X6dzQVodD",
               "image": "https://i.scdn.co/image/ab67616d0000b273831d82e8f6caa7382eef0084",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "0CtPILcMn9wMvPjVoq2Rh6",
@@ -13354,7 +13462,7 @@
               "artist": "Movements",
               "url": "https://open.spotify.com/track/0CtPILcMn9wMvPjVoq2Rh6",
               "image": "https://i.scdn.co/image/ab67616d0000b2732ee308e1ad75d08bd6dc23ea",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "3eJYD6cL4MktOjIEqLjjkq",
@@ -14395,28 +14503,274 @@
               "url": "https://open.spotify.com/track/1iKjPM2YygFxUqjUakAI4n",
               "image": "https://i.scdn.co/image/ab67616d0000b273858e191c07bf2ab4b9992dd7",
               "plays": 1
+            },
+            {
+              "id": "0KlahhzNb98zyN83Vwae0l",
+              "title": "Untouched",
+              "artist": "The Veronicas",
+              "url": "https://open.spotify.com/track/0KlahhzNb98zyN83Vwae0l",
+              "image": "https://i.scdn.co/image/ab67616d0000b2730f3819fd1601ca0421194d32",
+              "plays": 1
+            },
+            {
+              "id": "4ZD6SiaJi75smnel0d7jl3",
+              "title": "Spiderwebs",
+              "artist": "No Doubt",
+              "url": "https://open.spotify.com/track/4ZD6SiaJi75smnel0d7jl3",
+              "image": "https://i.scdn.co/image/ab67616d0000b2736ebd5e789646a833b8f7d4ba",
+              "plays": 1
+            },
+            {
+              "id": "1d6KS9GH06JAd19uiBy9IE",
+              "title": "Ironic - 2015 Remaster",
+              "artist": "Alanis Morissette",
+              "url": "https://open.spotify.com/track/1d6KS9GH06JAd19uiBy9IE",
+              "image": "https://i.scdn.co/image/ab67616d0000b273242e643ea07118ecf677a6ef",
+              "plays": 1
+            },
+            {
+              "id": "2aGw77pZqli064JiPuXYRi",
+              "title": "I'm Like A Bird",
+              "artist": "Nelly Furtado",
+              "url": "https://open.spotify.com/track/2aGw77pZqli064JiPuXYRi",
+              "image": "https://i.scdn.co/image/ab67616d0000b273709087714422d592d6591f41",
+              "plays": 1
+            },
+            {
+              "id": "6bZPQHvekmIFBZZB7nMB5X",
+              "title": "Nothing Really Matters",
+              "artist": "Madonna",
+              "url": "https://open.spotify.com/track/6bZPQHvekmIFBZZB7nMB5X",
+              "image": "https://i.scdn.co/image/ab67616d0000b27391d080c66f2425c23c6eadf8",
+              "plays": 1
+            },
+            {
+              "id": "4Fpsa3pYc3gozrxHRRPvR6",
+              "title": "Ray of Light",
+              "artist": "Madonna",
+              "url": "https://open.spotify.com/track/4Fpsa3pYc3gozrxHRRPvR6",
+              "image": "https://i.scdn.co/image/ab67616d0000b27391d080c66f2425c23c6eadf8",
+              "plays": 1
+            },
+            {
+              "id": "02PAAelW8LFZ76wrHmu88B",
+              "title": "Levels",
+              "artist": "PAZ47",
+              "url": "https://open.spotify.com/track/02PAAelW8LFZ76wrHmu88B",
+              "image": "https://i.scdn.co/image/ab67616d0000b27364141f555e4f5f0c4d90b301",
+              "plays": 2
+            },
+            {
+              "id": "16KaO7EdEYKzlYTHpUeuDY",
+              "title": "Don't Wanna Know",
+              "artist": "PAZ47",
+              "url": "https://open.spotify.com/track/16KaO7EdEYKzlYTHpUeuDY",
+              "image": "https://i.scdn.co/image/ab67616d0000b273d6fa0647a0906f768b4e7d49",
+              "plays": 1
+            },
+            {
+              "id": "5slaczRgdBm3wy6N1Y3QCV",
+              "title": "What's Going On? (BL@CKBOX FREESTYLE)",
+              "artist": "PAZ47, DubzCo, BL@CKBOX",
+              "url": "https://open.spotify.com/track/5slaczRgdBm3wy6N1Y3QCV",
+              "image": "https://i.scdn.co/image/ab67616d0000b273416579f66af7e987166113c6",
+              "plays": 2
+            },
+            {
+              "id": "350HLPUq7aGyNDs6DLNPIY",
+              "title": "5'5\"",
+              "artist": "PAZ47, Bluey Bluetooth",
+              "url": "https://open.spotify.com/track/350HLPUq7aGyNDs6DLNPIY",
+              "image": "https://i.scdn.co/image/ab67616d0000b273f6ae9128cbf7fec45e2d0cbd",
+              "plays": 2
+            },
+            {
+              "id": "7l8FQC3DluqlQaCqUySuCN",
+              "title": "WiFi",
+              "artist": "MyNamesError, PAZ47",
+              "url": "https://open.spotify.com/track/7l8FQC3DluqlQaCqUySuCN",
+              "image": "https://i.scdn.co/image/ab67616d0000b273a68043c24355264c170c1149",
+              "plays": 2
+            },
+            {
+              "id": "2HQCOC78fI4bemLimOxWx8",
+              "title": "Dont Wanna Know That",
+              "artist": "PAZ47, DubzCo",
+              "url": "https://open.spotify.com/track/2HQCOC78fI4bemLimOxWx8",
+              "image": "https://i.scdn.co/image/ab67616d0000b2731b1c2d1ebea9c6ba245229e0",
+              "plays": 2
+            },
+            {
+              "id": "2Ha1rmsyhINLkbJdCAZtix",
+              "title": "Autopilot",
+              "artist": "PAZ47",
+              "url": "https://open.spotify.com/track/2Ha1rmsyhINLkbJdCAZtix",
+              "image": "https://i.scdn.co/image/ab67616d0000b273d6fa0647a0906f768b4e7d49",
+              "plays": 2
+            },
+            {
+              "id": "4lBsxEQFwB06TcZ01SIe77",
+              "title": "PHOTOSYNTH",
+              "artist": "PAZ47, DubzCo",
+              "url": "https://open.spotify.com/track/4lBsxEQFwB06TcZ01SIe77",
+              "image": "https://i.scdn.co/image/ab67616d0000b273fdb2106924b62c151a568966",
+              "plays": 2
+            },
+            {
+              "id": "0SJdTysHxjBwmHcibsyFSv",
+              "title": "Different Packaging",
+              "artist": "PAZ47, DixonBeats",
+              "url": "https://open.spotify.com/track/0SJdTysHxjBwmHcibsyFSv",
+              "image": "https://i.scdn.co/image/ab67616d0000b27348cec7eee56f96417c4ff40b",
+              "plays": 3
+            },
+            {
+              "id": "0KNlcX4akDSLNyfzfHVm3k",
+              "title": "Small Talk (Wot 4)",
+              "artist": "PAZ47, DubzCo",
+              "url": "https://open.spotify.com/track/0KNlcX4akDSLNyfzfHVm3k",
+              "image": "https://i.scdn.co/image/ab67616d0000b2737f5290aa696a04933dd7cd3b",
+              "plays": 2
+            },
+            {
+              "id": "74LTgQDeA06OPcZRYlMhaZ",
+              "title": "Privately",
+              "artist": "PAZ47",
+              "url": "https://open.spotify.com/track/74LTgQDeA06OPcZRYlMhaZ",
+              "image": "https://i.scdn.co/image/ab67616d0000b273080ca3b974be3f2affc0711a",
+              "plays": 1
+            },
+            {
+              "id": "2cAsIlQAKc9KJwtIAwaNJu",
+              "title": "Same Old Setting",
+              "artist": "PAZ47, Lando",
+              "url": "https://open.spotify.com/track/2cAsIlQAKc9KJwtIAwaNJu",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e4d79d30795519abe3c5c83f",
+              "plays": 1
+            },
+            {
+              "id": "0unWghgV3u86wBLcfHt2tx",
+              "title": "33",
+              "artist": "PAZ47",
+              "url": "https://open.spotify.com/track/0unWghgV3u86wBLcfHt2tx",
+              "image": "https://i.scdn.co/image/ab67616d0000b273385b057907951e47b6df404b",
+              "plays": 1
+            },
+            {
+              "id": "5xmYO7nlI8IhSjJER2WPyW",
+              "title": "PRO",
+              "artist": "PAZ47, Bruno Da Artist",
+              "url": "https://open.spotify.com/track/5xmYO7nlI8IhSjJER2WPyW",
+              "image": "https://i.scdn.co/image/ab67616d0000b27375721cc31792a9fbdf77dd8f",
+              "plays": 1
+            },
+            {
+              "id": "0WKR7eSbFvRSCzN7RvRfuq",
+              "title": "Back then",
+              "artist": "PAZ47, Lando",
+              "url": "https://open.spotify.com/track/0WKR7eSbFvRSCzN7RvRfuq",
+              "image": "https://i.scdn.co/image/ab67616d0000b273f4672ce770a5d759829f67b4",
+              "plays": 1
+            },
+            {
+              "id": "3qhOoPx6zFeiH2ABUkWkkt",
+              "title": "FU",
+              "artist": "PAZ47, Segway, LJ",
+              "url": "https://open.spotify.com/track/3qhOoPx6zFeiH2ABUkWkkt",
+              "image": "https://i.scdn.co/image/ab67616d0000b27328a25a34b86805ac186b9edd",
+              "plays": 1
+            },
+            {
+              "id": "78OBEQKOTC2l7qvxEuiTmI",
+              "title": "TOO MUCH",
+              "artist": "PAZ47, LLTBeats",
+              "url": "https://open.spotify.com/track/78OBEQKOTC2l7qvxEuiTmI",
+              "image": "https://i.scdn.co/image/ab67616d0000b273c2fbb25e1ecd76088c07070e",
+              "plays": 1
+            },
+            {
+              "id": "6sZ2LKHzTKjgFP7QasEC3k",
+              "title": "Active",
+              "artist": "PAZ47",
+              "url": "https://open.spotify.com/track/6sZ2LKHzTKjgFP7QasEC3k",
+              "image": "https://i.scdn.co/image/ab67616d0000b2737b44218f3aff2a0ac1bf2ca0",
+              "plays": 1
+            },
+            {
+              "id": "3Hs2cK47cAvm4fKogwEHNK",
+              "title": "Tide",
+              "artist": "PAZ47",
+              "url": "https://open.spotify.com/track/3Hs2cK47cAvm4fKogwEHNK",
+              "image": "https://i.scdn.co/image/ab67616d0000b273d45b997eb93cddc32dd1b2d0",
+              "plays": 1
+            },
+            {
+              "id": "1eJcQlkxtHrgntMy26GE8P",
+              "title": "Happy on my 1s",
+              "artist": "PAZ47",
+              "url": "https://open.spotify.com/track/1eJcQlkxtHrgntMy26GE8P",
+              "image": "https://i.scdn.co/image/ab67616d0000b2734474e905f2a2186d7459bd6d",
+              "plays": 1
+            },
+            {
+              "id": "06limCXzyn0WYX9RvssXQe",
+              "title": "i feel amazing",
+              "artist": "PAZ47",
+              "url": "https://open.spotify.com/track/06limCXzyn0WYX9RvssXQe",
+              "image": "https://i.scdn.co/image/ab67616d0000b27300c0e9c38e48846951b6ac70",
+              "plays": 1
+            },
+            {
+              "id": "234RqTZmnDTnxWlVciXHLD",
+              "title": "It's Not Over",
+              "artist": "Daughtry",
+              "url": "https://open.spotify.com/track/234RqTZmnDTnxWlVciXHLD",
+              "image": "https://i.scdn.co/image/ab67616d0000b27391eca63cca2e2a766e78f705",
+              "plays": 2
+            },
+            {
+              "id": "16DhvbuyvJob4Q9GHNYu2n",
+              "title": "She Hates Me",
+              "artist": "Puddle Of Mudd",
+              "url": "https://open.spotify.com/track/16DhvbuyvJob4Q9GHNYu2n",
+              "image": "https://i.scdn.co/image/ab67616d0000b27353cf4c30b11cf78c7bf6b793",
+              "plays": 1
+            },
+            {
+              "id": "42T2QQv3xgBlpQxaSP7lnK",
+              "title": "One Last Breath",
+              "artist": "Creed",
+              "url": "https://open.spotify.com/track/42T2QQv3xgBlpQxaSP7lnK",
+              "image": "https://i.scdn.co/image/ab67616d0000b273a32f2ae4dade83e0d7a294f4",
+              "plays": 1
+            },
+            {
+              "id": "0gmbgwZ8iqyMPmXefof8Yf",
+              "title": "How You Remind Me",
+              "artist": "Nickelback",
+              "url": "https://open.spotify.com/track/0gmbgwZ8iqyMPmXefof8Yf",
+              "image": "https://i.scdn.co/image/ab67616d0000b273699a422d25adc550dc5aa11c",
+              "plays": 1
             }
           ]
         }
       ],
-      "lastPlayedAt": "2026-12-19T00:37:21.880Z",
+      "lastPlayedAt": "2026-12-23T17:55:18.294Z",
       "lastKeys": [
-        "[1797640641880,\"591vJuuep0gfPhx9p8WPD5\"]"
+        "[1798048518294,\"37JccidqBH2C61fwCwk0ki\"]"
       ],
       "from": "2026-09-08T21:25:30.393Z",
-      "through": "2026-12-19T00:37:21.880Z"
+      "through": "2026-12-23T17:55:18.294Z"
     },
-    "status": "stale",
-    "checkedAt": "2026-12-22T19:20:46.718Z",
-    "updatedAt": "2026-12-19T17:06:52.021Z",
-    "error": "503",
-    "retryAt": null
+    "status": "ok",
+    "checkedAt": "2026-12-23T19:00:08.152Z",
+    "updatedAt": "2026-12-23T19:00:08.152Z"
   },
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-12-22T19:20:46.718Z",
-    "updatedAt": "2026-12-22T19:20:46.718Z"
+    "checkedAt": "2026-12-23T19:00:08.152Z",
+    "updatedAt": "2026-12-23T19:00:08.152Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -14426,156 +14780,156 @@
     "playerId": 3375407,
     "type": "ironman",
     "combat": 100,
-    "snapshotAt": "2026-12-22T19:20:47.593Z",
+    "snapshotAt": "2026-12-23T19:00:18.347Z",
     "skills": [
       {
         "key": "overall",
         "value": 1800,
-        "rank": 182496,
-        "xp": 37674962
+        "rank": 182578,
+        "xp": 37758945
       },
       {
         "key": "attack",
         "value": 75,
-        "rank": 220839,
-        "xp": 1249973
+        "rank": 220679,
+        "xp": 1251637
       },
       {
         "key": "defence",
         "value": 77,
-        "rank": 194587,
-        "xp": 1484666
+        "rank": 194219,
+        "xp": 1497819
       },
       {
         "key": "strength",
         "value": 82,
-        "rank": 235694,
-        "xp": 2470915
+        "rank": 235678,
+        "xp": 2474076
       },
       {
         "key": "hitpoints",
         "value": 85,
-        "rank": 207273,
-        "xp": 3441123
+        "rank": 206853,
+        "xp": 3464022
       },
       {
         "key": "ranged",
         "value": 80,
-        "rank": 211440,
-        "xp": 2099681
+        "rank": 211082,
+        "xp": 2110967
       },
       {
         "key": "prayer",
         "value": 70,
-        "rank": 179527,
+        "rank": 179611,
         "xp": 797055
       },
       {
         "key": "magic",
         "value": 85,
-        "rank": 171552,
-        "xp": 3575881
+        "rank": 171304,
+        "xp": 3594524
       },
       {
         "key": "cooking",
         "value": 73,
-        "rank": 242847,
-        "xp": 1016868
+        "rank": 242600,
+        "xp": 1020078
       },
       {
         "key": "woodcutting",
         "value": 72,
-        "rank": 276054,
-        "xp": 900116
+        "rank": 275937,
+        "xp": 900816
       },
       {
         "key": "fletching",
         "value": 69,
-        "rank": 264387,
+        "rank": 264454,
         "xp": 673770
       },
       {
         "key": "fishing",
         "value": 71,
-        "rank": 293840,
-        "xp": 873132
+        "rank": 293689,
+        "xp": 874962
       },
       {
         "key": "firemaking",
         "value": 92,
-        "rank": 200764,
+        "rank": 200794,
         "xp": 6714107
       },
       {
         "key": "crafting",
         "value": 74,
-        "rank": 211316,
-        "xp": 1126276
+        "rank": 211312,
+        "xp": 1129501
       },
       {
         "key": "smithing",
         "value": 73,
-        "rank": 181640,
-        "xp": 1061645
+        "rank": 181416,
+        "xp": 1064870
       },
       {
         "key": "mining",
         "value": 73,
-        "rank": 267368,
-        "xp": 1012103
+        "rank": 267360,
+        "xp": 1012803
       },
       {
         "key": "herblore",
         "value": 72,
-        "rank": 179723,
-        "xp": 926333
+        "rank": 179772,
+        "xp": 926533
       },
       {
         "key": "agility",
         "value": 77,
-        "rank": 161084,
+        "rank": 161170,
         "xp": 1489175
       },
       {
         "key": "thieving",
         "value": 73,
-        "rank": 239589,
+        "rank": 239670,
         "xp": 993013
       },
       {
         "key": "slayer",
         "value": 69,
-        "rank": 214281,
+        "rank": 214351,
         "xp": 722292
       },
       {
         "key": "farming",
         "value": 80,
-        "rank": 181546,
-        "xp": 2026949
+        "rank": 181599,
+        "xp": 2027036
       },
       {
         "key": "runecrafting",
         "value": 70,
-        "rank": 154791,
+        "rank": 154872,
         "xp": 784158
       },
       {
         "key": "hunter",
         "value": 72,
-        "rank": 240454,
+        "rank": 240532,
         "xp": 947961
       },
       {
         "key": "construction",
         "value": 71,
-        "rank": 165499,
+        "rank": 165576,
         "xp": 830134
       },
       {
         "key": "sailing",
         "value": 65,
-        "rank": 99955,
+        "rank": 100091,
         "xp": 457636
       }
     ],
@@ -14588,27 +14942,27 @@
       {
         "key": "barrows_chests",
         "value": 151,
-        "rank": 146535
+        "rank": 146573
       },
       {
         "key": "brutus",
         "value": 122,
-        "rank": 58205
+        "rank": 58267
       },
       {
         "key": "calvarion",
         "value": 17,
-        "rank": 84708
+        "rank": 84740
       },
       {
         "key": "crazy_archaeologist",
         "value": 31,
-        "rank": 91960
+        "rank": 91987
       },
       {
         "key": "dagannoth_rex",
         "value": 237,
-        "rank": 61251
+        "rank": 61267
       },
       {
         "key": "giant_mole",
@@ -14618,17 +14972,17 @@
       {
         "key": "hespori",
         "value": 24,
-        "rank": 141747
+        "rank": 141786
       },
       {
         "key": "lunar_chests",
         "value": 118,
-        "rank": 94749
+        "rank": 94820
       },
       {
         "key": "mad_angel",
         "value": 19,
-        "rank": 40797
+        "rank": 40936
       },
       {
         "key": "obor",
@@ -14638,12 +14992,12 @@
       {
         "key": "scurrius",
         "value": 19,
-        "rank": 82742
+        "rank": 82795
       },
       {
         "key": "tempoross",
         "value": 96,
-        "rank": 110915
+        "rank": 110949
       },
       {
         "key": "the_gauntlet",
@@ -14652,13 +15006,13 @@
       },
       {
         "key": "the_corrupted_gauntlet",
-        "value": 257,
-        "rank": 71944
+        "value": 265,
+        "rank": 70442
       },
       {
         "key": "the_royal_titans",
         "value": 40,
-        "rank": 109986
+        "rank": 110073
       },
       {
         "key": "tztok_jad",
@@ -14668,12 +15022,12 @@
       {
         "key": "wintertodt",
         "value": 354,
-        "rank": 166664
+        "rank": 166671
       },
       {
         "key": "zalcano",
         "value": 46,
-        "rank": 51112
+        "rank": 51131
       }
     ],
     "activities": [
@@ -14690,32 +15044,32 @@
       {
         "key": "clue_scrolls_all",
         "value": 101,
-        "rank": 161866
+        "rank": 161905
       },
       {
         "key": "clue_scrolls_beginner",
         "value": 26,
-        "rank": 94739
+        "rank": 94776
       },
       {
         "key": "clue_scrolls_easy",
         "value": 26,
-        "rank": 119141
+        "rank": 119171
       },
       {
         "key": "clue_scrolls_medium",
         "value": 25,
-        "rank": 153350
+        "rank": 153404
       },
       {
         "key": "clue_scrolls_hard",
         "value": 23,
-        "rank": 165634
+        "rank": 165669
       },
       {
         "key": "clue_scrolls_elite",
         "value": 1,
-        "rank": 164752
+        "rank": 164781
       },
       {
         "key": "clue_scrolls_master",
@@ -14725,7 +15079,7 @@
       {
         "key": "last_man_standing",
         "value": 583,
-        "rank": 82641
+        "rank": 82643
       },
       {
         "key": "pvp_arena",
@@ -14740,7 +15094,7 @@
       {
         "key": "guardians_of_the_rift",
         "value": 119,
-        "rank": 121688
+        "rank": 121750
       },
       {
         "key": "colosseum_glory",
@@ -14754,8 +15108,8 @@
       }
     ],
     "status": "ok",
-    "checkedAt": "2026-12-22T19:20:46.718Z",
-    "updatedAt": "2026-12-22T19:20:46.718Z"
+    "checkedAt": "2026-12-23T19:00:08.152Z",
+    "updatedAt": "2026-12-23T19:00:08.152Z"
   },
   "collectionLog": {
     "username": "Nonduality",
@@ -15717,7 +16071,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-12-22T19:20:46.718Z",
-    "updatedAt": "2026-12-22T19:20:46.718Z"
+    "checkedAt": "2026-12-23T19:00:08.152Z",
+    "updatedAt": "2026-12-23T19:00:08.152Z"
   }
 }
