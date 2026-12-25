@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T18:45:09.103Z",
+  "generatedAt": "2026-12-25T18:43:52.034Z",
   "spotify": {
     "current": null,
     "isPlaying": false,
     "recent": [
       {
-        "id": "1TzXbjWOobQU7UEkdduBg1",
-        "title": "…And the Sunlight Spoke",
-        "artist": "concealer.",
-        "album": "This Room Could Be Heaven.",
-        "image": "https://i.scdn.co/image/ab67616d0000b273b4dd2e0a535fc1c9564db432",
-        "url": "https://open.spotify.com/track/1TzXbjWOobQU7UEkdduBg1",
-        "durationMs": 242681,
-        "playedAt": "2026-12-24T17:32:22.392Z"
+        "id": "0ZEeEZnZ496lE6kN7bmSrp",
+        "title": "Until The End",
+        "artist": "Breaking Benjamin",
+        "album": "Phobia (Explicit Version)",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+        "url": "https://open.spotify.com/track/0ZEeEZnZ496lE6kN7bmSrp",
+        "durationMs": 252800,
+        "playedAt": "2026-12-25T03:00:57.384Z"
       },
       {
-        "id": "4FvqAI5GwPspJE3TkMGnEb",
-        "title": "Idaho",
-        "artist": "Slow Pulp",
-        "album": "Moveys",
-        "image": "https://i.scdn.co/image/ab67616d0000b27352a17efb55a62f0a7e7f7713",
-        "url": "https://open.spotify.com/track/4FvqAI5GwPspJE3TkMGnEb",
-        "durationMs": 245843,
-        "playedAt": "2026-12-24T17:02:41.390Z"
+        "id": "6HDBZFpozQsnYZ88ic250y",
+        "title": "Evil Angel",
+        "artist": "Breaking Benjamin",
+        "album": "Phobia (Explicit Version)",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+        "url": "https://open.spotify.com/track/6HDBZFpozQsnYZ88ic250y",
+        "durationMs": 220000,
+        "playedAt": "2026-12-25T02:58:26.250Z"
       },
       {
-        "id": "1hTbH1tGOQ2sqVav7iDHfQ",
-        "title": "Broadview",
-        "artist": "Slow Pulp",
-        "album": "Yard",
-        "image": "https://i.scdn.co/image/ab67616d0000b2735a3cfea06bd542ea962a8482",
-        "url": "https://open.spotify.com/track/1hTbH1tGOQ2sqVav7iDHfQ",
-        "durationMs": 245466,
-        "playedAt": "2026-12-24T16:58:34.974Z"
+        "id": "5MNxNuo0XSHx7MPXbsR57W",
+        "title": "You",
+        "artist": "Breaking Benjamin",
+        "album": "Phobia (Explicit Version)",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+        "url": "https://open.spotify.com/track/5MNxNuo0XSHx7MPXbsR57W",
+        "durationMs": 201960,
+        "playedAt": "2026-12-25T02:54:46.223Z"
       },
       {
-        "id": "7B3BwNecBhKvNwSMOOl7Gk",
-        "title": "Fame is a Gun",
-        "artist": "Addison Rae",
-        "album": "Addison",
-        "image": "https://i.scdn.co/image/ab67616d0000b273089511953028cbfeb095c593",
-        "url": "https://open.spotify.com/track/7B3BwNecBhKvNwSMOOl7Gk",
-        "durationMs": 183237,
-        "playedAt": "2026-12-23T20:06:29.134Z"
+        "id": "59TLlOD6sH4cCTSF6ITRkA",
+        "title": "Breath",
+        "artist": "Breaking Benjamin",
+        "album": "Phobia (Explicit Version)",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+        "url": "https://open.spotify.com/track/59TLlOD6sH4cCTSF6ITRkA",
+        "durationMs": 218466,
+        "playedAt": "2026-12-25T02:51:24.285Z"
       },
       {
-        "id": "0lAqyF1lSahsPn8H2nj5bj",
-        "title": "My Body",
-        "artist": "Love Rarely",
-        "album": "My Body",
-        "image": "https://i.scdn.co/image/ab67616d0000b273d18625e6b982ab3f03b1cb03",
-        "url": "https://open.spotify.com/track/0lAqyF1lSahsPn8H2nj5bj",
-        "durationMs": 189010,
-        "playedAt": "2026-12-23T19:58:03.957Z"
+        "id": "5pvJ59i7JxylN8VB24xdMs",
+        "title": "The Diary of Jane - Single Version",
+        "artist": "Breaking Benjamin",
+        "album": "Phobia (Explicit Version)",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+        "url": "https://open.spotify.com/track/5pvJ59i7JxylN8VB24xdMs",
+        "durationMs": 200546,
+        "playedAt": "2026-12-25T02:37:01.994Z"
       },
       {
-        "id": "6381d3dO3SzcI1mGY17wXq",
-        "title": "Tinted Windows",
-        "artist": "Pool Kids",
-        "album": "Easier Said Than Done",
-        "image": "https://i.scdn.co/image/ab67616d0000b273c21801686dd25c8aeb775732",
-        "url": "https://open.spotify.com/track/6381d3dO3SzcI1mGY17wXq",
-        "durationMs": 195296,
-        "playedAt": "2026-12-23T19:54:54.452Z"
+        "id": "3FP8A246XpuafFofRhDlWG",
+        "title": "I'm So Sick",
+        "artist": "Flyleaf",
+        "album": "Flyleaf",
+        "image": "https://i.scdn.co/image/ab67616d0000b2739fba3529eaf6979c736806e6",
+        "url": "https://open.spotify.com/track/3FP8A246XpuafFofRhDlWG",
+        "durationMs": 175880,
+        "playedAt": "2026-12-24T22:48:20.093Z"
       },
       {
-        "id": "4tOJDJFuD8irQJAMkljOIG",
-        "title": "Slow Burn",
-        "artist": "Sweet Pill",
-        "album": "Still There’s a Glow",
-        "image": "https://i.scdn.co/image/ab67616d0000b2736611cc5e8d2f537c708d7469",
-        "url": "https://open.spotify.com/track/4tOJDJFuD8irQJAMkljOIG",
-        "durationMs": 134785,
-        "playedAt": "2026-12-23T19:51:38.695Z"
+        "id": "2kcbSjvCyeryZVfgvdt4FQ",
+        "title": "One X",
+        "artist": "Three Days Grace",
+        "album": "One-X",
+        "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+        "url": "https://open.spotify.com/track/2kcbSjvCyeryZVfgvdt4FQ",
+        "durationMs": 286266,
+        "playedAt": "2026-12-24T22:45:23.772Z"
       },
       {
-        "id": "4O45xLeZFOMJRlNLCnmV2Z",
-        "title": "Say Yes",
-        "artist": "Love Rarely",
-        "album": "Say Yes",
-        "image": "https://i.scdn.co/image/ab67616d0000b2735e6e2cfe639fc0f46debffba",
-        "url": "https://open.spotify.com/track/4O45xLeZFOMJRlNLCnmV2Z",
-        "durationMs": 152500,
-        "playedAt": "2026-12-23T19:49:23.392Z"
+        "id": "2Xe2YAxNPqWCNpZ8RagBdO",
+        "title": "Gone Forever",
+        "artist": "Three Days Grace",
+        "album": "One-X",
+        "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+        "url": "https://open.spotify.com/track/2Xe2YAxNPqWCNpZ8RagBdO",
+        "durationMs": 221093,
+        "playedAt": "2026-12-24T22:32:07.885Z"
       }
     ],
     "observed": {
@@ -12044,7 +12044,7 @@
         },
         {
           "month": "2026-12",
-          "plays": 251,
+          "plays": 275,
           "artists": [
             {
               "id": "0lZoBs4Pzo7R89JM9lxwoT",
@@ -12092,7 +12092,7 @@
               "id": "2xiIXseIJcq3nG7C8fHeBj",
               "name": "Three Days Grace",
               "url": "https://open.spotify.com/artist/2xiIXseIJcq3nG7C8fHeBj",
-              "plays": 2
+              "plays": 14
             },
             {
               "id": "2Bv1Fns7qP5fQrrGQRA3Of",
@@ -12500,7 +12500,7 @@
               "id": "5BtHciL0e0zOP7prIHn3pP",
               "name": "Breaking Benjamin",
               "url": "https://open.spotify.com/artist/5BtHciL0e0zOP7prIHn3pP",
-              "plays": 2
+              "plays": 12
             },
             {
               "id": "2ziB7fzrXBoh1HUPS6sVFn",
@@ -13088,6 +13088,12 @@
               "id": "3zmfs9cQwzJl575W1ZYXeT",
               "name": "Men I Trust",
               "url": "https://open.spotify.com/artist/3zmfs9cQwzJl575W1ZYXeT",
+              "plays": 2
+            },
+            {
+              "id": "4IliztYDlfMvzQzbx50o60",
+              "name": "Flyleaf",
+              "url": "https://open.spotify.com/artist/4IliztYDlfMvzQzbx50o60",
               "plays": 1
             }
           ],
@@ -14795,26 +14801,178 @@
               "url": "https://open.spotify.com/track/2HcMkGeghyXdJRT1g85u0t",
               "image": "https://i.scdn.co/image/ab67616d0000b273dcfa162250c7d0feed61d638",
               "plays": 1
+            },
+            {
+              "id": "0ZEeEZnZ496lE6kN7bmSrp",
+              "title": "Until The End",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/0ZEeEZnZ496lE6kN7bmSrp",
+              "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+              "plays": 2
+            },
+            {
+              "id": "6HDBZFpozQsnYZ88ic250y",
+              "title": "Evil Angel",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/6HDBZFpozQsnYZ88ic250y",
+              "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+              "plays": 2
+            },
+            {
+              "id": "5MNxNuo0XSHx7MPXbsR57W",
+              "title": "You",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/5MNxNuo0XSHx7MPXbsR57W",
+              "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+              "plays": 2
+            },
+            {
+              "id": "59TLlOD6sH4cCTSF6ITRkA",
+              "title": "Breath",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/59TLlOD6sH4cCTSF6ITRkA",
+              "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+              "plays": 2
+            },
+            {
+              "id": "5pvJ59i7JxylN8VB24xdMs",
+              "title": "The Diary of Jane - Single Version",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/5pvJ59i7JxylN8VB24xdMs",
+              "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+              "plays": 2
+            },
+            {
+              "id": "3FP8A246XpuafFofRhDlWG",
+              "title": "I'm So Sick",
+              "artist": "Flyleaf",
+              "url": "https://open.spotify.com/track/3FP8A246XpuafFofRhDlWG",
+              "image": "https://i.scdn.co/image/ab67616d0000b2739fba3529eaf6979c736806e6",
+              "plays": 1
+            },
+            {
+              "id": "2kcbSjvCyeryZVfgvdt4FQ",
+              "title": "One X",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/2kcbSjvCyeryZVfgvdt4FQ",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "2Xe2YAxNPqWCNpZ8RagBdO",
+              "title": "Gone Forever",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/2Xe2YAxNPqWCNpZ8RagBdO",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "7piw04hPQZ1OHZ9Fq9JOXR",
+              "title": "Time of Dying",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/7piw04hPQZ1OHZ9Fq9JOXR",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "6Dtq63g5m2sMIVd1Aw9ZDD",
+              "title": "Over and Over",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/6Dtq63g5m2sMIVd1Aw9ZDD",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "6NAmbftWAovcMCnJzDCFsU",
+              "title": "Let It Die",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/6NAmbftWAovcMCnJzDCFsU",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "6hHpXo2XMMKR5lIfa19aLM",
+              "title": "Get Out Alive",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/6hHpXo2XMMKR5lIfa19aLM",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "1Q2fYlSdwuutWj3QplhY9q",
+              "title": "Riot",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/1Q2fYlSdwuutWj3QplhY9q",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "4FGQwSKgEykxtBwb2px8ug",
+              "title": "On My Own",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/4FGQwSKgEykxtBwb2px8ug",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "3HE50TVRquwXe9yv2HFoNL",
+              "title": "Never Too Late",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/3HE50TVRquwXe9yv2HFoNL",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "56sk7jBpZV0CD31G9hEU3b",
+              "title": "Animal I Have Become",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/56sk7jBpZV0CD31G9hEU3b",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "5PZ2cqh9Yem2g6cTSOLllz",
+              "title": "Pain",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/5PZ2cqh9Yem2g6cTSOLllz",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "2QZxpZDfJjhEGclSszvMVX",
+              "title": "It's All Over",
+              "artist": "Three Days Grace",
+              "url": "https://open.spotify.com/track/2QZxpZDfJjhEGclSszvMVX",
+              "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
+              "plays": 1
+            },
+            {
+              "id": "04H7h3KJAQp9JHCSPGlp9A",
+              "title": "Come Back Down",
+              "artist": "Men I Trust",
+              "url": "https://open.spotify.com/track/04H7h3KJAQp9JHCSPGlp9A",
+              "image": "https://i.scdn.co/image/ab67616d0000b273dcfa162250c7d0feed61d638",
+              "plays": 1
             }
           ]
         }
       ],
-      "lastPlayedAt": "2026-12-24T17:32:22.392Z",
+      "lastPlayedAt": "2026-12-25T03:00:57.384Z",
       "lastKeys": [
-        "[1798133542392,\"1TzXbjWOobQU7UEkdduBg1\"]"
+        "[1798167657384,\"0ZEeEZnZ496lE6kN7bmSrp\"]"
       ],
       "from": "2026-09-08T21:25:30.393Z",
-      "through": "2026-12-24T17:32:22.392Z"
+      "through": "2026-12-25T03:00:57.384Z"
     },
     "status": "ok",
-    "checkedAt": "2026-12-24T18:45:09.103Z",
-    "updatedAt": "2026-12-24T18:45:09.103Z"
+    "checkedAt": "2026-12-25T18:43:52.034Z",
+    "updatedAt": "2026-12-25T18:43:52.034Z"
   },
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-12-24T18:45:09.103Z",
-    "updatedAt": "2026-12-24T18:45:09.103Z"
+    "checkedAt": "2026-12-25T18:43:52.034Z",
+    "updatedAt": "2026-12-25T18:43:52.034Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -14824,156 +14982,156 @@
     "playerId": 3375407,
     "type": "ironman",
     "combat": 100,
-    "snapshotAt": "2026-12-24T18:45:14.805Z",
+    "snapshotAt": "2026-12-25T18:43:53.215Z",
     "skills": [
       {
         "key": "overall",
         "value": 1800,
-        "rank": 182644,
+        "rank": 182715,
         "xp": 37767749
       },
       {
         "key": "attack",
         "value": 75,
-        "rank": 220720,
+        "rank": 220808,
         "xp": 1251989
       },
       {
         "key": "defence",
         "value": 77,
-        "rank": 194263,
+        "rank": 194322,
         "xp": 1498965
       },
       {
         "key": "strength",
         "value": 82,
-        "rank": 235736,
+        "rank": 235808,
         "xp": 2474685
       },
       {
         "key": "hitpoints",
         "value": 85,
-        "rank": 206882,
+        "rank": 206944,
         "xp": 3466334
       },
       {
         "key": "ranged",
         "value": 80,
-        "rank": 211121,
+        "rank": 211179,
         "xp": 2112365
       },
       {
         "key": "prayer",
         "value": 70,
-        "rank": 179691,
+        "rank": 179752,
         "xp": 797055
       },
       {
         "key": "magic",
         "value": 85,
-        "rank": 171348,
+        "rank": 171413,
         "xp": 3596052
       },
       {
         "key": "cooking",
         "value": 73,
-        "rank": 242653,
+        "rank": 242723,
         "xp": 1020318
       },
       {
         "key": "woodcutting",
         "value": 72,
-        "rank": 276010,
+        "rank": 276099,
         "xp": 900956
       },
       {
         "key": "fletching",
         "value": 69,
-        "rank": 264528,
+        "rank": 264626,
         "xp": 673770
       },
       {
         "key": "fishing",
         "value": 71,
-        "rank": 293716,
+        "rank": 293800,
         "xp": 875242
       },
       {
         "key": "firemaking",
         "value": 92,
-        "rank": 200832,
+        "rank": 200882,
         "xp": 6714107
       },
       {
         "key": "crafting",
         "value": 74,
-        "rank": 211382,
+        "rank": 211484,
         "xp": 1129811
       },
       {
         "key": "smithing",
         "value": 73,
-        "rank": 181465,
+        "rank": 181534,
         "xp": 1065180
       },
       {
         "key": "mining",
         "value": 73,
-        "rank": 267415,
+        "rank": 267498,
         "xp": 1012943
       },
       {
         "key": "herblore",
         "value": 72,
-        "rank": 179832,
+        "rank": 179895,
         "xp": 926553
       },
       {
         "key": "agility",
         "value": 77,
-        "rank": 161219,
+        "rank": 161290,
         "xp": 1489175
       },
       {
         "key": "thieving",
         "value": 73,
-        "rank": 239736,
+        "rank": 239799,
         "xp": 993013
       },
       {
         "key": "slayer",
         "value": 69,
-        "rank": 214412,
+        "rank": 214455,
         "xp": 722292
       },
       {
         "key": "farming",
         "value": 80,
-        "rank": 181661,
+        "rank": 181738,
         "xp": 2027055
       },
       {
         "key": "runecrafting",
         "value": 70,
-        "rank": 154935,
+        "rank": 154998,
         "xp": 784158
       },
       {
         "key": "hunter",
         "value": 72,
-        "rank": 240608,
+        "rank": 240675,
         "xp": 947961
       },
       {
         "key": "construction",
         "value": 71,
-        "rank": 165643,
+        "rank": 165717,
         "xp": 830134
       },
       {
         "key": "sailing",
         "value": 65,
-        "rank": 100243,
+        "rank": 100365,
         "xp": 457636
       }
     ],
@@ -14986,27 +15144,27 @@
       {
         "key": "barrows_chests",
         "value": 151,
-        "rank": 146614
+        "rank": 146642
       },
       {
         "key": "brutus",
         "value": 122,
-        "rank": 58315
+        "rank": 58374
       },
       {
         "key": "calvarion",
         "value": 17,
-        "rank": 84781
+        "rank": 84818
       },
       {
         "key": "crazy_archaeologist",
         "value": 31,
-        "rank": 92009
+        "rank": 92030
       },
       {
         "key": "dagannoth_rex",
         "value": 237,
-        "rank": 61289
+        "rank": 61305
       },
       {
         "key": "giant_mole",
@@ -15016,17 +15174,17 @@
       {
         "key": "hespori",
         "value": 24,
-        "rank": 141830
+        "rank": 141863
       },
       {
         "key": "lunar_chests",
         "value": 118,
-        "rank": 94918
+        "rank": 95000
       },
       {
         "key": "mad_angel",
         "value": 19,
-        "rank": 41035
+        "rank": 41105
       },
       {
         "key": "obor",
@@ -15036,12 +15194,12 @@
       {
         "key": "scurrius",
         "value": 19,
-        "rank": 82834
+        "rank": 82874
       },
       {
         "key": "tempoross",
         "value": 96,
-        "rank": 110997
+        "rank": 111052
       },
       {
         "key": "the_gauntlet",
@@ -15051,12 +15209,12 @@
       {
         "key": "the_corrupted_gauntlet",
         "value": 265,
-        "rank": 70472
+        "rank": 70503
       },
       {
         "key": "the_royal_titans",
         "value": 40,
-        "rank": 110166
+        "rank": 110234
       },
       {
         "key": "tztok_jad",
@@ -15066,12 +15224,12 @@
       {
         "key": "wintertodt",
         "value": 354,
-        "rank": 166697
+        "rank": 166731
       },
       {
         "key": "zalcano",
         "value": 46,
-        "rank": 51142
+        "rank": 51164
       }
     ],
     "activities": [
@@ -15088,32 +15246,32 @@
       {
         "key": "clue_scrolls_all",
         "value": 101,
-        "rank": 161944
+        "rank": 161990
       },
       {
         "key": "clue_scrolls_beginner",
         "value": 26,
-        "rank": 94810
+        "rank": 94827
       },
       {
         "key": "clue_scrolls_easy",
         "value": 26,
-        "rank": 119207
+        "rank": 119234
       },
       {
         "key": "clue_scrolls_medium",
         "value": 25,
-        "rank": 153454
+        "rank": 153488
       },
       {
         "key": "clue_scrolls_hard",
         "value": 23,
-        "rank": 165709
+        "rank": 165733
       },
       {
         "key": "clue_scrolls_elite",
         "value": 1,
-        "rank": 164793
+        "rank": 164811
       },
       {
         "key": "clue_scrolls_master",
@@ -15123,7 +15281,7 @@
       {
         "key": "last_man_standing",
         "value": 583,
-        "rank": 82643
+        "rank": 82648
       },
       {
         "key": "pvp_arena",
@@ -15138,7 +15296,7 @@
       {
         "key": "guardians_of_the_rift",
         "value": 119,
-        "rank": 121824
+        "rank": 121883
       },
       {
         "key": "colosseum_glory",
@@ -15152,8 +15310,8 @@
       }
     ],
     "status": "ok",
-    "checkedAt": "2026-12-24T18:45:09.103Z",
-    "updatedAt": "2026-12-24T18:45:09.103Z"
+    "checkedAt": "2026-12-25T18:43:52.034Z",
+    "updatedAt": "2026-12-25T18:43:52.034Z"
   },
   "collectionLog": {
     "username": "Nonduality",
@@ -16115,7 +16273,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-12-24T18:45:09.103Z",
-    "updatedAt": "2026-12-24T18:45:09.103Z"
+    "checkedAt": "2026-12-25T18:43:52.034Z",
+    "updatedAt": "2026-12-25T18:43:52.034Z"
   }
 }
