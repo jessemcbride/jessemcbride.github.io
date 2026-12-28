@@ -1,10 +1,60 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T18:04:41.589Z",
+  "generatedAt": "2026-12-28T22:29:18.619Z",
   "spotify": {
     "current": null,
     "isPlaying": false,
     "recent": [
+      {
+        "id": "6fhNTP2BZzR3wri0qh1iKx",
+        "title": "Bang Bang Bang",
+        "artist": "Lambrini Girls",
+        "album": "Bang Bang Bang",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737636d2d91dbbe6a87b80ea7e",
+        "url": "https://open.spotify.com/track/6fhNTP2BZzR3wri0qh1iKx",
+        "durationMs": 142221,
+        "playedAt": "2026-12-28T20:24:31.071Z"
+      },
+      {
+        "id": "0obCrnvgO7OsTlaNXfRhWD",
+        "title": "Don't Talk to Me Until I've Had My Abortion",
+        "artist": "Lambrini Girls",
+        "album": "Don't Talk to Me Until I've Had My Abortion",
+        "image": "https://i.scdn.co/image/ab6742d3000053b7d6e41b7fedfc98ff8f7e05cd",
+        "url": "https://open.spotify.com/track/0obCrnvgO7OsTlaNXfRhWD",
+        "durationMs": 210480,
+        "playedAt": "2026-12-28T20:22:08.551Z"
+      },
+      {
+        "id": "4lBsxEQFwB06TcZ01SIe77",
+        "title": "PHOTOSYNTH",
+        "artist": "PAZ47, DubzCo",
+        "album": "PHOTOSYNTH",
+        "image": "https://i.scdn.co/image/ab67616d0000b273fdb2106924b62c151a568966",
+        "url": "https://open.spotify.com/track/4lBsxEQFwB06TcZ01SIe77",
+        "durationMs": 120000,
+        "playedAt": "2026-12-28T11:04:29.136Z"
+      },
+      {
+        "id": "2HQCOC78fI4bemLimOxWx8",
+        "title": "Dont Wanna Know That",
+        "artist": "PAZ47, DubzCo",
+        "album": "Dont Wanna Know That",
+        "image": "https://i.scdn.co/image/ab67616d0000b2731b1c2d1ebea9c6ba245229e0",
+        "url": "https://open.spotify.com/track/2HQCOC78fI4bemLimOxWx8",
+        "durationMs": 122517,
+        "playedAt": "2026-12-28T11:04:24.049Z"
+      },
+      {
+        "id": "0k3ApX3VF03NJgxN0K5JfW",
+        "title": "nekromantik!",
+        "artist": "Slayyyter",
+        "album": "WOR$T GIRL IN AMERICA / wor$t man in america",
+        "image": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b",
+        "url": "https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW",
+        "durationMs": 192881,
+        "playedAt": "2026-12-27T12:38:25.845Z"
+      },
       {
         "id": "7JGGY1uFIWtOKExgnmO9Qh",
         "title": "perfect woman",
@@ -34,56 +84,6 @@
         "url": "https://open.spotify.com/track/6HDBZFpozQsnYZ88ic250y",
         "durationMs": 220000,
         "playedAt": "2026-12-25T02:58:26.250Z"
-      },
-      {
-        "id": "5MNxNuo0XSHx7MPXbsR57W",
-        "title": "You",
-        "artist": "Breaking Benjamin",
-        "album": "Phobia (Explicit Version)",
-        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
-        "url": "https://open.spotify.com/track/5MNxNuo0XSHx7MPXbsR57W",
-        "durationMs": 201960,
-        "playedAt": "2026-12-25T02:54:46.223Z"
-      },
-      {
-        "id": "59TLlOD6sH4cCTSF6ITRkA",
-        "title": "Breath",
-        "artist": "Breaking Benjamin",
-        "album": "Phobia (Explicit Version)",
-        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
-        "url": "https://open.spotify.com/track/59TLlOD6sH4cCTSF6ITRkA",
-        "durationMs": 218466,
-        "playedAt": "2026-12-25T02:51:24.285Z"
-      },
-      {
-        "id": "5pvJ59i7JxylN8VB24xdMs",
-        "title": "The Diary of Jane - Single Version",
-        "artist": "Breaking Benjamin",
-        "album": "Phobia (Explicit Version)",
-        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
-        "url": "https://open.spotify.com/track/5pvJ59i7JxylN8VB24xdMs",
-        "durationMs": 200546,
-        "playedAt": "2026-12-25T02:37:01.994Z"
-      },
-      {
-        "id": "3FP8A246XpuafFofRhDlWG",
-        "title": "I'm So Sick",
-        "artist": "Flyleaf",
-        "album": "Flyleaf",
-        "image": "https://i.scdn.co/image/ab67616d0000b2739fba3529eaf6979c736806e6",
-        "url": "https://open.spotify.com/track/3FP8A246XpuafFofRhDlWG",
-        "durationMs": 175880,
-        "playedAt": "2026-12-24T22:48:20.093Z"
-      },
-      {
-        "id": "2kcbSjvCyeryZVfgvdt4FQ",
-        "title": "One X",
-        "artist": "Three Days Grace",
-        "album": "One-X",
-        "image": "https://i.scdn.co/image/ab67616d0000b273e773763694ac5eb7f2aa0a37",
-        "url": "https://open.spotify.com/track/2kcbSjvCyeryZVfgvdt4FQ",
-        "durationMs": 286266,
-        "playedAt": "2026-12-24T22:45:23.772Z"
       }
     ],
     "observed": {
@@ -12044,7 +12044,7 @@
         },
         {
           "month": "2026-12",
-          "plays": 276,
+          "plays": 282,
           "artists": [
             {
               "id": "0lZoBs4Pzo7R89JM9lxwoT",
@@ -12614,7 +12614,7 @@
               "id": "4QM5QCHicznALtX885CnZC",
               "name": "Slayyyter",
               "url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC",
-              "plays": 3
+              "plays": 4
             },
             {
               "id": "1McMsnEElThX1knmY4oliG",
@@ -12998,13 +12998,13 @@
               "id": "4zPfeiDr33N22EHBKScoTT",
               "name": "PAZ47",
               "url": "https://open.spotify.com/artist/4zPfeiDr33N22EHBKScoTT",
-              "plays": 31
+              "plays": 34
             },
             {
               "id": "7eoLO7NzIZsAo7iY5iAokh",
               "name": "DubzCo",
               "url": "https://open.spotify.com/artist/7eoLO7NzIZsAo7iY5iAokh",
-              "plays": 8
+              "plays": 11
             },
             {
               "id": "1IIMC4tga6PiBaEqPq2FTb",
@@ -13095,6 +13095,12 @@
               "name": "Flyleaf",
               "url": "https://open.spotify.com/artist/4IliztYDlfMvzQzbx50o60",
               "plays": 1
+            },
+            {
+              "id": "6VR4TJ20WGiho2xZWMuuWb",
+              "name": "Lambrini Girls",
+              "url": "https://open.spotify.com/artist/6VR4TJ20WGiho2xZWMuuWb",
+              "plays": 2
             }
           ],
           "tracks": [
@@ -14616,7 +14622,7 @@
               "artist": "PAZ47, DubzCo",
               "url": "https://open.spotify.com/track/2HQCOC78fI4bemLimOxWx8",
               "image": "https://i.scdn.co/image/ab67616d0000b2731b1c2d1ebea9c6ba245229e0",
-              "plays": 2
+              "plays": 3
             },
             {
               "id": "2Ha1rmsyhINLkbJdCAZtix",
@@ -14632,7 +14638,7 @@
               "artist": "PAZ47, DubzCo",
               "url": "https://open.spotify.com/track/4lBsxEQFwB06TcZ01SIe77",
               "image": "https://i.scdn.co/image/ab67616d0000b273fdb2106924b62c151a568966",
-              "plays": 2
+              "plays": 4
             },
             {
               "id": "0SJdTysHxjBwmHcibsyFSv",
@@ -14961,26 +14967,50 @@
               "url": "https://open.spotify.com/track/7JGGY1uFIWtOKExgnmO9Qh",
               "image": "https://i.scdn.co/image/ab6742d3000053b738a4b8cd6f1cb7ca4a628cf6",
               "plays": 1
+            },
+            {
+              "id": "6fhNTP2BZzR3wri0qh1iKx",
+              "title": "Bang Bang Bang",
+              "artist": "Lambrini Girls",
+              "url": "https://open.spotify.com/track/6fhNTP2BZzR3wri0qh1iKx",
+              "image": "https://i.scdn.co/image/ab67616d0000b2737636d2d91dbbe6a87b80ea7e",
+              "plays": 1
+            },
+            {
+              "id": "0obCrnvgO7OsTlaNXfRhWD",
+              "title": "Don't Talk to Me Until I've Had My Abortion",
+              "artist": "Lambrini Girls",
+              "url": "https://open.spotify.com/track/0obCrnvgO7OsTlaNXfRhWD",
+              "image": "https://i.scdn.co/image/ab6742d3000053b7d6e41b7fedfc98ff8f7e05cd",
+              "plays": 1
+            },
+            {
+              "id": "0k3ApX3VF03NJgxN0K5JfW",
+              "title": "nekromantik!",
+              "artist": "Slayyyter",
+              "url": "https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW",
+              "image": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b",
+              "plays": 1
             }
           ]
         }
       ],
-      "lastPlayedAt": "2026-12-27T12:35:23.278Z",
+      "lastPlayedAt": "2026-12-28T20:24:31.071Z",
       "lastKeys": [
-        "[1798374923278,\"7JGGY1uFIWtOKExgnmO9Qh\"]"
+        "[1798489471071,\"6fhNTP2BZzR3wri0qh1iKx\"]"
       ],
       "from": "2026-09-08T21:25:30.393Z",
-      "through": "2026-12-27T12:35:23.278Z"
+      "through": "2026-12-28T20:24:31.071Z"
     },
     "status": "ok",
-    "checkedAt": "2026-12-27T18:04:41.589Z",
-    "updatedAt": "2026-12-27T18:04:41.589Z"
+    "checkedAt": "2026-12-28T22:29:18.619Z",
+    "updatedAt": "2026-12-28T22:29:18.619Z"
   },
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-12-27T18:04:41.589Z",
-    "updatedAt": "2026-12-27T18:04:41.589Z"
+    "checkedAt": "2026-12-28T22:29:18.619Z",
+    "updatedAt": "2026-12-28T22:29:18.619Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -14990,156 +15020,156 @@
     "playerId": 3375407,
     "type": "ironman",
     "combat": 100,
-    "snapshotAt": "2026-12-27T18:04:42.779Z",
+    "snapshotAt": "2026-12-28T22:29:20.329Z",
     "skills": [
       {
         "key": "overall",
         "value": 1800,
-        "rank": 182882,
+        "rank": 183011,
         "xp": 37767749
       },
       {
         "key": "attack",
         "value": 75,
-        "rank": 220998,
+        "rank": 221112,
         "xp": 1251989
       },
       {
         "key": "defence",
         "value": 77,
-        "rank": 194489,
+        "rank": 194600,
         "xp": 1498965
       },
       {
         "key": "strength",
         "value": 82,
-        "rank": 235987,
+        "rank": 236116,
         "xp": 2474685
       },
       {
         "key": "hitpoints",
         "value": 85,
-        "rank": 207116,
+        "rank": 207235,
         "xp": 3466334
       },
       {
         "key": "ranged",
         "value": 80,
-        "rank": 211317,
+        "rank": 211429,
         "xp": 2112365
       },
       {
         "key": "prayer",
         "value": 70,
-        "rank": 179935,
+        "rank": 180049,
         "xp": 797055
       },
       {
         "key": "magic",
         "value": 85,
-        "rank": 171540,
+        "rank": 171632,
         "xp": 3596052
       },
       {
         "key": "cooking",
         "value": 73,
-        "rank": 242896,
+        "rank": 243003,
         "xp": 1020318
       },
       {
         "key": "woodcutting",
         "value": 72,
-        "rank": 276313,
+        "rank": 276463,
         "xp": 900956
       },
       {
         "key": "fletching",
         "value": 69,
-        "rank": 264842,
+        "rank": 264962,
         "xp": 673770
       },
       {
         "key": "fishing",
         "value": 71,
-        "rank": 293959,
+        "rank": 294093,
         "xp": 875242
       },
       {
         "key": "firemaking",
         "value": 92,
-        "rank": 200999,
+        "rank": 201086,
         "xp": 6714107
       },
       {
         "key": "crafting",
         "value": 74,
-        "rank": 211715,
+        "rank": 211835,
         "xp": 1129811
       },
       {
         "key": "smithing",
         "value": 73,
-        "rank": 181692,
+        "rank": 181810,
         "xp": 1065180
       },
       {
         "key": "mining",
         "value": 73,
-        "rank": 267680,
+        "rank": 267808,
         "xp": 1012943
       },
       {
         "key": "herblore",
         "value": 72,
-        "rank": 180041,
+        "rank": 180165,
         "xp": 926553
       },
       {
         "key": "agility",
         "value": 77,
-        "rank": 161441,
+        "rank": 161581,
         "xp": 1489175
       },
       {
         "key": "thieving",
         "value": 73,
-        "rank": 239971,
+        "rank": 240100,
         "xp": 993013
       },
       {
         "key": "slayer",
         "value": 69,
-        "rank": 214619,
+        "rank": 214736,
         "xp": 722292
       },
       {
         "key": "farming",
         "value": 80,
-        "rank": 181883,
+        "rank": 181952,
         "xp": 2027055
       },
       {
         "key": "runecrafting",
         "value": 70,
-        "rank": 155145,
+        "rank": 155243,
         "xp": 784158
       },
       {
         "key": "hunter",
         "value": 72,
-        "rank": 240881,
+        "rank": 241015,
         "xp": 947961
       },
       {
         "key": "construction",
         "value": 71,
-        "rank": 165875,
+        "rank": 166000,
         "xp": 830134
       },
       {
         "key": "sailing",
         "value": 65,
-        "rank": 100656,
+        "rank": 100884,
         "xp": 457636
       }
     ],
@@ -15152,27 +15182,27 @@
       {
         "key": "barrows_chests",
         "value": 151,
-        "rank": 146755
+        "rank": 146844
       },
       {
         "key": "brutus",
         "value": 122,
-        "rank": 58499
+        "rank": 58603
       },
       {
         "key": "calvarion",
         "value": 17,
-        "rank": 84890
+        "rank": 84950
       },
       {
         "key": "crazy_archaeologist",
         "value": 31,
-        "rank": 92081
+        "rank": 92125
       },
       {
         "key": "dagannoth_rex",
         "value": 237,
-        "rank": 61359
+        "rank": 61401
       },
       {
         "key": "giant_mole",
@@ -15182,17 +15212,17 @@
       {
         "key": "hespori",
         "value": 24,
-        "rank": 141961
+        "rank": 142016
       },
       {
         "key": "lunar_chests",
         "value": 118,
-        "rank": 95133
+        "rank": 95229
       },
       {
         "key": "mad_angel",
         "value": 19,
-        "rank": 41333
+        "rank": 41505
       },
       {
         "key": "obor",
@@ -15202,12 +15232,12 @@
       {
         "key": "scurrius",
         "value": 19,
-        "rank": 82962
+        "rank": 83023
       },
       {
         "key": "tempoross",
         "value": 96,
-        "rank": 111174
+        "rank": 111251
       },
       {
         "key": "the_gauntlet",
@@ -15217,12 +15247,12 @@
       {
         "key": "the_corrupted_gauntlet",
         "value": 265,
-        "rank": 70579
+        "rank": 70634
       },
       {
         "key": "the_royal_titans",
         "value": 40,
-        "rank": 110416
+        "rank": 110557
       },
       {
         "key": "tztok_jad",
@@ -15232,12 +15262,12 @@
       {
         "key": "wintertodt",
         "value": 354,
-        "rank": 166825
+        "rank": 166877
       },
       {
         "key": "zalcano",
         "value": 46,
-        "rank": 51210
+        "rank": 51233
       }
     ],
     "activities": [
@@ -15254,32 +15284,32 @@
       {
         "key": "clue_scrolls_all",
         "value": 101,
-        "rank": 162083
+        "rank": 162160
       },
       {
         "key": "clue_scrolls_beginner",
         "value": 26,
-        "rank": 94892
+        "rank": 94945
       },
       {
         "key": "clue_scrolls_easy",
         "value": 26,
-        "rank": 119330
+        "rank": 119370
       },
       {
         "key": "clue_scrolls_medium",
         "value": 25,
-        "rank": 153576
+        "rank": 153653
       },
       {
         "key": "clue_scrolls_hard",
         "value": 23,
-        "rank": 165811
+        "rank": 165869
       },
       {
         "key": "clue_scrolls_elite",
         "value": 1,
-        "rank": 164851
+        "rank": 164879
       },
       {
         "key": "clue_scrolls_master",
@@ -15289,7 +15319,7 @@
       {
         "key": "last_man_standing",
         "value": 583,
-        "rank": 82666
+        "rank": 82674
       },
       {
         "key": "pvp_arena",
@@ -15304,7 +15334,7 @@
       {
         "key": "guardians_of_the_rift",
         "value": 119,
-        "rank": 122035
+        "rank": 122131
       },
       {
         "key": "colosseum_glory",
@@ -15318,8 +15348,8 @@
       }
     ],
     "status": "ok",
-    "checkedAt": "2026-12-27T18:04:41.589Z",
-    "updatedAt": "2026-12-27T18:04:41.589Z"
+    "checkedAt": "2026-12-28T22:29:18.619Z",
+    "updatedAt": "2026-12-28T22:29:18.619Z"
   },
   "collectionLog": {
     "username": "Nonduality",
@@ -16281,7 +16311,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-12-27T18:04:41.589Z",
-    "updatedAt": "2026-12-27T18:04:41.589Z"
+    "checkedAt": "2026-12-28T22:29:18.619Z",
+    "updatedAt": "2026-12-28T22:29:18.619Z"
   }
 }
