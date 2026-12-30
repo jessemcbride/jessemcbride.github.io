@@ -1,89 +1,89 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T19:58:37.412Z",
+  "generatedAt": "2026-12-30T23:30:32.740Z",
   "spotify": {
     "current": null,
     "isPlaying": false,
     "recent": [
       {
-        "id": "6BWrIaoodtt7EX6kToWZw0",
-        "title": "Give Me A Sign",
+        "id": "5MNxNuo0XSHx7MPXbsR57W",
+        "title": "You",
+        "artist": "Breaking Benjamin",
+        "album": "Phobia (Explicit Version)",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+        "url": "https://open.spotify.com/track/5MNxNuo0XSHx7MPXbsR57W",
+        "durationMs": 201960,
+        "playedAt": "2026-12-30T14:42:48.748Z"
+      },
+      {
+        "id": "59TLlOD6sH4cCTSF6ITRkA",
+        "title": "Breath",
+        "artist": "Breaking Benjamin",
+        "album": "Phobia (Explicit Version)",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+        "url": "https://open.spotify.com/track/59TLlOD6sH4cCTSF6ITRkA",
+        "durationMs": 218466,
+        "playedAt": "2026-12-30T14:40:12.005Z"
+      },
+      {
+        "id": "5pvJ59i7JxylN8VB24xdMs",
+        "title": "The Diary of Jane - Single Version",
+        "artist": "Breaking Benjamin",
+        "album": "Phobia (Explicit Version)",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+        "url": "https://open.spotify.com/track/5pvJ59i7JxylN8VB24xdMs",
+        "durationMs": 200546,
+        "playedAt": "2026-12-30T14:36:33.581Z"
+      },
+      {
+        "id": "3ekEvZ8i655Fgm9nSatjjM",
+        "title": "Intro",
+        "artist": "Breaking Benjamin",
+        "album": "Phobia (Explicit Version)",
+        "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+        "url": "https://open.spotify.com/track/3ekEvZ8i655Fgm9nSatjjM",
+        "durationMs": 73840,
+        "playedAt": "2026-12-30T14:33:13.074Z"
+      },
+      {
+        "id": "5r95yxmemjPfVSjCoSeAP4",
+        "title": "Without You",
         "artist": "Breaking Benjamin",
         "album": "Dear Agony",
         "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
-        "url": "https://open.spotify.com/track/6BWrIaoodtt7EX6kToWZw0",
-        "durationMs": 257693,
-        "playedAt": "2026-12-29T15:21:57.451Z"
+        "url": "https://open.spotify.com/track/5r95yxmemjPfVSjCoSeAP4",
+        "durationMs": 256746,
+        "playedAt": "2026-12-30T14:30:28.771Z"
       },
       {
-        "id": "51UtgWS4z1eMPuLQOzPtNH",
-        "title": "Amber",
-        "artist": "311",
-        "album": "Greatest Hits '93 - '03",
-        "image": "https://i.scdn.co/image/ab67616d0000b27362d0614b5dffca14a302b427",
-        "url": "https://open.spotify.com/track/51UtgWS4z1eMPuLQOzPtNH",
-        "durationMs": 211080,
-        "playedAt": "2026-12-29T10:38:08.892Z"
+        "id": "0slW7U1gWpQ9Dx2vWWp2ga",
+        "title": "Into The Nothing",
+        "artist": "Breaking Benjamin",
+        "album": "Dear Agony",
+        "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+        "url": "https://open.spotify.com/track/0slW7U1gWpQ9Dx2vWWp2ga",
+        "durationMs": 223933,
+        "playedAt": "2026-12-30T14:26:11.970Z"
       },
       {
-        "id": "2Vs8zeiVaAEpCEeIyKMk09",
-        "title": "The Window",
-        "artist": "Heartworms",
-        "album": "The Window",
-        "image": "https://i.scdn.co/image/ab67616d0000b273a7db846938be06bccbdf2c3d",
-        "url": "https://open.spotify.com/track/2Vs8zeiVaAEpCEeIyKMk09",
-        "durationMs": 229186,
-        "playedAt": "2026-12-28T20:25:52.632Z"
+        "id": "0c3fJd2HRi6uHWgTljIae5",
+        "title": "Dear Agony",
+        "artist": "Breaking Benjamin",
+        "album": "Dear Agony",
+        "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+        "url": "https://open.spotify.com/track/0c3fJd2HRi6uHWgTljIae5",
+        "durationMs": 258253,
+        "playedAt": "2026-12-30T14:22:28.065Z"
       },
       {
-        "id": "6fhNTP2BZzR3wri0qh1iKx",
-        "title": "Bang Bang Bang",
-        "artist": "Lambrini Girls",
-        "album": "Bang Bang Bang",
-        "image": "https://i.scdn.co/image/ab67616d0000b2737636d2d91dbbe6a87b80ea7e",
-        "url": "https://open.spotify.com/track/6fhNTP2BZzR3wri0qh1iKx",
-        "durationMs": 142221,
-        "playedAt": "2026-12-28T20:24:31.071Z"
-      },
-      {
-        "id": "0obCrnvgO7OsTlaNXfRhWD",
-        "title": "Don't Talk to Me Until I've Had My Abortion",
-        "artist": "Lambrini Girls",
-        "album": "Don't Talk to Me Until I've Had My Abortion",
-        "image": "https://i.scdn.co/image/ab6742d3000053b7d6e41b7fedfc98ff8f7e05cd",
-        "url": "https://open.spotify.com/track/0obCrnvgO7OsTlaNXfRhWD",
-        "durationMs": 210480,
-        "playedAt": "2026-12-28T20:22:08.551Z"
-      },
-      {
-        "id": "4lBsxEQFwB06TcZ01SIe77",
-        "title": "PHOTOSYNTH",
-        "artist": "PAZ47, DubzCo",
-        "album": "PHOTOSYNTH",
-        "image": "https://i.scdn.co/image/ab67616d0000b273fdb2106924b62c151a568966",
-        "url": "https://open.spotify.com/track/4lBsxEQFwB06TcZ01SIe77",
-        "durationMs": 120000,
-        "playedAt": "2026-12-28T11:04:29.136Z"
-      },
-      {
-        "id": "2HQCOC78fI4bemLimOxWx8",
-        "title": "Dont Wanna Know That",
-        "artist": "PAZ47, DubzCo",
-        "album": "Dont Wanna Know That",
-        "image": "https://i.scdn.co/image/ab67616d0000b2731b1c2d1ebea9c6ba245229e0",
-        "url": "https://open.spotify.com/track/2HQCOC78fI4bemLimOxWx8",
-        "durationMs": 122517,
-        "playedAt": "2026-12-28T11:04:24.049Z"
-      },
-      {
-        "id": "0k3ApX3VF03NJgxN0K5JfW",
-        "title": "nekromantik!",
-        "artist": "Slayyyter",
-        "album": "WOR$T GIRL IN AMERICA / wor$t man in america",
-        "image": "https://i.scdn.co/image/ab67616d0000b273ae88eba898aaa0458dc2806b",
-        "url": "https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW",
-        "durationMs": 192881,
-        "playedAt": "2026-12-27T12:38:25.845Z"
+        "id": "5aBknBm85rJp8fSWu2koV2",
+        "title": "Lights Out",
+        "artist": "Breaking Benjamin",
+        "album": "Dear Agony",
+        "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+        "url": "https://open.spotify.com/track/5aBknBm85rJp8fSWu2koV2",
+        "durationMs": 213640,
+        "playedAt": "2026-12-30T14:18:09.861Z"
       }
     ],
     "observed": {
@@ -12044,7 +12044,7 @@
         },
         {
           "month": "2026-12",
-          "plays": 285,
+          "plays": 302,
           "artists": [
             {
               "id": "0lZoBs4Pzo7R89JM9lxwoT",
@@ -12500,7 +12500,7 @@
               "id": "5BtHciL0e0zOP7prIHn3pP",
               "name": "Breaking Benjamin",
               "url": "https://open.spotify.com/artist/5BtHciL0e0zOP7prIHn3pP",
-              "plays": 13
+              "plays": 30
             },
             {
               "id": "2ziB7fzrXBoh1HUPS6sVFn",
@@ -14842,7 +14842,7 @@
               "artist": "Breaking Benjamin",
               "url": "https://open.spotify.com/track/5MNxNuo0XSHx7MPXbsR57W",
               "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
-              "plays": 2
+              "plays": 3
             },
             {
               "id": "59TLlOD6sH4cCTSF6ITRkA",
@@ -14850,7 +14850,7 @@
               "artist": "Breaking Benjamin",
               "url": "https://open.spotify.com/track/59TLlOD6sH4cCTSF6ITRkA",
               "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
-              "plays": 2
+              "plays": 3
             },
             {
               "id": "5pvJ59i7JxylN8VB24xdMs",
@@ -14858,7 +14858,7 @@
               "artist": "Breaking Benjamin",
               "url": "https://open.spotify.com/track/5pvJ59i7JxylN8VB24xdMs",
               "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
-              "plays": 2
+              "plays": 3
             },
             {
               "id": "3FP8A246XpuafFofRhDlWG",
@@ -15010,7 +15010,7 @@
               "artist": "Breaking Benjamin",
               "url": "https://open.spotify.com/track/6BWrIaoodtt7EX6kToWZw0",
               "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
-              "plays": 1
+              "plays": 2
             },
             {
               "id": "51UtgWS4z1eMPuLQOzPtNH",
@@ -15027,26 +15027,114 @@
               "url": "https://open.spotify.com/track/2Vs8zeiVaAEpCEeIyKMk09",
               "image": "https://i.scdn.co/image/ab67616d0000b273a7db846938be06bccbdf2c3d",
               "plays": 1
+            },
+            {
+              "id": "3ekEvZ8i655Fgm9nSatjjM",
+              "title": "Intro",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/3ekEvZ8i655Fgm9nSatjjM",
+              "image": "https://i.scdn.co/image/ab67616d0000b2737a3d77a6bd0814a5998f7749",
+              "plays": 1
+            },
+            {
+              "id": "5r95yxmemjPfVSjCoSeAP4",
+              "title": "Without You",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/5r95yxmemjPfVSjCoSeAP4",
+              "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+              "plays": 1
+            },
+            {
+              "id": "0slW7U1gWpQ9Dx2vWWp2ga",
+              "title": "Into The Nothing",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/0slW7U1gWpQ9Dx2vWWp2ga",
+              "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+              "plays": 1
+            },
+            {
+              "id": "0c3fJd2HRi6uHWgTljIae5",
+              "title": "Dear Agony",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/0c3fJd2HRi6uHWgTljIae5",
+              "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+              "plays": 1
+            },
+            {
+              "id": "5aBknBm85rJp8fSWu2koV2",
+              "title": "Lights Out",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/5aBknBm85rJp8fSWu2koV2",
+              "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+              "plays": 1
+            },
+            {
+              "id": "0qmmx55Ei3i75ViWcY6mEp",
+              "title": "Anthem Of The Angels",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/0qmmx55Ei3i75ViWcY6mEp",
+              "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+              "plays": 1
+            },
+            {
+              "id": "2DezzC1osZwVm3lxIRlrCe",
+              "title": "What Lies Beneath",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/2DezzC1osZwVm3lxIRlrCe",
+              "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+              "plays": 1
+            },
+            {
+              "id": "2c2UTSuyPbEmxWyTOMwjON",
+              "title": "Hopeless",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/2c2UTSuyPbEmxWyTOMwjON",
+              "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+              "plays": 2
+            },
+            {
+              "id": "2G1xOn9PhRgi63XWp2ToZx",
+              "title": "Crawl",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/2G1xOn9PhRgi63XWp2ToZx",
+              "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+              "plays": 2
+            },
+            {
+              "id": "2yXyz4NLTZx9CLdXfLTp5E",
+              "title": "I Will Not Bow",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/2yXyz4NLTZx9CLdXfLTp5E",
+              "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+              "plays": 1
+            },
+            {
+              "id": "6PkquTvmXuL0BuHqC0nZEB",
+              "title": "Fade Away",
+              "artist": "Breaking Benjamin",
+              "url": "https://open.spotify.com/track/6PkquTvmXuL0BuHqC0nZEB",
+              "image": "https://i.scdn.co/image/ab67616d0000b27308cdafd988bd04d9b14159d3",
+              "plays": 1
             }
           ]
         }
       ],
-      "lastPlayedAt": "2026-12-29T15:21:57.451Z",
+      "lastPlayedAt": "2026-12-30T14:42:48.748Z",
       "lastKeys": [
-        "[1798557717451,\"6BWrIaoodtt7EX6kToWZw0\"]"
+        "[1798641768748,\"5MNxNuo0XSHx7MPXbsR57W\"]"
       ],
       "from": "2026-09-08T21:25:30.393Z",
-      "through": "2026-12-29T15:21:57.451Z"
+      "through": "2026-12-30T14:42:48.748Z"
     },
     "status": "ok",
-    "checkedAt": "2026-12-29T19:58:37.412Z",
-    "updatedAt": "2026-12-29T19:58:37.412Z"
+    "checkedAt": "2026-12-30T23:30:32.740Z",
+    "updatedAt": "2026-12-30T23:30:32.740Z"
   },
   "github": {
     "events": [],
     "status": "ok",
-    "checkedAt": "2026-12-29T19:58:37.412Z",
-    "updatedAt": "2026-12-29T19:58:37.412Z"
+    "checkedAt": "2026-12-30T23:30:32.740Z",
+    "updatedAt": "2026-12-30T23:30:32.740Z"
   },
   "canvasapi": {
     "status": "disabled"
@@ -15056,156 +15144,156 @@
     "playerId": 3375407,
     "type": "ironman",
     "combat": 100,
-    "snapshotAt": "2026-12-29T19:58:38.326Z",
+    "snapshotAt": "2026-12-30T23:30:41.395Z",
     "skills": [
       {
         "key": "overall",
-        "value": 1800,
-        "rank": 183088,
-        "xp": 37767749
+        "value": 1801,
+        "rank": 182860,
+        "xp": 37790809
       },
       {
         "key": "attack",
         "value": 75,
-        "rank": 221196,
-        "xp": 1251989
+        "rank": 221167,
+        "xp": 1252781
       },
       {
         "key": "defence",
         "value": 77,
-        "rank": 194664,
-        "xp": 1498965
+        "rank": 194694,
+        "xp": 1500091
       },
       {
         "key": "strength",
         "value": 82,
-        "rank": 236189,
-        "xp": 2474685
+        "rank": 236228,
+        "xp": 2476042
       },
       {
         "key": "hitpoints",
         "value": 85,
-        "rank": 207327,
-        "xp": 3466334
+        "rank": 207283,
+        "xp": 3472260
       },
       {
         "key": "ranged",
         "value": 80,
-        "rank": 211496,
-        "xp": 2112365
+        "rank": 211317,
+        "xp": 2118449
       },
       {
         "key": "prayer",
         "value": 70,
-        "rank": 180131,
+        "rank": 180237,
         "xp": 797055
       },
       {
         "key": "magic",
-        "value": 85,
-        "rank": 171696,
-        "xp": 3596052
+        "value": 86,
+        "rank": 171659,
+        "xp": 3600081
       },
       {
         "key": "cooking",
         "value": 73,
-        "rank": 243088,
-        "xp": 1020318
+        "rank": 243037,
+        "xp": 1021248
       },
       {
         "key": "woodcutting",
         "value": 72,
-        "rank": 276547,
-        "xp": 900956
+        "rank": 276602,
+        "xp": 901166
       },
       {
         "key": "fletching",
         "value": 69,
-        "rank": 265045,
+        "rank": 265134,
         "xp": 673770
       },
       {
         "key": "fishing",
         "value": 71,
-        "rank": 294163,
-        "xp": 875242
+        "rank": 294150,
+        "xp": 875922
       },
       {
         "key": "firemaking",
         "value": 92,
-        "rank": 201136,
+        "rank": 201170,
         "xp": 6714107
       },
       {
         "key": "crafting",
         "value": 74,
-        "rank": 211920,
-        "xp": 1129811
+        "rank": 211985,
+        "xp": 1130616
       },
       {
         "key": "smithing",
         "value": 73,
-        "rank": 181881,
-        "xp": 1065180
+        "rank": 181889,
+        "xp": 1065985
       },
       {
         "key": "mining",
         "value": 73,
-        "rank": 267900,
-        "xp": 1012943
+        "rank": 267968,
+        "xp": 1013173
       },
       {
         "key": "herblore",
         "value": 72,
-        "rank": 180231,
-        "xp": 926553
+        "rank": 180294,
+        "xp": 926613
       },
       {
         "key": "agility",
         "value": 77,
-        "rank": 161653,
+        "rank": 161747,
         "xp": 1489175
       },
       {
         "key": "thieving",
         "value": 73,
-        "rank": 240175,
+        "rank": 240262,
         "xp": 993013
       },
       {
         "key": "slayer",
         "value": 69,
-        "rank": 214797,
+        "rank": 214887,
         "xp": 722292
       },
       {
         "key": "farming",
         "value": 80,
-        "rank": 182019,
-        "xp": 2027055
+        "rank": 182078,
+        "xp": 2027081
       },
       {
         "key": "runecrafting",
         "value": 70,
-        "rank": 155286,
+        "rank": 155350,
         "xp": 784158
       },
       {
         "key": "hunter",
         "value": 72,
-        "rank": 241109,
+        "rank": 241188,
         "xp": 947961
       },
       {
         "key": "construction",
         "value": 71,
-        "rank": 166068,
+        "rank": 166170,
         "xp": 830134
       },
       {
         "key": "sailing",
         "value": 65,
-        "rank": 101058,
+        "rank": 101238,
         "xp": 457636
       }
     ],
@@ -15218,27 +15306,27 @@
       {
         "key": "barrows_chests",
         "value": 151,
-        "rank": 146876
+        "rank": 146929
       },
       {
         "key": "brutus",
         "value": 122,
-        "rank": 58658
+        "rank": 58731
       },
       {
         "key": "calvarion",
         "value": 17,
-        "rank": 84988
+        "rank": 85034
       },
       {
         "key": "crazy_archaeologist",
         "value": 31,
-        "rank": 92153
+        "rank": 92183
       },
       {
         "key": "dagannoth_rex",
         "value": 237,
-        "rank": 61413
+        "rank": 61450
       },
       {
         "key": "giant_mole",
@@ -15248,17 +15336,17 @@
       {
         "key": "hespori",
         "value": 24,
-        "rank": 142060
+        "rank": 142111
       },
       {
         "key": "lunar_chests",
         "value": 118,
-        "rank": 95301
+        "rank": 95391
       },
       {
         "key": "mad_angel",
         "value": 19,
-        "rank": 41608
+        "rank": 41762
       },
       {
         "key": "obor",
@@ -15268,12 +15356,12 @@
       {
         "key": "scurrius",
         "value": 19,
-        "rank": 83075
+        "rank": 83134
       },
       {
         "key": "tempoross",
         "value": 96,
-        "rank": 111277
+        "rank": 111310
       },
       {
         "key": "the_gauntlet",
@@ -15282,13 +15370,13 @@
       },
       {
         "key": "the_corrupted_gauntlet",
-        "value": 265,
-        "rank": 70668
+        "value": 266,
+        "rank": 70513
       },
       {
         "key": "the_royal_titans",
         "value": 40,
-        "rank": 110621
+        "rank": 110703
       },
       {
         "key": "tztok_jad",
@@ -15298,12 +15386,12 @@
       {
         "key": "wintertodt",
         "value": 354,
-        "rank": 166916
+        "rank": 166931
       },
       {
         "key": "zalcano",
         "value": 46,
-        "rank": 51252
+        "rank": 51277
       }
     ],
     "activities": [
@@ -15320,32 +15408,32 @@
       {
         "key": "clue_scrolls_all",
         "value": 101,
-        "rank": 162200
+        "rank": 162252
       },
       {
         "key": "clue_scrolls_beginner",
         "value": 26,
-        "rank": 94980
+        "rank": 95023
       },
       {
         "key": "clue_scrolls_easy",
         "value": 26,
-        "rank": 119406
+        "rank": 119442
       },
       {
         "key": "clue_scrolls_medium",
         "value": 25,
-        "rank": 153694
+        "rank": 153740
       },
       {
         "key": "clue_scrolls_hard",
         "value": 23,
-        "rank": 165908
+        "rank": 165959
       },
       {
         "key": "clue_scrolls_elite",
         "value": 1,
-        "rank": 164888
+        "rank": 164897
       },
       {
         "key": "clue_scrolls_master",
@@ -15370,7 +15458,7 @@
       {
         "key": "guardians_of_the_rift",
         "value": 119,
-        "rank": 122177
+        "rank": 122243
       },
       {
         "key": "colosseum_glory",
@@ -15384,15 +15472,15 @@
       }
     ],
     "status": "ok",
-    "checkedAt": "2026-12-29T19:58:37.412Z",
-    "updatedAt": "2026-12-29T19:58:37.412Z"
+    "checkedAt": "2026-12-30T23:30:32.740Z",
+    "updatedAt": "2026-12-30T23:30:32.740Z"
   },
   "collectionLog": {
     "username": "Nonduality",
     "availability": "synced",
     "obtained": 190,
     "available": 1738,
-    "syncedAt": "2026-12-21 04:01:25",
+    "syncedAt": "2026-12-29 21:53:46",
     "items": [
       {
         "id": 29895,
@@ -15472,7 +15560,7 @@
       {
         "id": 23956,
         "name": "Crystal armour seed",
-        "count": 6
+        "count": 7
       },
       {
         "id": 4207,
@@ -16347,7 +16435,7 @@
     ],
     "notable": [],
     "status": "ok",
-    "checkedAt": "2026-12-29T19:58:37.412Z",
-    "updatedAt": "2026-12-29T19:58:37.412Z"
+    "checkedAt": "2026-12-30T23:30:32.740Z",
+    "updatedAt": "2026-12-30T23:30:32.740Z"
   }
 }
